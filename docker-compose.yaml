@@ -18,7 +18,7 @@ services:
     depends_on:
       - fuseki
     ports:
-      - "8001:8001" # 와이파이의 다른 PC에서 접속
+      - "127.0.0.1:8001:8001"
     environment:
       FUSEKI_URL: http://fuseki:3030 # 컨테이너끼리는 서비스 이름 + 내부 포트
       FUSEKI_DATASET: pokemon
