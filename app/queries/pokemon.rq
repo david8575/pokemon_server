@@ -1,0 +1,16 @@
+SELECT ?id ?identifier ?ko ?en ?legendary ?mythical
+       ?hp ?attack ?defense ?special_attack ?special_defense ?speed ?total ?family
+WHERE {
+  GRAPH $ASSERTED {
+    ?p a pk:Pokemon ;
+       pk:pokemonId ?id ; pk:identifier ?identifier ;
+       rdfs:label ?ko , ?en ;
+       pk:isLegendary ?legendary ; pk:isMythical ?mythical ;
+       pk:hp ?hp ; pk:attack ?attack ; pk:defense ?defense ;
+       pk:specialAttack ?special_attack ; pk:specialDefense ?special_defense ; pk:speed ?speed ;
+       pk:baseStatTotal ?total ;
+       pk:hasEvolutionFamily ?family .
+    FILTER(lang(?ko) = "ko" && lang(?en) = "en")
+  }
+}
+ORDER BY ?id

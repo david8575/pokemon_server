@@ -1,0 +1,6 @@
+SELECT ?id ?typeId WHERE {
+  GRAPH $ASSERTED {
+    ?p a pk:Pokemon ; pk:pokemonId ?id ; pk:hasType ?t .
+    ?t pk:typeId ?typeId .
+  }
+}

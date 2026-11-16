@@ -1,0 +1,6 @@
+SELECT ?typeId ?ko ?en WHERE {
+  GRAPH $ASSERTED {
+    ?t a pk:Type ; pk:typeId ?typeId ; rdfs:label ?ko , ?en .
+    FILTER(lang(?ko) = "ko" && lang(?en) = "en")
+  }
+}

@@ -1,0 +1,7 @@
+SELECT ?abilityId ?ko ?en ?immuneTypeId WHERE {
+  GRAPH $ASSERTED {
+    ?a a pk:Ability ; pk:abilityId ?abilityId ; rdfs:label ?ko , ?en .
+    FILTER(lang(?ko) = "ko" && lang(?en) = "en")
+    OPTIONAL { ?a pk:grantsImmunityTo ?t . ?t pk:typeId ?immuneTypeId }
+  }
+}

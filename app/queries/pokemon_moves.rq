@@ -1,0 +1,6 @@
+SELECT ?id ?moveId WHERE {
+  GRAPH $ASSERTED {
+    ?p a pk:Pokemon ; pk:pokemonId ?id ; pk:learnsMove ?m .
+    ?m pk:moveId ?moveId .
+  }
+}

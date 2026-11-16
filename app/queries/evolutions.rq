@@ -1,0 +1,9 @@
+SELECT ?fromId ?toId ?trigger ?minLevel ?item WHERE {
+  GRAPH $ASSERTED {
+    ?s a pk:EvolutionStep ; pk:fromPokemon ?f ; pk:toPokemon ?t ; pk:evolutionTrigger ?trigger .
+    ?f pk:pokemonId ?fromId .
+    ?t pk:pokemonId ?toId .
+    OPTIONAL { ?s pk:minimumLevel ?minLevel }
+    OPTIONAL { ?s pk:triggerItemIdentifier ?item }
+  }
+}

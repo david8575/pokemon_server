@@ -1,0 +1,9 @@
+SELECT ?gym ?ko ?specialtyTypeId ?slotNumber ?level ?pokemonId WHERE {
+  GRAPH $ASSERTED {
+    ?gym a pk:GymLeader ; rdfs:label ?ko ; pk:specialtyType ?t ; pk:hasPartySlot ?slot .
+    FILTER(lang(?ko) = "ko")
+    ?t pk:typeId ?specialtyTypeId .
+    ?slot pk:slotNumber ?slotNumber ; pk:level ?level ; pk:slotPokemon ?p .
+    ?p pk:pokemonId ?pokemonId .
+  }
+}

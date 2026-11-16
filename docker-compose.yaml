@@ -1,0 +1,30 @@
+services:
+  fuseki:
+    image: stain/jena-fuseki
+    container_name: pokemon-fuseki
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3031:3030" # 이 PC 안에서만 접속 (와이파이에 공개하지 않음)
+    environment:
+      ADMIN_PASSWORD: ${FUSEKI_PASSWORD:-admin}
+      FUSEKI_DATASET_1: pokemon
+    volumes:
+      - fuseki-data:/fuseki
+
+  api:
+    build: .
+    container_name: pokemon-api
+    restart: unless-stopped
+    depends_on:
+      - fuseki
+    ports:
+      - "8001:8001" # 와이파이의 다른 PC에서 접속
+    environment:
+      FUSEKI_URL: http://fuseki:3030 # 컨테이너끼리는 서비스 이름 + 내부 포트
+      FUSEKI_DATASET: pokemon
+      FUSEKI_USER: admin
+      FUSEKI_PASSWORD: ${FUSEKI_PASSWORD:-admin}
+      CORS_ORIGINS: ${CORS_ORIGINS:-["http://localhost:5173","http://127.0.0.1:5173"]}
+
+volumes:
+  fuseki-data:

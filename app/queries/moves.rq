@@ -1,0 +1,9 @@
+SELECT ?moveId ?ko ?en ?typeId ?power ?attack WHERE {
+  GRAPH $ASSERTED {
+    ?m a pk:Move ; pk:moveId ?moveId ; rdfs:label ?ko , ?en ;
+       pk:moveType ?t ; pk:isAttackMove ?attack .
+    ?t pk:typeId ?typeId .
+    OPTIONAL { ?m pk:power ?power }
+    FILTER(lang(?ko) = "ko" && lang(?en) = "en")
+  }
+}

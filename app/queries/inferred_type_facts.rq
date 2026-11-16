@@ -1,0 +1,10 @@
+SELECT ?id ?rel ?typeId WHERE {
+  GRAPH $INFERRED {
+    VALUES ?rel { pk:immuneTo pk:hasTypeResistance pk:hasTypeWeakness pk:hasCoverageAgainst }
+    ?p ?rel ?t .
+  }
+  GRAPH $ASSERTED {
+    ?p pk:pokemonId ?id .
+    ?t pk:typeId ?typeId .
+  }
+}

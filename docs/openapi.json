@@ -1,0 +1,3292 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "포켓몬 UI 최소 API 협의안",
+    "version": "0.3.0",
+    "description": "서버 합의 전 최소 계약. Sites UI v0.4는 이 계약의 데모 응답을 사용. fixtures는 일부 가상 샘플이며 실제 서버 결과가 아님."
+  },
+  "servers": [
+    {
+      "url": "http://localhost:8000",
+      "description": "로컬 개발 주소 제안; 실행 중인 서버를 뜻하지 않음"
+    }
+  ],
+  "tags": [
+    {
+      "name": "필수 기능"
+    },
+    {
+      "name": "선택 기능"
+    }
+  ],
+  "paths": {
+    "/api/gyms": {
+      "get": {
+        "operationId": "listGyms",
+        "summary": "관동 관장 8명 및 엔트리",
+        "tags": [
+          "필수 기능"
+        ],
+        "responses": {
+          "200": {
+            "description": "정상 응답. 빈 목록도 200.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GymsResponse"
+                },
+                "examples": {
+                  "gyms": {
+                    "summary": "가상 수신 데이터: gyms",
+                    "value": {
+                      "data": {
+                        "gyms": [
+                          {
+                            "id": "brock",
+                            "nameKo": "웅",
+                            "specialtyType": "rock",
+                            "party": [
+                              {
+                                "slotId": "brock-1",
+                                "position": 1,
+                                "pokemon": {
+                                  "id": 74,
+                                  "nameKo": "꼬마돌",
+                                  "nameEn": "Geodude",
+                                  "types": [
+                                    "rock",
+                                    "ground"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/74.png"
+                                }
+                              },
+                              {
+                                "slotId": "brock-2",
+                                "position": 2,
+                                "pokemon": {
+                                  "id": 95,
+                                  "nameKo": "롱스톤",
+                                  "nameEn": "Onix",
+                                  "types": [
+                                    "rock",
+                                    "ground"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/95.png"
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "id": "misty",
+                            "nameKo": "이슬",
+                            "specialtyType": "water",
+                            "party": [
+                              {
+                                "slotId": "misty-1",
+                                "position": 1,
+                                "pokemon": {
+                                  "id": 120,
+                                  "nameKo": "별가사리",
+                                  "nameEn": "Staryu",
+                                  "types": [
+                                    "water"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/120.png"
+                                }
+                              },
+                              {
+                                "slotId": "misty-2",
+                                "position": 2,
+                                "pokemon": {
+                                  "id": 121,
+                                  "nameKo": "아쿠스타",
+                                  "nameEn": "Starmie",
+                                  "types": [
+                                    "water",
+                                    "psychic"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/121.png"
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "id": "lt-surge",
+                            "nameKo": "마티스",
+                            "specialtyType": "electric",
+                            "party": [
+                              {
+                                "slotId": "lt-surge-1",
+                                "position": 1,
+                                "pokemon": {
+                                  "id": 100,
+                                  "nameKo": "찌리리공",
+                                  "nameEn": "Voltorb",
+                                  "types": [
+                                    "electric"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/100.png"
+                                }
+                              },
+                              {
+                                "slotId": "lt-surge-2",
+                                "position": 2,
+                                "pokemon": {
+                                  "id": 25,
+                                  "nameKo": "피카츄",
+                                  "nameEn": "Pikachu",
+                                  "types": [
+                                    "electric"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/25.png"
+                                }
+                              },
+                              {
+                                "slotId": "lt-surge-3",
+                                "position": 3,
+                                "pokemon": {
+                                  "id": 26,
+                                  "nameKo": "라이츄",
+                                  "nameEn": "Raichu",
+                                  "types": [
+                                    "electric"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/26.png"
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "id": "erika",
+                            "nameKo": "민화",
+                            "specialtyType": "grass",
+                            "party": [
+                              {
+                                "slotId": "erika-1",
+                                "position": 1,
+                                "pokemon": {
+                                  "id": 71,
+                                  "nameKo": "우츠보트",
+                                  "nameEn": "Victreebel",
+                                  "types": [
+                                    "grass",
+                                    "poison"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/71.png"
+                                }
+                              },
+                              {
+                                "slotId": "erika-2",
+                                "position": 2,
+                                "pokemon": {
+                                  "id": 114,
+                                  "nameKo": "덩쿠리",
+                                  "nameEn": "Tangela",
+                                  "types": [
+                                    "grass"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/114.png"
+                                }
+                              },
+                              {
+                                "slotId": "erika-3",
+                                "position": 3,
+                                "pokemon": {
+                                  "id": 45,
+                                  "nameKo": "라플레시아",
+                                  "nameEn": "Vileplume",
+                                  "types": [
+                                    "grass",
+                                    "poison"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/45.png"
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "id": "koga",
+                            "nameKo": "독수",
+                            "specialtyType": "poison",
+                            "party": [
+                              {
+                                "slotId": "koga-1",
+                                "position": 1,
+                                "pokemon": {
+                                  "id": 109,
+                                  "nameKo": "또가스",
+                                  "nameEn": "Koffing",
+                                  "types": [
+                                    "poison"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/109.png"
+                                }
+                              },
+                              {
+                                "slotId": "koga-2",
+                                "position": 2,
+                                "pokemon": {
+                                  "id": 89,
+                                  "nameKo": "질뻐기",
+                                  "nameEn": "Muk",
+                                  "types": [
+                                    "poison"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/89.png"
+                                }
+                              },
+                              {
+                                "slotId": "koga-3",
+                                "position": 3,
+                                "pokemon": {
+                                  "id": 109,
+                                  "nameKo": "또가스",
+                                  "nameEn": "Koffing",
+                                  "types": [
+                                    "poison"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/109.png"
+                                }
+                              },
+                              {
+                                "slotId": "koga-4",
+                                "position": 4,
+                                "pokemon": {
+                                  "id": 110,
+                                  "nameKo": "또도가스",
+                                  "nameEn": "Weezing",
+                                  "types": [
+                                    "poison"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/110.png"
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "id": "sabrina",
+                            "nameKo": "초련",
+                            "specialtyType": "psychic",
+                            "party": [
+                              {
+                                "slotId": "sabrina-1",
+                                "position": 1,
+                                "pokemon": {
+                                  "id": 64,
+                                  "nameKo": "윤겔라",
+                                  "nameEn": "Kadabra",
+                                  "types": [
+                                    "psychic"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/64.png"
+                                }
+                              },
+                              {
+                                "slotId": "sabrina-2",
+                                "position": 2,
+                                "pokemon": {
+                                  "id": 122,
+                                  "nameKo": "마임맨",
+                                  "nameEn": "Mr. Mime",
+                                  "types": [
+                                    "psychic",
+                                    "fairy"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/122.png"
+                                }
+                              },
+                              {
+                                "slotId": "sabrina-3",
+                                "position": 3,
+                                "pokemon": {
+                                  "id": 49,
+                                  "nameKo": "도나리",
+                                  "nameEn": "Venomoth",
+                                  "types": [
+                                    "bug",
+                                    "poison"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/49.png"
+                                }
+                              },
+                              {
+                                "slotId": "sabrina-4",
+                                "position": 4,
+                                "pokemon": {
+                                  "id": 65,
+                                  "nameKo": "후딘",
+                                  "nameEn": "Alakazam",
+                                  "types": [
+                                    "psychic"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/65.png"
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "id": "blaine",
+                            "nameKo": "강연",
+                            "specialtyType": "fire",
+                            "party": [
+                              {
+                                "slotId": "blaine-1",
+                                "position": 1,
+                                "pokemon": {
+                                  "id": 58,
+                                  "nameKo": "가디",
+                                  "nameEn": "Growlithe",
+                                  "types": [
+                                    "fire"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/58.png"
+                                }
+                              },
+                              {
+                                "slotId": "blaine-2",
+                                "position": 2,
+                                "pokemon": {
+                                  "id": 77,
+                                  "nameKo": "포니타",
+                                  "nameEn": "Ponyta",
+                                  "types": [
+                                    "fire"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/77.png"
+                                }
+                              },
+                              {
+                                "slotId": "blaine-3",
+                                "position": 3,
+                                "pokemon": {
+                                  "id": 78,
+                                  "nameKo": "날쌩마",
+                                  "nameEn": "Rapidash",
+                                  "types": [
+                                    "fire"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/78.png"
+                                }
+                              },
+                              {
+                                "slotId": "blaine-4",
+                                "position": 4,
+                                "pokemon": {
+                                  "id": 59,
+                                  "nameKo": "윈디",
+                                  "nameEn": "Arcanine",
+                                  "types": [
+                                    "fire"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/59.png"
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "id": "giovanni",
+                            "nameKo": "비주기",
+                            "specialtyType": "ground",
+                            "party": [
+                              {
+                                "slotId": "giovanni-1",
+                                "position": 1,
+                                "pokemon": {
+                                  "id": 111,
+                                  "nameKo": "뿔카노",
+                                  "nameEn": "Rhyhorn",
+                                  "types": [
+                                    "ground",
+                                    "rock"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/111.png"
+                                }
+                              },
+                              {
+                                "slotId": "giovanni-2",
+                                "position": 2,
+                                "pokemon": {
+                                  "id": 51,
+                                  "nameKo": "닥트리오",
+                                  "nameEn": "Dugtrio",
+                                  "types": [
+                                    "ground"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/51.png"
+                                }
+                              },
+                              {
+                                "slotId": "giovanni-3",
+                                "position": 3,
+                                "pokemon": {
+                                  "id": 31,
+                                  "nameKo": "니드퀸",
+                                  "nameEn": "Nidoqueen",
+                                  "types": [
+                                    "poison",
+                                    "ground"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/31.png"
+                                }
+                              },
+                              {
+                                "slotId": "giovanni-4",
+                                "position": 4,
+                                "pokemon": {
+                                  "id": 34,
+                                  "nameKo": "니드킹",
+                                  "nameEn": "Nidoking",
+                                  "types": [
+                                    "poison",
+                                    "ground"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/34.png"
+                                }
+                              },
+                              {
+                                "slotId": "giovanni-5",
+                                "position": 5,
+                                "pokemon": {
+                                  "id": 111,
+                                  "nameKo": "뿔카노",
+                                  "nameEn": "Rhyhorn",
+                                  "types": [
+                                    "ground",
+                                    "rock"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/111.png"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      "meta": {
+                        "requestId": "demo-gyms",
+                        "apiVersion": "0.2.0",
+                        "dataMode": "demo",
+                        "dataVersion": "demo-fixture-v0.2",
+                        "rulesetVersion": "demo-type-stab-v0.2",
+                        "completeness": "sample",
+                        "generatedAt": "2026-11-04T14:00:00+09:00"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "입력 오류 또는 미지원 옵션",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "저장소 일시 오류",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        },
+        "x-status": "proposed"
+      }
+    },
+    "/api/random-team": {
+      "get": {
+        "operationId": "getRandomTeam",
+        "summary": "시드 기반 무작위 엔트리",
+        "tags": [
+          "필수 기능"
+        ],
+        "responses": {
+          "200": {
+            "description": "정상 응답. 빈 목록도 200.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RandomTeamResponse"
+                },
+                "examples": {
+                  "random-seed42": {
+                    "summary": "가상 수신 데이터: random-seed42",
+                    "value": {
+                      "data": {
+                        "seed": 42,
+                        "n": 3,
+                        "legendary": false,
+                        "party": [
+                          {
+                            "slotId": "random42-1",
+                            "position": 1,
+                            "pokemon": {
+                              "id": 94,
+                              "nameKo": "팬텀",
+                              "nameEn": "Gengar",
+                              "types": [
+                                "ghost",
+                                "poison"
+                              ],
+                              "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/94.png"
+                            }
+                          },
+                          {
+                            "slotId": "random42-2",
+                            "position": 2,
+                            "pokemon": {
+                              "id": 134,
+                              "nameKo": "샤미드",
+                              "nameEn": "Vaporeon",
+                              "types": [
+                                "water"
+                              ],
+                              "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/134.png"
+                            }
+                          },
+                          {
+                            "slotId": "random42-3",
+                            "position": 3,
+                            "pokemon": {
+                              "id": 3,
+                              "nameKo": "이상해꽃",
+                              "nameEn": "Venusaur",
+                              "types": [
+                                "grass",
+                                "poison"
+                              ],
+                              "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/3.png"
+                            }
+                          }
+                        ]
+                      },
+                      "meta": {
+                        "requestId": "demo-random",
+                        "apiVersion": "0.2.0",
+                        "dataMode": "demo",
+                        "dataVersion": "demo-fixture-v0.2",
+                        "rulesetVersion": "demo-type-stab-v0.2",
+                        "completeness": "sample",
+                        "generatedAt": "2026-11-04T14:00:00+09:00"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "입력 오류 또는 미지원 옵션",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                },
+                "examples": {
+                  "invalid-n": {
+                    "summary": "가상 수신 데이터: invalid-n",
+                    "value": {
+                      "error": {
+                        "code": "INVALID_INPUT",
+                        "message": "1~6 사이 정수여야 합니다.",
+                        "details": [
+                          {
+                            "field": "n",
+                            "issue": "1~6 사이 정수여야 합니다."
+                          }
+                        ]
+                      },
+                      "meta": {
+                        "requestId": "demo-invalid-n",
+                        "apiVersion": "0.2.0",
+                        "dataMode": "demo",
+                        "dataVersion": "demo-fixture-v0.2",
+                        "rulesetVersion": "demo-type-stab-v0.2",
+                        "completeness": "sample",
+                        "generatedAt": "2026-11-04T14:00:00+09:00"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "저장소 일시 오류",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        },
+        "x-status": "proposed",
+        "parameters": [
+          {
+            "name": "n",
+            "in": "query",
+            "required": false,
+            "description": "",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 6,
+              "default": 3
+            }
+          },
+          {
+            "name": "legendary",
+            "in": "query",
+            "required": false,
+            "description": "true는 포함 허용이며 강제 포함 아님",
+            "schema": {
+              "type": "boolean",
+              "default": false
+            }
+          },
+          {
+            "name": "seed",
+            "in": "query",
+            "required": false,
+            "description": "생략 시 서버 생성 후 응답에 반환",
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4294967295
+            }
+          }
+        ]
+      }
+    },
+    "/api/recommend": {
+      "post": {
+        "operationId": "recommend",
+        "summary": "상대별 및 엔트리 전체 Top3 추천",
+        "tags": [
+          "필수 기능"
+        ],
+        "responses": {
+          "200": {
+            "description": "정상 응답. 빈 목록도 200.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RecommendResponse"
+                },
+                "examples": {
+                  "recommend-koga": {
+                    "summary": "가상 수신 데이터: recommend-koga",
+                    "value": {
+                      "data": {
+                        "opponents": [
+                          {
+                            "slotId": "koga-1",
+                            "position": 1,
+                            "pokemon": {
+                              "id": 109,
+                              "nameKo": "또가스",
+                              "nameEn": "Koffing",
+                              "types": [
+                                "poison"
+                              ],
+                              "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/109.png"
+                            }
+                          },
+                          {
+                            "slotId": "koga-2",
+                            "position": 2,
+                            "pokemon": {
+                              "id": 89,
+                              "nameKo": "질뻐기",
+                              "nameEn": "Muk",
+                              "types": [
+                                "poison"
+                              ],
+                              "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/89.png"
+                            }
+                          },
+                          {
+                            "slotId": "koga-3",
+                            "position": 3,
+                            "pokemon": {
+                              "id": 109,
+                              "nameKo": "또가스",
+                              "nameEn": "Koffing",
+                              "types": [
+                                "poison"
+                              ],
+                              "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/109.png"
+                            }
+                          },
+                          {
+                            "slotId": "koga-4",
+                            "position": 4,
+                            "pokemon": {
+                              "id": 110,
+                              "nameKo": "또도가스",
+                              "nameEn": "Weezing",
+                              "types": [
+                                "poison"
+                              ],
+                              "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/110.png"
+                            }
+                          }
+                        ],
+                        "overallTop3": [
+                          {
+                            "rank": 1,
+                            "pokemon": {
+                              "id": 82,
+                              "nameKo": "레어코일",
+                              "nameEn": "Magneton",
+                              "types": [
+                                "electric",
+                                "steel"
+                              ],
+                              "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/82.png"
+                            },
+                            "score": 3.584963,
+                            "baseStatTotal": 465,
+                            "evolutionFamilyId": "demo-family-82",
+                            "matchups": [
+                              {
+                                "slotId": "koga-1",
+                                "attackMultiplier": 1.5,
+                                "defenseMultiplier": 0,
+                                "stabMultiplier": 1.5,
+                                "bestMove": {
+                                  "id": 84,
+                                  "nameKo": "전기쇼크",
+                                  "type": "electric"
+                                },
+                                "attackLogTerm": 0.584963,
+                                "defenseLogTerm": -3,
+                                "score": 3.584963,
+                                "evidenceIds": [
+                                  "magneton-steel",
+                                  "magneton-immunity"
+                                ],
+                                "warnings": []
+                              },
+                              {
+                                "slotId": "koga-2",
+                                "attackMultiplier": 1.5,
+                                "defenseMultiplier": 0,
+                                "stabMultiplier": 1.5,
+                                "bestMove": {
+                                  "id": 84,
+                                  "nameKo": "전기쇼크",
+                                  "type": "electric"
+                                },
+                                "attackLogTerm": 0.584963,
+                                "defenseLogTerm": -3,
+                                "score": 3.584963,
+                                "evidenceIds": [
+                                  "magneton-steel",
+                                  "magneton-immunity"
+                                ],
+                                "warnings": []
+                              },
+                              {
+                                "slotId": "koga-3",
+                                "attackMultiplier": 1.5,
+                                "defenseMultiplier": 0,
+                                "stabMultiplier": 1.5,
+                                "bestMove": {
+                                  "id": 84,
+                                  "nameKo": "전기쇼크",
+                                  "type": "electric"
+                                },
+                                "attackLogTerm": 0.584963,
+                                "defenseLogTerm": -3,
+                                "score": 3.584963,
+                                "evidenceIds": [
+                                  "magneton-steel",
+                                  "magneton-immunity"
+                                ],
+                                "warnings": []
+                              },
+                              {
+                                "slotId": "koga-4",
+                                "attackMultiplier": 1.5,
+                                "defenseMultiplier": 0,
+                                "stabMultiplier": 1.5,
+                                "bestMove": {
+                                  "id": 84,
+                                  "nameKo": "전기쇼크",
+                                  "type": "electric"
+                                },
+                                "attackLogTerm": 0.584963,
+                                "defenseLogTerm": -3,
+                                "score": 3.584963,
+                                "evidenceIds": [
+                                  "magneton-steel",
+                                  "magneton-immunity"
+                                ],
+                                "warnings": []
+                              }
+                            ]
+                          },
+                          {
+                            "rank": 2,
+                            "pokemon": {
+                              "id": 94,
+                              "nameKo": "팬텀",
+                              "nameEn": "Gengar",
+                              "types": [
+                                "ghost",
+                                "poison"
+                              ],
+                              "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/94.png"
+                            },
+                            "score": 3.0,
+                            "baseStatTotal": 500,
+                            "evolutionFamilyId": "demo-family-94",
+                            "matchups": [
+                              {
+                                "slotId": "koga-1",
+                                "attackMultiplier": 2,
+                                "defenseMultiplier": 0.25,
+                                "stabMultiplier": 1,
+                                "bestMove": {
+                                  "id": 94,
+                                  "nameKo": "사이코키네시스",
+                                  "type": "psychic"
+                                },
+                                "attackLogTerm": 1.0,
+                                "defenseLogTerm": -2.0,
+                                "score": 3.0,
+                                "evidenceIds": [
+                                  "gengar-poison"
+                                ],
+                                "warnings": []
+                              },
+                              {
+                                "slotId": "koga-2",
+                                "attackMultiplier": 2,
+                                "defenseMultiplier": 0.25,
+                                "stabMultiplier": 1,
+                                "bestMove": {
+                                  "id": 94,
+                                  "nameKo": "사이코키네시스",
+                                  "type": "psychic"
+                                },
+                                "attackLogTerm": 1.0,
+                                "defenseLogTerm": -2.0,
+                                "score": 3.0,
+                                "evidenceIds": [
+                                  "gengar-poison"
+                                ],
+                                "warnings": []
+                              },
+                              {
+                                "slotId": "koga-3",
+                                "attackMultiplier": 2,
+                                "defenseMultiplier": 0.25,
+                                "stabMultiplier": 1,
+                                "bestMove": {
+                                  "id": 94,
+                                  "nameKo": "사이코키네시스",
+                                  "type": "psychic"
+                                },
+                                "attackLogTerm": 1.0,
+                                "defenseLogTerm": -2.0,
+                                "score": 3.0,
+                                "evidenceIds": [
+                                  "gengar-poison"
+                                ],
+                                "warnings": []
+                              },
+                              {
+                                "slotId": "koga-4",
+                                "attackMultiplier": 2,
+                                "defenseMultiplier": 0.25,
+                                "stabMultiplier": 1,
+                                "bestMove": {
+                                  "id": 94,
+                                  "nameKo": "사이코키네시스",
+                                  "type": "psychic"
+                                },
+                                "attackLogTerm": 1.0,
+                                "defenseLogTerm": -2.0,
+                                "score": 3.0,
+                                "evidenceIds": [
+                                  "gengar-poison"
+                                ],
+                                "warnings": []
+                              }
+                            ]
+                          },
+                          {
+                            "rank": 3,
+                            "pokemon": {
+                              "id": 76,
+                              "nameKo": "딱구리",
+                              "nameEn": "Golem",
+                              "types": [
+                                "rock",
+                                "ground"
+                              ],
+                              "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/76.png"
+                            },
+                            "score": 2.834963,
+                            "baseStatTotal": 495,
+                            "evolutionFamilyId": "demo-family-76",
+                            "matchups": [
+                              {
+                                "slotId": "koga-1",
+                                "attackMultiplier": 1.5,
+                                "defenseMultiplier": 0.25,
+                                "stabMultiplier": 1.5,
+                                "bestMove": {
+                                  "id": 88,
+                                  "nameKo": "돌떨구기",
+                                  "type": "rock"
+                                },
+                                "attackLogTerm": 0.584963,
+                                "defenseLogTerm": -2.0,
+                                "score": 2.584963,
+                                "evidenceIds": [
+                                  "golem-ground"
+                                ],
+                                "warnings": [
+                                  {
+                                    "code": "POSSIBLE_ABILITY_IMMUNITY",
+                                    "slotId": "koga-1",
+                                    "abilityId": 26,
+                                    "abilityNameKo": "부유",
+                                    "excludedMoveTypes": [
+                                      "ground"
+                                    ],
+                                    "certainty": "possible",
+                                    "message": "부유 가능성을 고려하여 이 슬롯에서는 땅 기술을 제외합니다."
+                                  }
+                                ]
+                              },
+                              {
+                                "slotId": "koga-2",
+                                "attackMultiplier": 3,
+                                "defenseMultiplier": 0.25,
+                                "stabMultiplier": 1.5,
+                                "bestMove": {
+                                  "id": 89,
+                                  "nameKo": "지진",
+                                  "type": "ground"
+                                },
+                                "attackLogTerm": 1.584963,
+                                "defenseLogTerm": -2.0,
+                                "score": 3.584963,
+                                "evidenceIds": [
+                                  "golem-ground"
+                                ],
+                                "warnings": []
+                              },
+                              {
+                                "slotId": "koga-3",
+                                "attackMultiplier": 1.5,
+                                "defenseMultiplier": 0.25,
+                                "stabMultiplier": 1.5,
+                                "bestMove": {
+                                  "id": 88,
+                                  "nameKo": "돌떨구기",
+                                  "type": "rock"
+                                },
+                                "attackLogTerm": 0.584963,
+                                "defenseLogTerm": -2.0,
+                                "score": 2.584963,
+                                "evidenceIds": [
+                                  "golem-ground"
+                                ],
+                                "warnings": [
+                                  {
+                                    "code": "POSSIBLE_ABILITY_IMMUNITY",
+                                    "slotId": "koga-3",
+                                    "abilityId": 26,
+                                    "abilityNameKo": "부유",
+                                    "excludedMoveTypes": [
+                                      "ground"
+                                    ],
+                                    "certainty": "possible",
+                                    "message": "부유 가능성을 고려하여 이 슬롯에서는 땅 기술을 제외합니다."
+                                  }
+                                ]
+                              },
+                              {
+                                "slotId": "koga-4",
+                                "attackMultiplier": 1.5,
+                                "defenseMultiplier": 0.25,
+                                "stabMultiplier": 1.5,
+                                "bestMove": {
+                                  "id": 88,
+                                  "nameKo": "돌떨구기",
+                                  "type": "rock"
+                                },
+                                "attackLogTerm": 0.584963,
+                                "defenseLogTerm": -2.0,
+                                "score": 2.584963,
+                                "evidenceIds": [
+                                  "golem-ground"
+                                ],
+                                "warnings": [
+                                  {
+                                    "code": "POSSIBLE_ABILITY_IMMUNITY",
+                                    "slotId": "koga-4",
+                                    "abilityId": 26,
+                                    "abilityNameKo": "부유",
+                                    "excludedMoveTypes": [
+                                      "ground"
+                                    ],
+                                    "certainty": "possible",
+                                    "message": "부유 가능성을 고려하여 이 슬롯에서는 땅 기술을 제외합니다."
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ],
+                        "perOpponent": [
+                          {
+                            "slotId": "koga-1",
+                            "top3": [
+                              {
+                                "rank": 1,
+                                "pokemon": {
+                                  "id": 82,
+                                  "nameKo": "레어코일",
+                                  "nameEn": "Magneton",
+                                  "types": [
+                                    "electric",
+                                    "steel"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/82.png"
+                                },
+                                "score": 3.584963,
+                                "baseStatTotal": 465,
+                                "evolutionFamilyId": "demo-family-82",
+                                "matchups": [
+                                  {
+                                    "slotId": "koga-1",
+                                    "attackMultiplier": 1.5,
+                                    "defenseMultiplier": 0,
+                                    "stabMultiplier": 1.5,
+                                    "bestMove": {
+                                      "id": 84,
+                                      "nameKo": "전기쇼크",
+                                      "type": "electric"
+                                    },
+                                    "attackLogTerm": 0.584963,
+                                    "defenseLogTerm": -3,
+                                    "score": 3.584963,
+                                    "evidenceIds": [
+                                      "magneton-steel",
+                                      "magneton-immunity"
+                                    ],
+                                    "warnings": []
+                                  }
+                                ]
+                              },
+                              {
+                                "rank": 2,
+                                "pokemon": {
+                                  "id": 94,
+                                  "nameKo": "팬텀",
+                                  "nameEn": "Gengar",
+                                  "types": [
+                                    "ghost",
+                                    "poison"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/94.png"
+                                },
+                                "score": 3.0,
+                                "baseStatTotal": 500,
+                                "evolutionFamilyId": "demo-family-94",
+                                "matchups": [
+                                  {
+                                    "slotId": "koga-1",
+                                    "attackMultiplier": 2,
+                                    "defenseMultiplier": 0.25,
+                                    "stabMultiplier": 1,
+                                    "bestMove": {
+                                      "id": 94,
+                                      "nameKo": "사이코키네시스",
+                                      "type": "psychic"
+                                    },
+                                    "attackLogTerm": 1.0,
+                                    "defenseLogTerm": -2.0,
+                                    "score": 3.0,
+                                    "evidenceIds": [
+                                      "gengar-poison"
+                                    ],
+                                    "warnings": []
+                                  }
+                                ]
+                              },
+                              {
+                                "rank": 3,
+                                "pokemon": {
+                                  "id": 76,
+                                  "nameKo": "딱구리",
+                                  "nameEn": "Golem",
+                                  "types": [
+                                    "rock",
+                                    "ground"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/76.png"
+                                },
+                                "score": 2.584963,
+                                "baseStatTotal": 495,
+                                "evolutionFamilyId": "demo-family-76",
+                                "matchups": [
+                                  {
+                                    "slotId": "koga-1",
+                                    "attackMultiplier": 1.5,
+                                    "defenseMultiplier": 0.25,
+                                    "stabMultiplier": 1.5,
+                                    "bestMove": {
+                                      "id": 88,
+                                      "nameKo": "돌떨구기",
+                                      "type": "rock"
+                                    },
+                                    "attackLogTerm": 0.584963,
+                                    "defenseLogTerm": -2.0,
+                                    "score": 2.584963,
+                                    "evidenceIds": [
+                                      "golem-ground"
+                                    ],
+                                    "warnings": [
+                                      {
+                                        "code": "POSSIBLE_ABILITY_IMMUNITY",
+                                        "slotId": "koga-1",
+                                        "abilityId": 26,
+                                        "abilityNameKo": "부유",
+                                        "excludedMoveTypes": [
+                                          "ground"
+                                        ],
+                                        "certainty": "possible",
+                                        "message": "부유 가능성을 고려하여 이 슬롯에서는 땅 기술을 제외합니다."
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "slotId": "koga-2",
+                            "top3": [
+                              {
+                                "rank": 1,
+                                "pokemon": {
+                                  "id": 76,
+                                  "nameKo": "딱구리",
+                                  "nameEn": "Golem",
+                                  "types": [
+                                    "rock",
+                                    "ground"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/76.png"
+                                },
+                                "score": 3.584963,
+                                "baseStatTotal": 495,
+                                "evolutionFamilyId": "demo-family-76",
+                                "matchups": [
+                                  {
+                                    "slotId": "koga-2",
+                                    "attackMultiplier": 3,
+                                    "defenseMultiplier": 0.25,
+                                    "stabMultiplier": 1.5,
+                                    "bestMove": {
+                                      "id": 89,
+                                      "nameKo": "지진",
+                                      "type": "ground"
+                                    },
+                                    "attackLogTerm": 1.584963,
+                                    "defenseLogTerm": -2.0,
+                                    "score": 3.584963,
+                                    "evidenceIds": [
+                                      "golem-ground"
+                                    ],
+                                    "warnings": []
+                                  }
+                                ]
+                              },
+                              {
+                                "rank": 2,
+                                "pokemon": {
+                                  "id": 82,
+                                  "nameKo": "레어코일",
+                                  "nameEn": "Magneton",
+                                  "types": [
+                                    "electric",
+                                    "steel"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/82.png"
+                                },
+                                "score": 3.584963,
+                                "baseStatTotal": 465,
+                                "evolutionFamilyId": "demo-family-82",
+                                "matchups": [
+                                  {
+                                    "slotId": "koga-2",
+                                    "attackMultiplier": 1.5,
+                                    "defenseMultiplier": 0,
+                                    "stabMultiplier": 1.5,
+                                    "bestMove": {
+                                      "id": 84,
+                                      "nameKo": "전기쇼크",
+                                      "type": "electric"
+                                    },
+                                    "attackLogTerm": 0.584963,
+                                    "defenseLogTerm": -3,
+                                    "score": 3.584963,
+                                    "evidenceIds": [
+                                      "magneton-steel",
+                                      "magneton-immunity"
+                                    ],
+                                    "warnings": []
+                                  }
+                                ]
+                              },
+                              {
+                                "rank": 3,
+                                "pokemon": {
+                                  "id": 94,
+                                  "nameKo": "팬텀",
+                                  "nameEn": "Gengar",
+                                  "types": [
+                                    "ghost",
+                                    "poison"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/94.png"
+                                },
+                                "score": 3.0,
+                                "baseStatTotal": 500,
+                                "evolutionFamilyId": "demo-family-94",
+                                "matchups": [
+                                  {
+                                    "slotId": "koga-2",
+                                    "attackMultiplier": 2,
+                                    "defenseMultiplier": 0.25,
+                                    "stabMultiplier": 1,
+                                    "bestMove": {
+                                      "id": 94,
+                                      "nameKo": "사이코키네시스",
+                                      "type": "psychic"
+                                    },
+                                    "attackLogTerm": 1.0,
+                                    "defenseLogTerm": -2.0,
+                                    "score": 3.0,
+                                    "evidenceIds": [
+                                      "gengar-poison"
+                                    ],
+                                    "warnings": []
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "slotId": "koga-3",
+                            "top3": [
+                              {
+                                "rank": 1,
+                                "pokemon": {
+                                  "id": 82,
+                                  "nameKo": "레어코일",
+                                  "nameEn": "Magneton",
+                                  "types": [
+                                    "electric",
+                                    "steel"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/82.png"
+                                },
+                                "score": 3.584963,
+                                "baseStatTotal": 465,
+                                "evolutionFamilyId": "demo-family-82",
+                                "matchups": [
+                                  {
+                                    "slotId": "koga-3",
+                                    "attackMultiplier": 1.5,
+                                    "defenseMultiplier": 0,
+                                    "stabMultiplier": 1.5,
+                                    "bestMove": {
+                                      "id": 84,
+                                      "nameKo": "전기쇼크",
+                                      "type": "electric"
+                                    },
+                                    "attackLogTerm": 0.584963,
+                                    "defenseLogTerm": -3,
+                                    "score": 3.584963,
+                                    "evidenceIds": [
+                                      "magneton-steel",
+                                      "magneton-immunity"
+                                    ],
+                                    "warnings": []
+                                  }
+                                ]
+                              },
+                              {
+                                "rank": 2,
+                                "pokemon": {
+                                  "id": 94,
+                                  "nameKo": "팬텀",
+                                  "nameEn": "Gengar",
+                                  "types": [
+                                    "ghost",
+                                    "poison"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/94.png"
+                                },
+                                "score": 3.0,
+                                "baseStatTotal": 500,
+                                "evolutionFamilyId": "demo-family-94",
+                                "matchups": [
+                                  {
+                                    "slotId": "koga-3",
+                                    "attackMultiplier": 2,
+                                    "defenseMultiplier": 0.25,
+                                    "stabMultiplier": 1,
+                                    "bestMove": {
+                                      "id": 94,
+                                      "nameKo": "사이코키네시스",
+                                      "type": "psychic"
+                                    },
+                                    "attackLogTerm": 1.0,
+                                    "defenseLogTerm": -2.0,
+                                    "score": 3.0,
+                                    "evidenceIds": [
+                                      "gengar-poison"
+                                    ],
+                                    "warnings": []
+                                  }
+                                ]
+                              },
+                              {
+                                "rank": 3,
+                                "pokemon": {
+                                  "id": 76,
+                                  "nameKo": "딱구리",
+                                  "nameEn": "Golem",
+                                  "types": [
+                                    "rock",
+                                    "ground"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/76.png"
+                                },
+                                "score": 2.584963,
+                                "baseStatTotal": 495,
+                                "evolutionFamilyId": "demo-family-76",
+                                "matchups": [
+                                  {
+                                    "slotId": "koga-3",
+                                    "attackMultiplier": 1.5,
+                                    "defenseMultiplier": 0.25,
+                                    "stabMultiplier": 1.5,
+                                    "bestMove": {
+                                      "id": 88,
+                                      "nameKo": "돌떨구기",
+                                      "type": "rock"
+                                    },
+                                    "attackLogTerm": 0.584963,
+                                    "defenseLogTerm": -2.0,
+                                    "score": 2.584963,
+                                    "evidenceIds": [
+                                      "golem-ground"
+                                    ],
+                                    "warnings": [
+                                      {
+                                        "code": "POSSIBLE_ABILITY_IMMUNITY",
+                                        "slotId": "koga-3",
+                                        "abilityId": 26,
+                                        "abilityNameKo": "부유",
+                                        "excludedMoveTypes": [
+                                          "ground"
+                                        ],
+                                        "certainty": "possible",
+                                        "message": "부유 가능성을 고려하여 이 슬롯에서는 땅 기술을 제외합니다."
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "slotId": "koga-4",
+                            "top3": [
+                              {
+                                "rank": 1,
+                                "pokemon": {
+                                  "id": 82,
+                                  "nameKo": "레어코일",
+                                  "nameEn": "Magneton",
+                                  "types": [
+                                    "electric",
+                                    "steel"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/82.png"
+                                },
+                                "score": 3.584963,
+                                "baseStatTotal": 465,
+                                "evolutionFamilyId": "demo-family-82",
+                                "matchups": [
+                                  {
+                                    "slotId": "koga-4",
+                                    "attackMultiplier": 1.5,
+                                    "defenseMultiplier": 0,
+                                    "stabMultiplier": 1.5,
+                                    "bestMove": {
+                                      "id": 84,
+                                      "nameKo": "전기쇼크",
+                                      "type": "electric"
+                                    },
+                                    "attackLogTerm": 0.584963,
+                                    "defenseLogTerm": -3,
+                                    "score": 3.584963,
+                                    "evidenceIds": [
+                                      "magneton-steel",
+                                      "magneton-immunity"
+                                    ],
+                                    "warnings": []
+                                  }
+                                ]
+                              },
+                              {
+                                "rank": 2,
+                                "pokemon": {
+                                  "id": 94,
+                                  "nameKo": "팬텀",
+                                  "nameEn": "Gengar",
+                                  "types": [
+                                    "ghost",
+                                    "poison"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/94.png"
+                                },
+                                "score": 3.0,
+                                "baseStatTotal": 500,
+                                "evolutionFamilyId": "demo-family-94",
+                                "matchups": [
+                                  {
+                                    "slotId": "koga-4",
+                                    "attackMultiplier": 2,
+                                    "defenseMultiplier": 0.25,
+                                    "stabMultiplier": 1,
+                                    "bestMove": {
+                                      "id": 94,
+                                      "nameKo": "사이코키네시스",
+                                      "type": "psychic"
+                                    },
+                                    "attackLogTerm": 1.0,
+                                    "defenseLogTerm": -2.0,
+                                    "score": 3.0,
+                                    "evidenceIds": [
+                                      "gengar-poison"
+                                    ],
+                                    "warnings": []
+                                  }
+                                ]
+                              },
+                              {
+                                "rank": 3,
+                                "pokemon": {
+                                  "id": 76,
+                                  "nameKo": "딱구리",
+                                  "nameEn": "Golem",
+                                  "types": [
+                                    "rock",
+                                    "ground"
+                                  ],
+                                  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/76.png"
+                                },
+                                "score": 2.584963,
+                                "baseStatTotal": 495,
+                                "evolutionFamilyId": "demo-family-76",
+                                "matchups": [
+                                  {
+                                    "slotId": "koga-4",
+                                    "attackMultiplier": 1.5,
+                                    "defenseMultiplier": 0.25,
+                                    "stabMultiplier": 1.5,
+                                    "bestMove": {
+                                      "id": 88,
+                                      "nameKo": "돌떨구기",
+                                      "type": "rock"
+                                    },
+                                    "attackLogTerm": 0.584963,
+                                    "defenseLogTerm": -2.0,
+                                    "score": 2.584963,
+                                    "evidenceIds": [
+                                      "golem-ground"
+                                    ],
+                                    "warnings": [
+                                      {
+                                        "code": "POSSIBLE_ABILITY_IMMUNITY",
+                                        "slotId": "koga-4",
+                                        "abilityId": 26,
+                                        "abilityNameKo": "부유",
+                                        "excludedMoveTypes": [
+                                          "ground"
+                                        ],
+                                        "certainty": "possible",
+                                        "message": "부유 가능성을 고려하여 이 슬롯에서는 땅 기술을 제외합니다."
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ],
+                        "evidence": [
+                          {
+                            "id": "magneton-steel",
+                            "sourceKind": "original",
+                            "graphIri": "https://example.org/pokemon-demo/graph/original",
+                            "subject": "https://example.org/pokemon-demo/magneton",
+                            "predicate": "https://example.org/pokemon-demo/hasType",
+                            "object": {
+                              "kind": "iri",
+                              "value": "https://example.org/pokemon-demo/steel"
+                            },
+                            "label": "레어코일은 강철 타입",
+                            "ruleId": null
+                          },
+                          {
+                            "id": "magneton-immunity",
+                            "sourceKind": "inferred",
+                            "graphIri": "https://example.org/pokemon-demo/graph/inferred",
+                            "subject": "https://example.org/pokemon-demo/magneton",
+                            "predicate": "https://example.org/pokemon-demo/immuneTo",
+                            "object": {
+                              "kind": "iri",
+                              "value": "https://example.org/pokemon-demo/poison"
+                            },
+                            "label": "레어코일은 독 공격에 면역",
+                            "ruleId": "demo-immunity-rule"
+                          },
+                          {
+                            "id": "gengar-poison",
+                            "sourceKind": "original",
+                            "graphIri": "https://example.org/pokemon-demo/graph/original",
+                            "subject": "https://example.org/pokemon-demo/gengar",
+                            "predicate": "https://example.org/pokemon-demo/hasType",
+                            "object": {
+                              "kind": "iri",
+                              "value": "https://example.org/pokemon-demo/poison"
+                            },
+                            "label": "팬텀은 독 타입",
+                            "ruleId": null
+                          },
+                          {
+                            "id": "golem-ground",
+                            "sourceKind": "original",
+                            "graphIri": "https://example.org/pokemon-demo/graph/original",
+                            "subject": "https://example.org/pokemon-demo/golem",
+                            "predicate": "https://example.org/pokemon-demo/hasType",
+                            "object": {
+                              "kind": "iri",
+                              "value": "https://example.org/pokemon-demo/ground"
+                            },
+                            "label": "딱구리는 땅 타입",
+                            "ruleId": null
+                          }
+                        ],
+                        "assumptions": [
+                          "후보는 데모 3종만 사용; 전체 151종 최적 순위를 검증하지 않음",
+                          "상대는 자신의 타입 기술로 공격",
+                          "자속 1.5배; 0배의 로그 항은 -3",
+                          "특성 면역 가능성이 있는 공격 기술 제외; 숨겨진 특성 제외 제안",
+                          "기술 습득 가능 여부/세대 규칙은 실제 서버 검증 전"
+                        ]
+                      },
+                      "meta": {
+                        "requestId": "demo-recommend-koga",
+                        "apiVersion": "0.2.0",
+                        "dataMode": "demo",
+                        "dataVersion": "demo-fixture-v0.2",
+                        "rulesetVersion": "demo-type-stab-v0.2",
+                        "completeness": "sample",
+                        "generatedAt": "2026-11-04T14:00:00+09:00"
+                      }
+                    }
+                  },
+                  "recommend-empty": {
+                    "summary": "가상 수신 데이터: recommend-empty",
+                    "value": {
+                      "data": {
+                        "opponents": [
+                          {
+                            "slotId": "koga-1",
+                            "position": 1,
+                            "pokemon": {
+                              "id": 109,
+                              "nameKo": "또가스",
+                              "nameEn": "Koffing",
+                              "types": [
+                                "poison"
+                              ],
+                              "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/109.png"
+                            }
+                          },
+                          {
+                            "slotId": "koga-2",
+                            "position": 2,
+                            "pokemon": {
+                              "id": 89,
+                              "nameKo": "질뻐기",
+                              "nameEn": "Muk",
+                              "types": [
+                                "poison"
+                              ],
+                              "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/89.png"
+                            }
+                          },
+                          {
+                            "slotId": "koga-3",
+                            "position": 3,
+                            "pokemon": {
+                              "id": 109,
+                              "nameKo": "또가스",
+                              "nameEn": "Koffing",
+                              "types": [
+                                "poison"
+                              ],
+                              "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/109.png"
+                            }
+                          },
+                          {
+                            "slotId": "koga-4",
+                            "position": 4,
+                            "pokemon": {
+                              "id": 110,
+                              "nameKo": "또도가스",
+                              "nameEn": "Weezing",
+                              "types": [
+                                "poison"
+                              ],
+                              "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/110.png"
+                            }
+                          }
+                        ],
+                        "overallTop3": [],
+                        "perOpponent": [
+                          {
+                            "slotId": "koga-1",
+                            "top3": []
+                          },
+                          {
+                            "slotId": "koga-2",
+                            "top3": []
+                          },
+                          {
+                            "slotId": "koga-3",
+                            "top3": []
+                          },
+                          {
+                            "slotId": "koga-4",
+                            "top3": []
+                          }
+                        ],
+                        "evidence": [],
+                        "assumptions": [
+                          "후보는 데모 3종만 사용; 전체 151종 최적 순위를 검증하지 않음",
+                          "상대는 자신의 타입 기술로 공격",
+                          "자속 1.5배; 0배의 로그 항은 -3",
+                          "특성 면역 가능성이 있는 공격 기술 제외; 숨겨진 특성 제외 제안",
+                          "기술 습득 가능 여부/세대 규칙은 실제 서버 검증 전"
+                        ]
+                      },
+                      "meta": {
+                        "requestId": "demo-recommend-empty",
+                        "apiVersion": "0.2.0",
+                        "dataMode": "demo",
+                        "dataVersion": "demo-fixture-v0.2",
+                        "rulesetVersion": "demo-type-stab-v0.2",
+                        "completeness": "sample",
+                        "generatedAt": "2026-11-04T14:00:00+09:00"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "입력 오류 또는 미지원 옵션",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "저장소 일시 오류",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                },
+                "examples": {
+                  "recommend-unavailable": {
+                    "summary": "가상 수신 데이터: recommend-unavailable",
+                    "value": {
+                      "error": {
+                        "code": "UPSTREAM_UNAVAILABLE",
+                        "message": "데이터 저장소에 연결할 수 없습니다.",
+                        "details": [
+                          {
+                            "field": "upstream",
+                            "issue": "데이터 저장소에 연결할 수 없습니다."
+                          }
+                        ]
+                      },
+                      "meta": {
+                        "requestId": "demo-recommend-unavailable",
+                        "apiVersion": "0.2.0",
+                        "dataMode": "demo",
+                        "dataVersion": "demo-fixture-v0.2",
+                        "rulesetVersion": "demo-type-stab-v0.2",
+                        "completeness": "sample",
+                        "generatedAt": "2026-11-04T14:00:00+09:00"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "504": {
+            "description": "질의 제한 시간 초과",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        },
+        "x-status": "proposed",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RecommendRequest"
+              },
+              "examples": {
+                "recommend-koga": {
+                  "value": {
+                    "opponents": [
+                      {
+                        "slotId": "koga-1",
+                        "position": 1,
+                        "pokemonId": 109
+                      },
+                      {
+                        "slotId": "koga-2",
+                        "position": 2,
+                        "pokemonId": 89
+                      },
+                      {
+                        "slotId": "koga-3",
+                        "position": 3,
+                        "pokemonId": 109
+                      },
+                      {
+                        "slotId": "koga-4",
+                        "position": 4,
+                        "pokemonId": 110
+                      }
+                    ]
+                  }
+                },
+                "recommend-empty": {
+                  "value": {
+                    "opponents": [
+                      {
+                        "slotId": "koga-1",
+                        "position": 1,
+                        "pokemonId": 109
+                      },
+                      {
+                        "slotId": "koga-2",
+                        "position": 2,
+                        "pokemonId": 89
+                      },
+                      {
+                        "slotId": "koga-3",
+                        "position": 3,
+                        "pokemonId": 109
+                      },
+                      {
+                        "slotId": "koga-4",
+                        "position": 4,
+                        "pokemonId": 110
+                      }
+                    ]
+                  }
+                },
+                "recommend-unavailable": {
+                  "value": {
+                    "opponents": [
+                      {
+                        "slotId": "koga-1",
+                        "position": 1,
+                        "pokemonId": 109
+                      },
+                      {
+                        "slotId": "koga-2",
+                        "position": 2,
+                        "pokemonId": 89
+                      },
+                      {
+                        "slotId": "koga-3",
+                        "position": 3,
+                        "pokemonId": 109
+                      },
+                      {
+                        "slotId": "koga-4",
+                        "position": 4,
+                        "pokemonId": 110
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/pokemon/{id}": {
+      "get": {
+        "operationId": "getPokemon",
+        "summary": "포켓몬 상세",
+        "tags": [
+          "필수 기능"
+        ],
+        "responses": {
+          "200": {
+            "description": "정상 응답. 빈 목록도 200.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PokemonDetailResponse"
+                },
+                "examples": {
+                  "pokemon-82": {
+                    "summary": "가상 수신 데이터: pokemon-82",
+                    "value": {
+                      "data": {
+                        "pokemon": {
+                          "id": 82,
+                          "nameKo": "레어코일",
+                          "nameEn": "Magneton",
+                          "types": [
+                            "electric",
+                            "steel"
+                          ],
+                          "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/82.png"
+                        },
+                        "stats": {
+                          "hp": 50,
+                          "attack": 60,
+                          "defense": 95,
+                          "specialAttack": 120,
+                          "specialDefense": 70,
+                          "speed": 70
+                        },
+                        "abilities": [
+                          {
+                            "id": 42,
+                            "nameKo": "자력",
+                            "isHidden": false,
+                            "immunityTypes": [],
+                            "evidenceIds": []
+                          }
+                        ],
+                        "evolution": {
+                          "nodes": [
+                            {
+                              "id": 81,
+                              "nameKo": "코일",
+                              "nameEn": "Magnemite",
+                              "types": [
+                                "electric",
+                                "steel"
+                              ],
+                              "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/81.png"
+                            },
+                            {
+                              "id": 82,
+                              "nameKo": "레어코일",
+                              "nameEn": "Magneton",
+                              "types": [
+                                "electric",
+                                "steel"
+                              ],
+                              "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/82.png"
+                            }
+                          ],
+                          "edges": [
+                            {
+                              "fromPokemonId": 81,
+                              "toPokemonId": 82,
+                              "trigger": "level",
+                              "minLevel": 30,
+                              "itemNameKo": null,
+                              "conditionLabel": "레벨 30",
+                              "evidenceIds": [
+                                "magnemite-evolve"
+                              ]
+                            }
+                          ]
+                        },
+                        "defensiveTypeMatchups": [
+                          {
+                            "attackType": "normal",
+                            "multiplier": 0.5,
+                            "evidenceIds": []
+                          },
+                          {
+                            "attackType": "fire",
+                            "multiplier": 2.0,
+                            "evidenceIds": []
+                          },
+                          {
+                            "attackType": "water",
+                            "multiplier": 1.0,
+                            "evidenceIds": []
+                          },
+                          {
+                            "attackType": "electric",
+                            "multiplier": 0.5,
+                            "evidenceIds": []
+                          },
+                          {
+                            "attackType": "grass",
+                            "multiplier": 0.5,
+                            "evidenceIds": []
+                          },
+                          {
+                            "attackType": "ice",
+                            "multiplier": 0.5,
+                            "evidenceIds": []
+                          },
+                          {
+                            "attackType": "fighting",
+                            "multiplier": 2.0,
+                            "evidenceIds": []
+                          },
+                          {
+                            "attackType": "poison",
+                            "multiplier": 0.0,
+                            "evidenceIds": [
+                              "magneton-immunity"
+                            ]
+                          },
+                          {
+                            "attackType": "ground",
+                            "multiplier": 4.0,
+                            "evidenceIds": []
+                          },
+                          {
+                            "attackType": "flying",
+                            "multiplier": 0.25,
+                            "evidenceIds": []
+                          },
+                          {
+                            "attackType": "psychic",
+                            "multiplier": 0.5,
+                            "evidenceIds": []
+                          },
+                          {
+                            "attackType": "bug",
+                            "multiplier": 0.5,
+                            "evidenceIds": []
+                          },
+                          {
+                            "attackType": "rock",
+                            "multiplier": 0.5,
+                            "evidenceIds": []
+                          },
+                          {
+                            "attackType": "ghost",
+                            "multiplier": 1.0,
+                            "evidenceIds": []
+                          },
+                          {
+                            "attackType": "dragon",
+                            "multiplier": 0.5,
+                            "evidenceIds": []
+                          },
+                          {
+                            "attackType": "dark",
+                            "multiplier": 1.0,
+                            "evidenceIds": []
+                          },
+                          {
+                            "attackType": "steel",
+                            "multiplier": 0.25,
+                            "evidenceIds": []
+                          },
+                          {
+                            "attackType": "fairy",
+                            "multiplier": 0.5,
+                            "evidenceIds": []
+                          }
+                        ],
+                        "stabMoves": [
+                          {
+                            "move": {
+                              "id": 84,
+                              "nameKo": "전기쇼크",
+                              "type": "electric"
+                            },
+                            "method": "level-up",
+                            "level": 1,
+                            "stabMultiplier": 1.5,
+                            "evidenceIds": [
+                              "magneton-learn"
+                            ]
+                          }
+                        ],
+                        "evidence": [
+                          {
+                            "id": "magneton-steel",
+                            "sourceKind": "original",
+                            "graphIri": "https://example.org/pokemon-demo/graph/original",
+                            "subject": "https://example.org/pokemon-demo/magneton",
+                            "predicate": "https://example.org/pokemon-demo/hasType",
+                            "object": {
+                              "kind": "iri",
+                              "value": "https://example.org/pokemon-demo/steel"
+                            },
+                            "label": "레어코일은 강철 타입",
+                            "ruleId": null
+                          },
+                          {
+                            "id": "magneton-immunity",
+                            "sourceKind": "inferred",
+                            "graphIri": "https://example.org/pokemon-demo/graph/inferred",
+                            "subject": "https://example.org/pokemon-demo/magneton",
+                            "predicate": "https://example.org/pokemon-demo/immuneTo",
+                            "object": {
+                              "kind": "iri",
+                              "value": "https://example.org/pokemon-demo/poison"
+                            },
+                            "label": "레어코일은 독 공격에 면역",
+                            "ruleId": "demo-immunity-rule"
+                          },
+                          {
+                            "id": "magnemite-evolve",
+                            "sourceKind": "original",
+                            "graphIri": "https://example.org/pokemon-demo/graph/original",
+                            "subject": "https://example.org/pokemon-demo/magnemite",
+                            "predicate": "https://example.org/pokemon-demo/evolvesTo",
+                            "object": {
+                              "kind": "iri",
+                              "value": "https://example.org/pokemon-demo/magneton"
+                            },
+                            "label": "코일에서 레어코일로 진화",
+                            "ruleId": null
+                          },
+                          {
+                            "id": "magneton-learn",
+                            "sourceKind": "original",
+                            "graphIri": "https://example.org/pokemon-demo/graph/original",
+                            "subject": "https://example.org/pokemon-demo/magneton",
+                            "predicate": "https://example.org/pokemon-demo/learnsMove",
+                            "object": {
+                              "kind": "iri",
+                              "value": "https://example.org/pokemon-demo/thunder-shock"
+                            },
+                            "label": "레어코일의 전기쇼크 습득 예시",
+                            "ruleId": null
+                          }
+                        ]
+                      },
+                      "meta": {
+                        "requestId": "demo-pokemon-82",
+                        "apiVersion": "0.2.0",
+                        "dataMode": "demo",
+                        "dataVersion": "demo-fixture-v0.2",
+                        "rulesetVersion": "demo-type-stab-v0.2",
+                        "completeness": "sample",
+                        "generatedAt": "2026-11-04T14:00:00+09:00"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "리소스 없음",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                },
+                "examples": {
+                  "not-found": {
+                    "summary": "가상 수신 데이터: not-found",
+                    "value": {
+                      "error": {
+                        "code": "NOT_FOUND",
+                        "message": "해당 데이터셋에서 포켓몬을 찾지 못했습니다.",
+                        "details": [
+                          {
+                            "field": "id",
+                            "issue": "해당 데이터셋에서 포켓몬을 찾지 못했습니다."
+                          }
+                        ]
+                      },
+                      "meta": {
+                        "requestId": "demo-not-found",
+                        "apiVersion": "0.2.0",
+                        "dataMode": "demo",
+                        "dataVersion": "demo-fixture-v0.2",
+                        "rulesetVersion": "demo-type-stab-v0.2",
+                        "completeness": "sample",
+                        "generatedAt": "2026-11-04T14:00:00+09:00"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "입력 오류 또는 미지원 옵션",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "저장소 일시 오류",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        },
+        "x-status": "proposed",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "description": "도감 번호",
+            "schema": {
+              "$ref": "#/components/schemas/PokemonId"
+            }
+          }
+        ]
+      }
+    },
+    "/api/pokemon": {
+      "get": {
+        "operationId": "listPokemon",
+        "summary": "도감 목록 검색",
+        "tags": [
+          "선택 기능"
+        ],
+        "responses": {
+          "200": {
+            "description": "정상 응답. 빈 목록도 200.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PokemonListResponse"
+                },
+                "examples": {
+                  "pokemon-search": {
+                    "summary": "가상 수신 데이터: pokemon-search",
+                    "value": {
+                      "data": {
+                        "items": [
+                          {
+                            "id": 82,
+                            "nameKo": "레어코일",
+                            "nameEn": "Magneton",
+                            "types": [
+                              "electric",
+                              "steel"
+                            ],
+                            "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/82.png"
+                          }
+                        ],
+                        "page": 1,
+                        "pageSize": 24,
+                        "total": 1
+                      },
+                      "meta": {
+                        "requestId": "demo-pokemon-search",
+                        "apiVersion": "0.2.0",
+                        "dataMode": "demo",
+                        "dataVersion": "demo-fixture-v0.2",
+                        "rulesetVersion": "demo-type-stab-v0.2",
+                        "completeness": "sample",
+                        "generatedAt": "2026-11-04T14:00:00+09:00"
+                      }
+                    }
+                  },
+                  "pokemon-empty": {
+                    "summary": "가상 수신 데이터: pokemon-empty",
+                    "value": {
+                      "data": {
+                        "items": [],
+                        "page": 1,
+                        "pageSize": 24,
+                        "total": 0
+                      },
+                      "meta": {
+                        "requestId": "demo-pokemon-empty",
+                        "apiVersion": "0.2.0",
+                        "dataMode": "demo",
+                        "dataVersion": "demo-fixture-v0.2",
+                        "rulesetVersion": "demo-type-stab-v0.2",
+                        "completeness": "sample",
+                        "generatedAt": "2026-11-04T14:00:00+09:00"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "입력 오류 또는 미지원 옵션",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "저장소 일시 오류",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        },
+        "x-status": "proposed",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "description": "공백 제거, 한글/영문 부분 일치, 영문 대소문자 무시",
+            "schema": {
+              "type": "string",
+              "maxLength": 100,
+              "default": ""
+            }
+          },
+          {
+            "name": "type",
+            "in": "query",
+            "required": false,
+            "description": "",
+            "schema": {
+              "$ref": "#/components/schemas/Type"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "description": "",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "default": 1
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "description": "",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 24
+            }
+          }
+        ]
+      }
+    },
+    "/api/matchup": {
+      "get": {
+        "operationId": "getMatchup",
+        "summary": "타입 상성 배율",
+        "tags": [
+          "필수 기능"
+        ],
+        "responses": {
+          "200": {
+            "description": "정상 응답. 빈 목록도 200.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MatchupResponse"
+                },
+                "examples": {
+                  "matchup-rock": {
+                    "summary": "가상 수신 데이터: matchup-rock",
+                    "value": {
+                      "data": {
+                        "attackType": "rock",
+                        "defenseTypes": [
+                          "fire",
+                          "flying"
+                        ],
+                        "factors": [
+                          2.0,
+                          2.0
+                        ],
+                        "multiplier": 4.0,
+                        "effect": "super_effective",
+                        "includesStab": false,
+                        "includesAbilities": false
+                      },
+                      "meta": {
+                        "requestId": "demo-matchup-rock",
+                        "apiVersion": "0.2.0",
+                        "dataMode": "demo",
+                        "dataVersion": "demo-fixture-v0.2",
+                        "rulesetVersion": "demo-type-stab-v0.2",
+                        "completeness": "sample",
+                        "generatedAt": "2026-11-04T14:00:00+09:00"
+                      }
+                    }
+                  },
+                  "matchup-ground": {
+                    "summary": "가상 수신 데이터: matchup-ground",
+                    "value": {
+                      "data": {
+                        "attackType": "ground",
+                        "defenseTypes": [
+                          "fire",
+                          "flying"
+                        ],
+                        "factors": [
+                          2.0,
+                          0.0
+                        ],
+                        "multiplier": 0.0,
+                        "effect": "immune",
+                        "includesStab": false,
+                        "includesAbilities": false
+                      },
+                      "meta": {
+                        "requestId": "demo-matchup-ground",
+                        "apiVersion": "0.2.0",
+                        "dataMode": "demo",
+                        "dataVersion": "demo-fixture-v0.2",
+                        "rulesetVersion": "demo-type-stab-v0.2",
+                        "completeness": "sample",
+                        "generatedAt": "2026-11-04T14:00:00+09:00"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "입력 오류 또는 미지원 옵션",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "저장소 일시 오류",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        },
+        "x-status": "proposed",
+        "parameters": [
+          {
+            "name": "atk",
+            "in": "query",
+            "required": true,
+            "description": "",
+            "schema": {
+              "$ref": "#/components/schemas/Type"
+            }
+          },
+          {
+            "name": "def",
+            "in": "query",
+            "required": true,
+            "description": "쉼표 구분. 예: fire,flying",
+            "schema": {
+              "type": "array",
+              "items": {
+                "$ref": "#/components/schemas/Type"
+              },
+              "minItems": 1,
+              "maxItems": 2,
+              "uniqueItems": true
+            },
+            "style": "form",
+            "explode": false
+          }
+        ]
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Type": {
+        "type": "string",
+        "enum": [
+          "normal",
+          "fire",
+          "water",
+          "electric",
+          "grass",
+          "ice",
+          "fighting",
+          "poison",
+          "ground",
+          "flying",
+          "psychic",
+          "bug",
+          "rock",
+          "ghost",
+          "dragon",
+          "dark",
+          "steel",
+          "fairy"
+        ]
+      },
+      "PokemonId": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 151
+      },
+      "PokemonSummary": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "$ref": "#/components/schemas/PokemonId"
+          },
+          "nameKo": {
+            "type": "string",
+            "minLength": 1
+          },
+          "nameEn": {
+            "type": "string",
+            "minLength": 1
+          },
+          "types": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Type"
+            },
+            "minItems": 1,
+            "maxItems": 2,
+            "uniqueItems": true
+          },
+          "imageUrl": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri-reference"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "nameKo",
+          "nameEn",
+          "types",
+          "imageUrl"
+        ],
+        "additionalProperties": false
+      },
+      "PartySlot": {
+        "type": "object",
+        "properties": {
+          "slotId": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{1,64}$"
+          },
+          "position": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 6
+          },
+          "pokemon": {
+            "$ref": "#/components/schemas/PokemonSummary"
+          }
+        },
+        "required": [
+          "slotId",
+          "position",
+          "pokemon"
+        ],
+        "additionalProperties": false
+      },
+      "OpponentInput": {
+        "type": "object",
+        "properties": {
+          "slotId": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{1,64}$"
+          },
+          "position": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 6
+          },
+          "pokemonId": {
+            "$ref": "#/components/schemas/PokemonId"
+          }
+        },
+        "required": [
+          "slotId",
+          "position",
+          "pokemonId"
+        ],
+        "additionalProperties": false
+      },
+      "Gym": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z-]+$"
+          },
+          "nameKo": {
+            "type": "string",
+            "minLength": 1
+          },
+          "specialtyType": {
+            "$ref": "#/components/schemas/Type"
+          },
+          "party": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PartySlot"
+            },
+            "minItems": 1,
+            "maxItems": 6
+          }
+        },
+        "required": [
+          "id",
+          "nameKo",
+          "specialtyType",
+          "party"
+        ],
+        "additionalProperties": false
+      },
+      "Evidence": {
+        "type": "object",
+        "properties": {
+          "sourceKind": {
+            "type": "string",
+            "enum": [
+              "original",
+              "inferred"
+            ]
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "sourceKind",
+          "label"
+        ],
+        "additionalProperties": false
+      },
+      "Warning": {
+        "type": "object",
+        "properties": {
+          "abilityNameKo": {
+            "type": "string",
+            "minLength": 1
+          },
+          "certainty": {
+            "type": "string",
+            "enum": [
+              "possible",
+              "confirmed"
+            ]
+          },
+          "message": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "abilityNameKo",
+          "certainty",
+          "message"
+        ],
+        "additionalProperties": false
+      },
+      "Move": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "nameKo": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type": {
+            "$ref": "#/components/schemas/Type"
+          }
+        },
+        "required": [
+          "id",
+          "nameKo",
+          "type"
+        ],
+        "additionalProperties": false
+      },
+      "BattleCalculation": {
+        "type": "object",
+        "properties": {
+          "slotId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "attackMultiplier": {
+            "type": "number",
+            "minimum": 0
+          },
+          "defenseMultiplier": {
+            "type": "number",
+            "minimum": 0
+          },
+          "stabMultiplier": {
+            "type": "number",
+            "enum": [
+              1,
+              1.5
+            ]
+          },
+          "bestMove": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Move"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "score": {
+            "type": "number"
+          },
+          "warnings": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Warning"
+            }
+          },
+          "reasons": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Evidence"
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "slotId",
+          "attackMultiplier",
+          "defenseMultiplier",
+          "stabMultiplier",
+          "bestMove",
+          "score",
+          "warnings",
+          "reasons"
+        ],
+        "additionalProperties": false
+      },
+      "RankedCandidate": {
+        "type": "object",
+        "properties": {
+          "pokemon": {
+            "$ref": "#/components/schemas/PokemonSummary"
+          },
+          "score": {
+            "type": "number"
+          },
+          "matchups": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/BattleCalculation"
+            },
+            "minItems": 1,
+            "maxItems": 6
+          }
+        },
+        "required": [
+          "pokemon",
+          "score",
+          "matchups"
+        ],
+        "additionalProperties": false
+      },
+      "PerOpponent": {
+        "type": "object",
+        "properties": {
+          "slotId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "top3": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/RankedCandidate"
+            },
+            "maxItems": 3
+          }
+        },
+        "required": [
+          "slotId",
+          "top3"
+        ],
+        "additionalProperties": false
+      },
+      "RecommendRequest": {
+        "type": "object",
+        "properties": {
+          "opponents": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/OpponentInput"
+            },
+            "minItems": 1,
+            "maxItems": 6
+          }
+        },
+        "required": [
+          "opponents"
+        ],
+        "additionalProperties": false
+      },
+      "RecommendationData": {
+        "type": "object",
+        "properties": {
+          "overallTop3": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/RankedCandidate"
+            },
+            "maxItems": 3
+          },
+          "perOpponent": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PerOpponent"
+            },
+            "minItems": 1,
+            "maxItems": 6
+          }
+        },
+        "required": [
+          "overallTop3",
+          "perOpponent"
+        ],
+        "additionalProperties": false
+      },
+      "Stats": {
+        "type": "object",
+        "properties": {
+          "hp": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 255
+          },
+          "attack": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 255
+          },
+          "defense": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 255
+          },
+          "specialAttack": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 255
+          },
+          "specialDefense": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 255
+          },
+          "speed": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 255
+          }
+        },
+        "required": [
+          "hp",
+          "attack",
+          "defense",
+          "specialAttack",
+          "specialDefense",
+          "speed"
+        ],
+        "additionalProperties": false
+      },
+      "Ability": {
+        "type": "object",
+        "properties": {
+          "nameKo": {
+            "type": "string",
+            "minLength": 1
+          },
+          "isHidden": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "nameKo",
+          "isHidden"
+        ],
+        "additionalProperties": false
+      },
+      "EvolutionEdge": {
+        "type": "object",
+        "properties": {
+          "fromPokemonId": {
+            "$ref": "#/components/schemas/PokemonId"
+          },
+          "toPokemonId": {
+            "$ref": "#/components/schemas/PokemonId"
+          },
+          "conditionLabel": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "fromPokemonId",
+          "toPokemonId",
+          "conditionLabel"
+        ],
+        "additionalProperties": false
+      },
+      "TypeEffect": {
+        "type": "object",
+        "properties": {
+          "attackType": {
+            "$ref": "#/components/schemas/Type"
+          },
+          "multiplier": {
+            "type": "number",
+            "enum": [
+              0,
+              0.25,
+              0.5,
+              1,
+              2,
+              4
+            ]
+          }
+        },
+        "required": [
+          "attackType",
+          "multiplier"
+        ],
+        "additionalProperties": false
+      },
+      "LearnedMove": {
+        "type": "object",
+        "properties": {
+          "move": {
+            "$ref": "#/components/schemas/Move"
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "stabMultiplier": {
+            "const": 1.5
+          }
+        },
+        "required": [
+          "move",
+          "level",
+          "stabMultiplier"
+        ],
+        "additionalProperties": false
+      },
+      "PokemonDetailData": {
+        "type": "object",
+        "properties": {
+          "pokemon": {
+            "$ref": "#/components/schemas/PokemonSummary"
+          },
+          "stats": {
+            "$ref": "#/components/schemas/Stats"
+          },
+          "abilities": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Ability"
+            }
+          },
+          "evolution": {
+            "type": "object",
+            "properties": {
+              "nodes": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/PokemonSummary"
+                },
+                "minItems": 1
+              },
+              "edges": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/EvolutionEdge"
+                }
+              }
+            },
+            "required": [
+              "nodes",
+              "edges"
+            ],
+            "additionalProperties": false
+          },
+          "defensiveTypeMatchups": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TypeEffect"
+            },
+            "minItems": 18,
+            "maxItems": 18
+          },
+          "stabMoves": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/LearnedMove"
+            }
+          }
+        },
+        "required": [
+          "pokemon",
+          "stats",
+          "abilities",
+          "evolution",
+          "defensiveTypeMatchups",
+          "stabMoves"
+        ],
+        "additionalProperties": false
+      },
+      "MatchupData": {
+        "type": "object",
+        "properties": {
+          "attackType": {
+            "$ref": "#/components/schemas/Type"
+          },
+          "defenseTypes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Type"
+            },
+            "minItems": 1,
+            "maxItems": 2,
+            "uniqueItems": true
+          },
+          "factors": {
+            "type": "array",
+            "items": {
+              "type": "number",
+              "enum": [
+                0,
+                0.5,
+                1,
+                2
+              ]
+            },
+            "minItems": 1,
+            "maxItems": 2
+          },
+          "multiplier": {
+            "type": "number",
+            "enum": [
+              0,
+              0.25,
+              0.5,
+              1,
+              2,
+              4
+            ]
+          }
+        },
+        "required": [
+          "attackType",
+          "defenseTypes",
+          "factors",
+          "multiplier"
+        ],
+        "additionalProperties": false
+      },
+      "ErrorDetail": {
+        "type": "object",
+        "properties": {
+          "field": {
+            "type": "string"
+          },
+          "issue": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "field",
+          "issue"
+        ],
+        "additionalProperties": false
+      },
+      "ErrorResponse": {
+        "type": "object",
+        "properties": {
+          "error": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "enum": [
+                  "INVALID_INPUT",
+                  "NOT_FOUND",
+                  "UNSUPPORTED_OPTION",
+                  "UPSTREAM_UNAVAILABLE"
+                ]
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1
+              },
+              "details": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/ErrorDetail"
+                }
+              }
+            },
+            "required": [
+              "code",
+              "message",
+              "details"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "error"
+        ],
+        "additionalProperties": false
+      },
+      "GymsResponse": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "object",
+            "properties": {
+              "gyms": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Gym"
+                },
+                "minItems": 8,
+                "maxItems": 8
+              }
+            },
+            "required": [
+              "gyms"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "data"
+        ],
+        "additionalProperties": false
+      },
+      "RandomTeamResponse": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "object",
+            "properties": {
+              "seed": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 4294967295
+              },
+              "n": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 6
+              },
+              "legendary": {
+                "type": "boolean"
+              },
+              "party": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/PartySlot"
+                },
+                "minItems": 1,
+                "maxItems": 6
+              }
+            },
+            "required": [
+              "seed",
+              "n",
+              "legendary",
+              "party"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "data"
+        ],
+        "additionalProperties": false
+      },
+      "RecommendResponse": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "$ref": "#/components/schemas/RecommendationData"
+          }
+        },
+        "required": [
+          "data"
+        ],
+        "additionalProperties": false
+      },
+      "PokemonDetailResponse": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "$ref": "#/components/schemas/PokemonDetailData"
+          }
+        },
+        "required": [
+          "data"
+        ],
+        "additionalProperties": false
+      },
+      "PokemonListResponse": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "object",
+            "properties": {
+              "items": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/PokemonSummary"
+                },
+                "maxItems": 100
+              },
+              "page": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "pageSize": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 100
+              },
+              "total": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "items",
+              "page",
+              "pageSize",
+              "total"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "data"
+        ],
+        "additionalProperties": false
+      },
+      "MatchupResponse": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "$ref": "#/components/schemas/MatchupData"
+          }
+        },
+        "required": [
+          "data"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "security": [],
+  "x-contract-status": "draft"
+}

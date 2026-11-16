@@ -1,0 +1,9 @@
+SELECT ?id ?abilityId ?hidden WHERE {
+  GRAPH $ASSERTED {
+    ?p a pk:Pokemon ; pk:pokemonId ?id .
+    { ?p pk:hasNormalAbility ?a . BIND(false AS ?hidden) }
+    UNION
+    { ?p pk:hasHiddenAbility ?a . BIND(true AS ?hidden) }
+    ?a pk:abilityId ?abilityId .
+  }
+}

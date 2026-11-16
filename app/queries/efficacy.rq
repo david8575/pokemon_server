@@ -1,0 +1,8 @@
+SELECT ?atk ?def ?rel WHERE {
+  GRAPH $ASSERTED {
+    VALUES ?rel { pk:superEffectiveAgainst pk:notVeryEffectiveAgainst pk:noEffectAgainst }
+    ?a ?rel ?d .
+    ?a pk:typeId ?atk .
+    ?d pk:typeId ?def .
+  }
+}
