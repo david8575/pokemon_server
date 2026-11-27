@@ -37,6 +37,7 @@ def main() -> None:
     targets = [
         (settings.asserted_graph, ROOT / settings.asserted_file, True),
         (settings.inferred_graph, ROOT / settings.inferred_file, False),
+        (settings.schema_graph, ROOT / settings.schema_file, False)
     ]
     auth = (settings.fuseki_user, settings.fuseki_password)
 

@@ -86,7 +86,7 @@ class GameData:
         return self.efficacy.get((attack, defense), 1.0)
 
 def _read_supplement(name: str) -> list[dict[str, str]]:
-    """[임시 보조 데이터] ttl에 없는 순서·레벨 정보를 정제 CSV에서 읽는다.
+    """[임시 보조 데이터] ttl에 없는 특성 슬롯 순서를 정제 CSV에서 읽는다.
     ttl에 해당 정보가 추가되면 이 함수와 호출부를 지운다."""
     path = ROOT / settings.supplement_dir / name
     with path.open(encoding="utf-8-sig", newline="") as f:
@@ -104,23 +104,19 @@ async def load_game_data(fuseki: FusekiClient) -> GameData:
         key = (vocab.TYPE_CODES[int(r["atk"])], vocab.TYPE_CODES[int(r["def"])])
         data.efficacy[key] = vocab.EFFICACY_FACTORS[r["rel"]]
 
-    type_ids: dict[int, list[int]] = defaultdict(list)
-
+    # 포켓몬 ↔ 타입 (slot 1 = primaryType, 2 = secondaryType)
+    type_slots: dict[int, list[tuple[int, int]]] = defaultdict(list)
     for r in await fuseki.select(load_query("pokemon_types")):
-        type_ids[int(r["id"])].append(int(r["typeId"]))
-        
-    primary = {int(r["pokemon_id"]): int(r["type_1_id"]) for r in _read_supplement("pokemon.csv")}
-
+        type_slots[int(r["id"])].append((int(r["slot"]), int(r["typeId"])))
 
     for r in await fuseki.select(load_query("pokemon")):
         pid = int(r["id"])
-        ordered = sorted(type_ids[pid], key=lambda t: t != primary[pid])  
         data.pokemon[pid] = PokemonInfo(
             id=pid,
             identifier=r["identifier"],
             name_ko=r["ko"],
             name_en=r["en"],
-            types=tuple(vocab.TYPE_CODES[t] for t in ordered),
+            types=tuple(vocab.TYPE_CODES[t] for _, t in sorted(type_slots[pid])),
             stats={k: int(r[k]) for k in STAT_FIELDS},
             base_stat_total=int(r["total"]),
             is_legendary=r["legendary"] == "true",
@@ -128,7 +124,7 @@ async def load_game_data(fuseki: FusekiClient) -> GameData:
             family=r["family"],
         )
 
-        # 특성 (+ 면역 타입)
+    # 특성 (+ 면역 타입)
     for r in await fuseki.select(load_query("abilities")):
         aid = int(r["abilityId"])
         immune = r.get("immuneTypeId")
@@ -156,14 +152,9 @@ async def load_game_data(fuseki: FusekiClient) -> GameData:
             r["attack"] == "true",
         )
 
-    # 포켓몬 ↔ 기술 (습득 레벨은 보조 CSV, 여러 레벨이면 가장 낮은 값)
-    levels = {
-        (int(r["pokemon_id"]), int(r["move_id"])): min(int(x) for x in r["learn_levels"].split(";"))
-        for r in _read_supplement("pokemon_moves.csv")
-    }
+    # 포켓몬 ↔ 기술 (같은 기술을 여러 레벨에서 배우면 가장 낮은 레벨, 쿼리의 MIN)
     for r in await fuseki.select(load_query("pokemon_moves")):
-        pid, mid = int(r["id"]), int(r["moveId"])
-        data.learnsets.setdefault(pid, {})[mid] = levels[pid, mid]
+        data.learnsets.setdefault(int(r["id"]), {})[int(r["moveId"])] = int(r["level"])
 
     # 진화
     for r in await fuseki.select(load_query("evolutions")):
@@ -173,19 +164,18 @@ async def load_game_data(fuseki: FusekiClient) -> GameData:
             r.get("item"),
         ))
 
-        # 관장 + 엔트리
-    gym_meta: dict[str, tuple[str, str]] = {}
+    # 관장 + 엔트리 (순서는 pk:gymOrder)
+    gym_meta: dict[str, tuple[int, str, str]] = {}
     gym_slots: dict[str, list[GymSlot]] = defaultdict(list)
     for r in await fuseki.select(load_query("gyms")):
         gid = vocab.gym_slug(r["gym"])
-        gym_meta[gid] = (r["ko"], vocab.TYPE_CODES[int(r["specialtyTypeId"])])
+        gym_meta[gid] = (int(r["gymOrder"]), r["ko"], vocab.TYPE_CODES[int(r["specialtyTypeId"])])
         gym_slots[gid].append(GymSlot(int(r["slotNumber"]), int(r["pokemonId"]), int(r["level"])))
-    for gid in vocab.GYM_ORDER:
-        name_ko, specialty = gym_meta[gid]
+    for gid, (_, name_ko, specialty) in sorted(gym_meta.items(), key=lambda x: x[1][0]):
         party = tuple(sorted(gym_slots[gid], key=lambda s: s.position))
         data.gyms.append(GymInfo(gid, name_ko, specialty, party))
 
-        # 추론 사실 (urn:inferred가 비어 있으면 0건 → 근거는 original만 나감)
+    # 추론 사실 (urn:inferred가 비어 있으면 0건 → 근거는 original만 나감)
     for r in await fuseki.select(load_query("inferred_type_facts")):
         rel = r["rel"].removeprefix(vocab.PK)
         data.inferred_type_facts.add((int(r["id"]), rel, vocab.TYPE_CODES[int(r["typeId"])]))

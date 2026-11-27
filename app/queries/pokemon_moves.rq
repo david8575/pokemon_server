@@ -1,6 +1,8 @@
-SELECT ?id ?moveId WHERE {
+SELECT ?id ?moveId (MIN(?lv) AS ?level) WHERE {
   GRAPH $ASSERTED {
-    ?p a pk:Pokemon ; pk:pokemonId ?id ; pk:learnsMove ?m .
+    ?l a pk:MoveLearning ; pk:learner ?p ; pk:learnedMove ?m ; pk:learnLevel ?lv .
+    ?p pk:pokemonId ?id .
     ?m pk:moveId ?moveId .
   }
 }
+GROUP BY ?id ?moveId

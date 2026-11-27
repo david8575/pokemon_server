@@ -1,0 +1,186 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pk: <https://example.org/pokemon/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pk:AttackMove a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:hasSelf true ;
+            owl:onProperty pk:attackMoveSelf ],
+        pk:Move ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( pk:Move [ a owl:Restriction ;
+                        owl:hasValue true ;
+                        owl:onProperty pk:isAttackMove ] ) ] .
+
+pk:abilityId a owl:DatatypeProperty .
+
+pk:attack a owl:DatatypeProperty .
+
+pk:baseStatTotal a owl:DatatypeProperty .
+
+pk:defense a owl:DatatypeProperty .
+
+pk:evolutionTrigger a owl:DatatypeProperty .
+
+pk:evolvesFrom a owl:ObjectProperty ;
+    owl:inverseOf pk:evolvesTo .
+
+pk:gymOrder a owl:DatatypeProperty .
+
+pk:hasCoverageAgainst a owl:ObjectProperty ;
+    owl:propertyChainAxiom ( pk:learnsAttackMove pk:moveType pk:superEffectiveAgainst ) .
+
+pk:hasHiddenAbility a owl:ObjectProperty ;
+    rdfs:subPropertyOf pk:hasAbility .
+
+pk:hasNormalAbility a owl:ObjectProperty ;
+    rdfs:subPropertyOf pk:hasAbility .
+
+pk:hasPartySlot a owl:ObjectProperty .
+
+pk:hasTypeResistance a owl:ObjectProperty ;
+    owl:propertyChainAxiom ( pk:hasType pk:resists ) .
+
+pk:hasTypeWeakness a owl:ObjectProperty ;
+    owl:propertyChainAxiom ( pk:hasType pk:vulnerableTo ) .
+
+pk:hp a owl:DatatypeProperty .
+
+pk:identifier a owl:DatatypeProperty .
+
+pk:immuneTo a owl:ObjectProperty ;
+    owl:propertyChainAxiom ( pk:hasType pk:immuneToType ) .
+
+pk:isLegendary a owl:DatatypeProperty .
+
+pk:isMythical a owl:DatatypeProperty .
+
+pk:learnLevel a owl:DatatypeProperty .
+
+pk:learnedMove a owl:ObjectProperty .
+
+pk:learner a owl:ObjectProperty .
+
+pk:level a owl:DatatypeProperty .
+
+pk:mayBeImmuneTo a owl:ObjectProperty ;
+    owl:propertyChainAxiom ( pk:hasAbility pk:grantsImmunityTo ) .
+
+pk:minimumLevel a owl:DatatypeProperty .
+
+pk:moveId a owl:DatatypeProperty .
+
+pk:pokemonId a owl:DatatypeProperty .
+
+pk:power a owl:DatatypeProperty .
+
+pk:primaryType a owl:ObjectProperty ;
+    rdfs:subPropertyOf pk:hasType .
+
+pk:sameFamilyAs a owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    owl:propertyChainAxiom ( pk:hasEvolutionFamily pk:familyMember ) .
+
+pk:schema a owl:Ontology .
+
+pk:secondaryType a owl:ObjectProperty ;
+    rdfs:subPropertyOf pk:hasType .
+
+pk:slotNumber a owl:DatatypeProperty .
+
+pk:slotPokemon a owl:FunctionalProperty,
+        owl:ObjectProperty .
+
+pk:specialAttack a owl:DatatypeProperty .
+
+pk:specialDefense a owl:DatatypeProperty .
+
+pk:specialtyType a owl:ObjectProperty .
+
+pk:speed a owl:DatatypeProperty .
+
+pk:triggerItemIdentifier a owl:DatatypeProperty .
+
+pk:typeId a owl:DatatypeProperty .
+
+pk:Ability a owl:Class .
+
+pk:EvolutionFamily a owl:Class .
+
+pk:EvolutionStep a owl:Class .
+
+pk:GymLeader a owl:Class .
+
+pk:MoveLearning a owl:Class .
+
+pk:PartySlot a owl:Class .
+
+pk:Pokemon a owl:Class .
+
+pk:Type a owl:Class .
+
+pk:canEventuallyEvolveTo a owl:ObjectProperty,
+        owl:TransitiveProperty .
+
+pk:evolvesTo a owl:ObjectProperty ;
+    rdfs:subPropertyOf pk:canEventuallyEvolveTo ;
+    owl:propertyChainAxiom ( pk:evolvesVia pk:toPokemon ) .
+
+pk:evolvesVia a owl:ObjectProperty ;
+    owl:inverseOf pk:fromPokemon .
+
+pk:familyMember a owl:ObjectProperty ;
+    owl:inverseOf pk:hasEvolutionFamily .
+
+pk:fromPokemon a owl:FunctionalProperty,
+        owl:ObjectProperty .
+
+pk:grantsImmunityTo a owl:ObjectProperty .
+
+pk:immuneToType a owl:ObjectProperty ;
+    owl:inverseOf pk:noEffectAgainst .
+
+pk:isAttackMove a owl:DatatypeProperty .
+
+pk:learnsAttackMove a owl:ObjectProperty ;
+    owl:propertyChainAxiom ( pk:learnsMove pk:attackMoveSelf ) .
+
+pk:learnsMove a owl:ObjectProperty .
+
+pk:moveType a owl:FunctionalProperty,
+        owl:ObjectProperty .
+
+pk:notVeryEffectiveAgainst a owl:ObjectProperty ;
+    owl:inverseOf pk:resists .
+
+pk:toPokemon a owl:FunctionalProperty,
+        owl:ObjectProperty .
+
+pk:attackMoveSelf a owl:ObjectProperty .
+
+pk:hasEvolutionFamily a owl:FunctionalProperty,
+        owl:ObjectProperty .
+
+pk:noEffectAgainst a owl:ObjectProperty .
+
+pk:resists a owl:ObjectProperty .
+
+pk:superEffectiveAgainst a owl:ObjectProperty ;
+    owl:inverseOf pk:vulnerableTo .
+
+pk:vulnerableTo a owl:ObjectProperty .
+
+pk:Move a owl:Class .
+
+pk:hasAbility a owl:ObjectProperty .
+
+pk:hasType a owl:ObjectProperty .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( pk:Ability pk:EvolutionFamily pk:EvolutionStep pk:GymLeader pk:Move pk:MoveLearning pk:PartySlot pk:Pokemon pk:Type ) .
+
+[] a owl:AllDisjointProperties ;
+    owl:members ( pk:noEffectAgainst pk:notVeryEffectiveAgainst pk:superEffectiveAgainst ) .
+

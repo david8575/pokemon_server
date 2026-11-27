@@ -25,8 +25,6 @@ ITEM_NAMES_KO = {
     "leaf-stone": "리프의돌",
 }
 
-GYM_ORDER = ("brock", "misty", "lt-surge", "erika", "koga", "sabrina", "blaine", "giovanni")
-
 INFERRED_TYPE_RELATIONS = ("immuneTo", "hasTypeResistance", "hasTypeWeakness", "hasCoverageAgainst")
 
 def gym_slug(iri: str) -> str:

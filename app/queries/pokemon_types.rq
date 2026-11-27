@@ -1,6 +1,9 @@
-SELECT ?id ?typeId WHERE {
+SELECT ?id ?typeId ?slot WHERE {
   GRAPH $ASSERTED {
-    ?p a pk:Pokemon ; pk:pokemonId ?id ; pk:hasType ?t .
+    ?p a pk:Pokemon ; pk:pokemonId ?id .
+    { ?p pk:primaryType ?t . BIND(1 AS ?slot) }
+    UNION
+    { ?p pk:secondaryType ?t . BIND(2 AS ?slot) }
     ?t pk:typeId ?typeId .
   }
 }

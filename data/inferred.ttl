@@ -1,0 +1,3706 @@
+@prefix pk: <https://example.org/pokemon/> .
+
+pk:move_128 a pk:AttackMove .
+
+pk:move_136 a pk:AttackMove .
+
+pk:move_143 a pk:AttackMove .
+
+pk:move_146 a pk:AttackMove .
+
+pk:move_172 a pk:AttackMove .
+
+pk:move_173 a pk:AttackMove .
+
+pk:move_183 a pk:AttackMove .
+
+pk:move_225 a pk:AttackMove .
+
+pk:move_231 a pk:AttackMove .
+
+pk:move_245 a pk:AttackMove .
+
+pk:move_25 a pk:AttackMove .
+
+pk:move_26 a pk:AttackMove .
+
+pk:move_27 a pk:AttackMove .
+
+pk:move_276 a pk:AttackMove .
+
+pk:move_304 a pk:AttackMove .
+
+pk:move_309 a pk:AttackMove .
+
+pk:move_324 a pk:AttackMove .
+
+pk:move_327 a pk:AttackMove .
+
+pk:move_332 a pk:AttackMove .
+
+pk:move_333 a pk:AttackMove .
+
+pk:move_343 a pk:AttackMove .
+
+pk:move_345 a pk:AttackMove .
+
+pk:move_41 a pk:AttackMove .
+
+pk:pokemon_108 pk:hasCoverageAgainst pk:type_14,
+        pk:type_8 ;
+    pk:hasTypeWeakness pk:type_2 ;
+    pk:immuneTo pk:type_8 ;
+    pk:learnsAttackMove pk:move_122,
+        pk:move_21,
+        pk:move_23,
+        pk:move_282,
+        pk:move_35 ;
+    pk:sameFamilyAs pk:pokemon_108 .
+
+pk:pokemon_113 pk:hasTypeWeakness pk:type_2 ;
+    pk:immuneTo pk:type_8 ;
+    pk:learnsAttackMove pk:move_1,
+        pk:move_121,
+        pk:move_3,
+        pk:move_38 ;
+    pk:sameFamilyAs pk:pokemon_113 .
+
+pk:pokemon_114 pk:hasCoverageAgainst pk:type_11,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_11,
+        pk:type_12,
+        pk:type_13,
+        pk:type_5 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_15,
+        pk:type_3,
+        pk:type_4,
+        pk:type_7 ;
+    pk:learnsAttackMove pk:move_132,
+        pk:move_20,
+        pk:move_21,
+        pk:move_22,
+        pk:move_71,
+        pk:move_72 ;
+    pk:sameFamilyAs pk:pokemon_114 .
+
+pk:pokemon_115 pk:hasCoverageAgainst pk:type_14,
+        pk:type_8 ;
+    pk:hasTypeWeakness pk:type_2 ;
+    pk:immuneTo pk:type_8 ;
+    pk:learnsAttackMove pk:move_146,
+        pk:move_252,
+        pk:move_4,
+        pk:move_44,
+        pk:move_5,
+        pk:move_99 ;
+    pk:sameFamilyAs pk:pokemon_115 .
+
+pk:pokemon_122 pk:hasCoverageAgainst pk:type_11,
+        pk:type_2,
+        pk:type_4,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_14,
+        pk:type_17,
+        pk:type_2,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_17,
+        pk:type_4,
+        pk:type_7,
+        pk:type_8,
+        pk:type_9 ;
+    pk:immuneTo pk:type_16 ;
+    pk:learnsAttackMove pk:move_3,
+        pk:move_345,
+        pk:move_60,
+        pk:move_93,
+        pk:move_94 ;
+    pk:sameFamilyAs pk:pokemon_122 .
+
+pk:pokemon_123 pk:hasCoverageAgainst pk:type_12,
+        pk:type_14,
+        pk:type_17,
+        pk:type_2,
+        pk:type_7,
+        pk:type_8 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_2,
+        pk:type_5,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_13,
+        pk:type_15,
+        pk:type_3,
+        pk:type_6 ;
+    pk:immuneTo pk:type_5 ;
+    pk:learnsAttackMove pk:move_163,
+        pk:move_17,
+        pk:move_206,
+        pk:move_210,
+        pk:move_228,
+        pk:move_98 ;
+    pk:sameFamilyAs pk:pokemon_123 .
+
+pk:pokemon_124 pk:hasCoverageAgainst pk:type_12,
+        pk:type_14,
+        pk:type_16,
+        pk:type_3,
+        pk:type_5,
+        pk:type_8 ;
+    pk:hasTypeResistance pk:type_14,
+        pk:type_15,
+        pk:type_2 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_17,
+        pk:type_2,
+        pk:type_6,
+        pk:type_7,
+        pk:type_8,
+        pk:type_9 ;
+    pk:learnsAttackMove pk:move_1,
+        pk:move_122,
+        pk:move_181,
+        pk:move_3,
+        pk:move_34,
+        pk:move_59,
+        pk:move_8 ;
+    pk:mayBeImmuneTo pk:type_11 ;
+    pk:sameFamilyAs pk:pokemon_124 .
+
+pk:pokemon_125 pk:hasCoverageAgainst pk:type_11,
+        pk:type_3 ;
+    pk:hasTypeResistance pk:type_13,
+        pk:type_3,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_5 ;
+    pk:learnsAttackMove pk:move_129,
+        pk:move_85,
+        pk:move_87,
+        pk:move_9,
+        pk:move_98 ;
+    pk:sameFamilyAs pk:pokemon_125 .
+
+pk:pokemon_126 pk:hasCoverageAgainst pk:type_12,
+        pk:type_15,
+        pk:type_18,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_12,
+        pk:type_15,
+        pk:type_18,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_5,
+        pk:type_6 ;
+    pk:learnsAttackMove pk:move_123,
+        pk:move_126,
+        pk:move_52,
+        pk:move_53,
+        pk:move_7 ;
+    pk:sameFamilyAs pk:pokemon_126 .
+
+pk:pokemon_127 pk:hasCoverageAgainst pk:type_1,
+        pk:type_15,
+        pk:type_17,
+        pk:type_6,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_2,
+        pk:type_5 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_3,
+        pk:type_6 ;
+    pk:learnsAttackMove pk:move_11,
+        pk:move_20,
+        pk:move_279,
+        pk:move_280,
+        pk:move_66 ;
+    pk:sameFamilyAs pk:pokemon_127 .
+
+pk:pokemon_128 pk:hasCoverageAgainst pk:type_14,
+        pk:type_8 ;
+    pk:hasTypeWeakness pk:type_2 ;
+    pk:immuneTo pk:type_8 ;
+    pk:learnsAttackMove pk:move_228,
+        pk:move_30,
+        pk:move_33,
+        pk:move_36,
+        pk:move_37,
+        pk:move_99 ;
+    pk:sameFamilyAs pk:pokemon_128 .
+
+pk:pokemon_131 pk:hasCoverageAgainst pk:type_10,
+        pk:type_12,
+        pk:type_16,
+        pk:type_3,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_12,
+        pk:type_13,
+        pk:type_2,
+        pk:type_6,
+        pk:type_9 ;
+    pk:learnsAttackMove pk:move_34,
+        pk:move_55,
+        pk:move_56,
+        pk:move_58 ;
+    pk:mayBeImmuneTo pk:type_11 ;
+    pk:sameFamilyAs pk:pokemon_131 .
+
+pk:pokemon_132 pk:hasTypeWeakness pk:type_2 ;
+    pk:immuneTo pk:type_8 ;
+    pk:sameFamilyAs pk:pokemon_132 .
+
+pk:pokemon_137 pk:hasCoverageAgainst pk:type_11,
+        pk:type_2,
+        pk:type_3,
+        pk:type_4 ;
+    pk:hasTypeWeakness pk:type_2 ;
+    pk:immuneTo pk:type_8 ;
+    pk:learnsAttackMove pk:move_161,
+        pk:move_192,
+        pk:move_33,
+        pk:move_60 ;
+    pk:sameFamilyAs pk:pokemon_137 .
+
+pk:pokemon_142 pk:hasCoverageAgainst pk:type_10,
+        pk:type_12,
+        pk:type_14,
+        pk:type_15,
+        pk:type_2,
+        pk:type_3,
+        pk:type_7,
+        pk:type_8 ;
+    pk:hasTypeResistance pk:type_1,
+        pk:type_10,
+        pk:type_12,
+        pk:type_2,
+        pk:type_3,
+        pk:type_4,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_12,
+        pk:type_13,
+        pk:type_15,
+        pk:type_2,
+        pk:type_5,
+        pk:type_6,
+        pk:type_9 ;
+    pk:immuneTo pk:type_5 ;
+    pk:learnsAttackMove pk:move_17,
+        pk:move_246,
+        pk:move_36,
+        pk:move_44,
+        pk:move_63 ;
+    pk:sameFamilyAs pk:pokemon_142 .
+
+pk:pokemon_143 pk:hasCoverageAgainst pk:type_10,
+        pk:type_15,
+        pk:type_3,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_2 ;
+    pk:immuneTo pk:type_8 ;
+    pk:learnsAttackMove pk:move_173,
+        pk:move_205,
+        pk:move_29,
+        pk:move_33,
+        pk:move_34,
+        pk:move_343,
+        pk:move_63 ;
+    pk:sameFamilyAs pk:pokemon_143 .
+
+pk:pokemon_144 pk:hasCoverageAgainst pk:type_12,
+        pk:type_16,
+        pk:type_2,
+        pk:type_3,
+        pk:type_5,
+        pk:type_7 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_15,
+        pk:type_2,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_13,
+        pk:type_15,
+        pk:type_2,
+        pk:type_6,
+        pk:type_9 ;
+    pk:immuneTo pk:type_5 ;
+    pk:learnsAttackMove pk:move_16,
+        pk:move_181,
+        pk:move_58,
+        pk:move_59 ;
+    pk:sameFamilyAs pk:pokemon_144 .
+
+pk:pokemon_145 pk:hasCoverageAgainst pk:type_11,
+        pk:type_12,
+        pk:type_2,
+        pk:type_3,
+        pk:type_7 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_13,
+        pk:type_2,
+        pk:type_3,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_13,
+        pk:type_15,
+        pk:type_5,
+        pk:type_6 ;
+    pk:immuneTo pk:type_5 ;
+    pk:learnsAttackMove pk:move_64,
+        pk:move_65,
+        pk:move_84,
+        pk:move_87 ;
+    pk:sameFamilyAs pk:pokemon_145 .
+
+pk:pokemon_146 pk:hasCoverageAgainst pk:type_12,
+        pk:type_15,
+        pk:type_2,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_12,
+        pk:type_15,
+        pk:type_18,
+        pk:type_2,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_13,
+        pk:type_15,
+        pk:type_5,
+        pk:type_6 ;
+    pk:immuneTo pk:type_5 ;
+    pk:learnsAttackMove pk:move_143,
+        pk:move_17,
+        pk:move_257,
+        pk:move_52,
+        pk:move_53,
+        pk:move_83 ;
+    pk:sameFamilyAs pk:pokemon_146 .
+
+pk:pokemon_150 pk:hasCoverageAgainst pk:type_2,
+        pk:type_4 ;
+    pk:hasTypeResistance pk:type_14,
+        pk:type_2 ;
+    pk:hasTypeWeakness pk:type_17,
+        pk:type_7,
+        pk:type_8 ;
+    pk:learnsAttackMove pk:move_129,
+        pk:move_248,
+        pk:move_93,
+        pk:move_94 ;
+    pk:sameFamilyAs pk:pokemon_150 .
+
+pk:pokemon_151 pk:hasCoverageAgainst pk:type_10,
+        pk:type_15,
+        pk:type_2,
+        pk:type_3,
+        pk:type_4,
+        pk:type_7 ;
+    pk:hasTypeResistance pk:type_14,
+        pk:type_2 ;
+    pk:hasTypeWeakness pk:type_17,
+        pk:type_7,
+        pk:type_8 ;
+    pk:learnsAttackMove pk:move_1,
+        pk:move_246,
+        pk:move_5,
+        pk:move_94 ;
+    pk:sameFamilyAs pk:pokemon_151 .
+
+pk:pokemon_83 pk:hasCoverageAgainst pk:type_12,
+        pk:type_14,
+        pk:type_17,
+        pk:type_2,
+        pk:type_7,
+        pk:type_8 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_2,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_13,
+        pk:type_15,
+        pk:type_2,
+        pk:type_6 ;
+    pk:immuneTo pk:type_5,
+        pk:type_8 ;
+    pk:learnsAttackMove pk:move_163,
+        pk:move_206,
+        pk:move_210,
+        pk:move_282,
+        pk:move_31,
+        pk:move_64 ;
+    pk:sameFamilyAs pk:pokemon_83 .
+
+pk:pokemon_95 pk:hasCoverageAgainst pk:type_10,
+        pk:type_13,
+        pk:type_15,
+        pk:type_16,
+        pk:type_18,
+        pk:type_3,
+        pk:type_4,
+        pk:type_6,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_1,
+        pk:type_10,
+        pk:type_3,
+        pk:type_4,
+        pk:type_6 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_12,
+        pk:type_15,
+        pk:type_2,
+        pk:type_5,
+        pk:type_9 ;
+    pk:immuneTo pk:type_13 ;
+    pk:learnsAttackMove pk:move_20,
+        pk:move_21,
+        pk:move_225,
+        pk:move_231,
+        pk:move_328,
+        pk:move_33,
+        pk:move_38,
+        pk:move_88,
+        pk:move_99 ;
+    pk:sameFamilyAs pk:pokemon_95 .
+
+pk:move_121 a pk:AttackMove .
+
+pk:move_125 a pk:AttackMove .
+
+pk:move_127 a pk:AttackMove .
+
+pk:move_131 a pk:AttackMove .
+
+pk:move_140 a pk:AttackMove .
+
+pk:move_152 a pk:AttackMove .
+
+pk:move_155 a pk:AttackMove .
+
+pk:move_158 a pk:AttackMove .
+
+pk:move_181 a pk:AttackMove .
+
+pk:move_185 a pk:AttackMove .
+
+pk:move_188 a pk:AttackMove .
+
+pk:move_189 a pk:AttackMove .
+
+pk:move_196 a pk:AttackMove .
+
+pk:move_198 a pk:AttackMove .
+
+pk:move_202 a pk:AttackMove .
+
+pk:move_242 a pk:AttackMove .
+
+pk:move_257 a pk:AttackMove .
+
+pk:move_280 a pk:AttackMove .
+
+pk:move_282 a pk:AttackMove .
+
+pk:move_305 a pk:AttackMove .
+
+pk:move_310 a pk:AttackMove .
+
+pk:move_314 a pk:AttackMove .
+
+pk:move_318 a pk:AttackMove .
+
+pk:move_325 a pk:AttackMove .
+
+pk:move_340 a pk:AttackMove .
+
+pk:move_4 a pk:AttackMove .
+
+pk:move_42 a pk:AttackMove .
+
+pk:move_59 a pk:AttackMove .
+
+pk:move_6 a pk:AttackMove .
+
+pk:move_7 a pk:AttackMove .
+
+pk:move_8 a pk:AttackMove .
+
+pk:move_9 a pk:AttackMove .
+
+pk:move_91 a pk:AttackMove .
+
+pk:pokemon_106 pk:hasCoverageAgainst pk:type_1,
+        pk:type_15,
+        pk:type_17,
+        pk:type_6,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_17,
+        pk:type_6,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_14,
+        pk:type_18,
+        pk:type_3 ;
+    pk:learnsAttackMove pk:move_136,
+        pk:move_24,
+        pk:move_25,
+        pk:move_26,
+        pk:move_27,
+        pk:move_279,
+        pk:move_280 ;
+    pk:sameFamilyAs pk:pokemon_106,
+        pk:pokemon_107 .
+
+pk:pokemon_107 pk:hasCoverageAgainst pk:type_1,
+        pk:type_11,
+        pk:type_12,
+        pk:type_14,
+        pk:type_15,
+        pk:type_16,
+        pk:type_17,
+        pk:type_3,
+        pk:type_5,
+        pk:type_6,
+        pk:type_7,
+        pk:type_8,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_17,
+        pk:type_6,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_14,
+        pk:type_18,
+        pk:type_3 ;
+    pk:learnsAttackMove pk:move_183,
+        pk:move_228,
+        pk:move_279,
+        pk:move_327,
+        pk:move_4,
+        pk:move_5,
+        pk:move_7,
+        pk:move_8,
+        pk:move_9 ;
+    pk:sameFamilyAs pk:pokemon_106,
+        pk:pokemon_107 .
+
+pk:move_11 a pk:AttackMove .
+
+pk:move_126 a pk:AttackMove .
+
+pk:move_130 a pk:AttackMove .
+
+pk:move_138 a pk:AttackMove .
+
+pk:move_192 a pk:AttackMove .
+
+pk:move_20 a pk:AttackMove .
+
+pk:move_200 a pk:AttackMove .
+
+pk:move_210 a pk:AttackMove .
+
+pk:move_223 a pk:AttackMove .
+
+pk:move_233 a pk:AttackMove .
+
+pk:move_247 a pk:AttackMove .
+
+pk:move_252 a pk:AttackMove .
+
+pk:move_253 a pk:AttackMove .
+
+pk:move_5 a pk:AttackMove .
+
+pk:move_61 a pk:AttackMove .
+
+pk:move_80 a pk:AttackMove .
+
+pk:move_85 a pk:AttackMove .
+
+pk:pokemon_100 pk:evolvesTo pk:pokemon_101 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_3,
+        pk:type_7 ;
+    pk:hasTypeResistance pk:type_13,
+        pk:type_3,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_5 ;
+    pk:learnsAttackMove pk:move_120,
+        pk:move_129,
+        pk:move_153,
+        pk:move_205,
+        pk:move_209,
+        pk:move_33 ;
+    pk:sameFamilyAs pk:pokemon_100,
+        pk:pokemon_101 .
+
+pk:pokemon_101 pk:evolvesFrom pk:pokemon_100 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_3,
+        pk:type_7 ;
+    pk:hasTypeResistance pk:type_13,
+        pk:type_3,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_5 ;
+    pk:learnsAttackMove pk:move_120,
+        pk:move_129,
+        pk:move_153,
+        pk:move_205,
+        pk:move_209,
+        pk:move_33 ;
+    pk:sameFamilyAs pk:pokemon_100,
+        pk:pokemon_101 .
+
+pk:pokemon_102 pk:evolvesTo pk:pokemon_103 ;
+    pk:hasCoverageAgainst pk:type_11,
+        pk:type_2,
+        pk:type_4,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_11,
+        pk:type_12,
+        pk:type_13,
+        pk:type_14,
+        pk:type_2,
+        pk:type_5 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_15,
+        pk:type_17,
+        pk:type_3,
+        pk:type_4,
+        pk:type_7,
+        pk:type_8 ;
+    pk:learnsAttackMove pk:move_140,
+        pk:move_253,
+        pk:move_76,
+        pk:move_93 ;
+    pk:sameFamilyAs pk:pokemon_102,
+        pk:pokemon_103 .
+
+pk:pokemon_103 pk:evolvesFrom pk:pokemon_102 ;
+    pk:hasCoverageAgainst pk:type_2,
+        pk:type_4 ;
+    pk:hasTypeResistance pk:type_11,
+        pk:type_12,
+        pk:type_13,
+        pk:type_14,
+        pk:type_2,
+        pk:type_5 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_15,
+        pk:type_17,
+        pk:type_3,
+        pk:type_4,
+        pk:type_7,
+        pk:type_8 ;
+    pk:learnsAttackMove pk:move_121,
+        pk:move_140,
+        pk:move_23,
+        pk:move_93 ;
+    pk:sameFamilyAs pk:pokemon_102,
+        pk:pokemon_103 .
+
+pk:pokemon_104 pk:evolvesTo pk:pokemon_105 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_13,
+        pk:type_4,
+        pk:type_6,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_4,
+        pk:type_6 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_12,
+        pk:type_15 ;
+    pk:immuneTo pk:type_13 ;
+    pk:learnsAttackMove pk:move_125,
+        pk:move_155,
+        pk:move_198,
+        pk:move_206,
+        pk:move_29,
+        pk:move_37,
+        pk:move_38,
+        pk:move_99 ;
+    pk:mayBeImmuneTo pk:type_13 ;
+    pk:sameFamilyAs pk:pokemon_104,
+        pk:pokemon_105 .
+
+pk:pokemon_105 pk:evolvesFrom pk:pokemon_104 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_13,
+        pk:type_4,
+        pk:type_6,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_4,
+        pk:type_6 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_12,
+        pk:type_15 ;
+    pk:immuneTo pk:type_13 ;
+    pk:learnsAttackMove pk:move_125,
+        pk:move_155,
+        pk:move_198,
+        pk:move_206,
+        pk:move_29,
+        pk:move_37,
+        pk:move_38,
+        pk:move_99 ;
+    pk:mayBeImmuneTo pk:type_13 ;
+    pk:sameFamilyAs pk:pokemon_104,
+        pk:pokemon_105 .
+
+pk:pokemon_109 pk:evolvesTo pk:pokemon_110 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_18 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_14,
+        pk:type_5 ;
+    pk:learnsAttackMove pk:move_120,
+        pk:move_123,
+        pk:move_124,
+        pk:move_153,
+        pk:move_33 ;
+    pk:mayBeImmuneTo pk:type_5 ;
+    pk:sameFamilyAs pk:pokemon_109,
+        pk:pokemon_110 .
+
+pk:pokemon_110 pk:evolvesFrom pk:pokemon_109 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_18 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_14,
+        pk:type_5 ;
+    pk:learnsAttackMove pk:move_120,
+        pk:move_123,
+        pk:move_124,
+        pk:move_153,
+        pk:move_33 ;
+    pk:mayBeImmuneTo pk:type_5 ;
+    pk:sameFamilyAs pk:pokemon_109,
+        pk:pokemon_110 .
+
+pk:pokemon_111 pk:evolvesTo pk:pokemon_112 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_12,
+        pk:type_13,
+        pk:type_14,
+        pk:type_15,
+        pk:type_17,
+        pk:type_3,
+        pk:type_4,
+        pk:type_6,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_1,
+        pk:type_10,
+        pk:type_3,
+        pk:type_4,
+        pk:type_6 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_12,
+        pk:type_15,
+        pk:type_2,
+        pk:type_5,
+        pk:type_9 ;
+    pk:immuneTo pk:type_13 ;
+    pk:learnsAttackMove pk:move_224,
+        pk:move_23,
+        pk:move_30,
+        pk:move_31,
+        pk:move_350,
+        pk:move_36,
+        pk:move_89 ;
+    pk:mayBeImmuneTo pk:type_13 ;
+    pk:sameFamilyAs pk:pokemon_111,
+        pk:pokemon_112 .
+
+pk:pokemon_112 pk:evolvesFrom pk:pokemon_111 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_12,
+        pk:type_13,
+        pk:type_14,
+        pk:type_15,
+        pk:type_17,
+        pk:type_3,
+        pk:type_4,
+        pk:type_6,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_1,
+        pk:type_10,
+        pk:type_3,
+        pk:type_4,
+        pk:type_6 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_12,
+        pk:type_15,
+        pk:type_2,
+        pk:type_5,
+        pk:type_9 ;
+    pk:immuneTo pk:type_13 ;
+    pk:learnsAttackMove pk:move_224,
+        pk:move_23,
+        pk:move_30,
+        pk:move_31,
+        pk:move_350,
+        pk:move_36,
+        pk:move_89 ;
+    pk:mayBeImmuneTo pk:type_13 ;
+    pk:sameFamilyAs pk:pokemon_111,
+        pk:pokemon_112 .
+
+pk:pokemon_116 pk:evolvesTo pk:pokemon_117 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_16,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13 ;
+    pk:learnsAttackMove pk:move_145,
+        pk:move_239,
+        pk:move_55,
+        pk:move_56 ;
+    pk:sameFamilyAs pk:pokemon_116,
+        pk:pokemon_117 .
+
+pk:pokemon_117 pk:evolvesFrom pk:pokemon_116 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_16,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13 ;
+    pk:learnsAttackMove pk:move_145,
+        pk:move_239,
+        pk:move_55,
+        pk:move_56 ;
+    pk:sameFamilyAs pk:pokemon_116,
+        pk:pokemon_117 .
+
+pk:pokemon_118 pk:evolvesTo pk:pokemon_119 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_12,
+        pk:type_14,
+        pk:type_17,
+        pk:type_2,
+        pk:type_5,
+        pk:type_6,
+        pk:type_7 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13 ;
+    pk:learnsAttackMove pk:move_127,
+        pk:move_224,
+        pk:move_30,
+        pk:move_31,
+        pk:move_64 ;
+    pk:mayBeImmuneTo pk:type_13 ;
+    pk:sameFamilyAs pk:pokemon_118,
+        pk:pokemon_119 .
+
+pk:pokemon_119 pk:evolvesFrom pk:pokemon_118 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_12,
+        pk:type_14,
+        pk:type_17,
+        pk:type_2,
+        pk:type_5,
+        pk:type_6,
+        pk:type_7 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13 ;
+    pk:learnsAttackMove pk:move_127,
+        pk:move_224,
+        pk:move_30,
+        pk:move_31,
+        pk:move_64 ;
+    pk:mayBeImmuneTo pk:type_13 ;
+    pk:sameFamilyAs pk:pokemon_118,
+        pk:pokemon_119 .
+
+pk:pokemon_120 pk:evolvesTo pk:pokemon_121 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13 ;
+    pk:learnsAttackMove pk:move_129,
+        pk:move_229,
+        pk:move_33,
+        pk:move_55,
+        pk:move_56,
+        pk:move_61 ;
+    pk:sameFamilyAs pk:pokemon_120,
+        pk:pokemon_121 .
+
+pk:pokemon_121 pk:evolvesFrom pk:pokemon_120 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_14,
+        pk:type_15,
+        pk:type_2,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13,
+        pk:type_17,
+        pk:type_7,
+        pk:type_8 ;
+    pk:learnsAttackMove pk:move_129,
+        pk:move_229,
+        pk:move_55 ;
+    pk:sameFamilyAs pk:pokemon_120,
+        pk:pokemon_121 .
+
+pk:pokemon_129 pk:evolvesTo pk:pokemon_130 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13 ;
+    pk:learnsAttackMove pk:move_33 ;
+    pk:sameFamilyAs pk:pokemon_129,
+        pk:pokemon_130 .
+
+pk:pokemon_130 pk:evolvesFrom pk:pokemon_129 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_14,
+        pk:type_16,
+        pk:type_5,
+        pk:type_6,
+        pk:type_8 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_12,
+        pk:type_15,
+        pk:type_2,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13,
+        pk:type_15,
+        pk:type_6 ;
+    pk:immuneTo pk:type_5 ;
+    pk:learnsAttackMove pk:move_239,
+        pk:move_37,
+        pk:move_44,
+        pk:move_56,
+        pk:move_63 ;
+    pk:sameFamilyAs pk:pokemon_129,
+        pk:pokemon_130 .
+
+pk:pokemon_138 pk:evolvesTo pk:pokemon_139 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_13,
+        pk:type_14,
+        pk:type_15,
+        pk:type_3,
+        pk:type_4,
+        pk:type_5,
+        pk:type_6,
+        pk:type_7,
+        pk:type_8,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_1,
+        pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_3,
+        pk:type_4,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_12,
+        pk:type_13,
+        pk:type_2,
+        pk:type_5,
+        pk:type_9 ;
+    pk:learnsAttackMove pk:move_132,
+        pk:move_246,
+        pk:move_341,
+        pk:move_44,
+        pk:move_55,
+        pk:move_56 ;
+    pk:sameFamilyAs pk:pokemon_138,
+        pk:pokemon_139 .
+
+pk:pokemon_139 pk:evolvesFrom pk:pokemon_138 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_13,
+        pk:type_14,
+        pk:type_15,
+        pk:type_3,
+        pk:type_4,
+        pk:type_5,
+        pk:type_6,
+        pk:type_7,
+        pk:type_8,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_1,
+        pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_3,
+        pk:type_4,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_12,
+        pk:type_13,
+        pk:type_2,
+        pk:type_5,
+        pk:type_9 ;
+    pk:learnsAttackMove pk:move_131,
+        pk:move_132,
+        pk:move_246,
+        pk:move_341,
+        pk:move_44,
+        pk:move_55,
+        pk:move_56 ;
+    pk:sameFamilyAs pk:pokemon_138,
+        pk:pokemon_139 .
+
+pk:pokemon_140 pk:evolvesTo pk:pokemon_141 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_11,
+        pk:type_13,
+        pk:type_15,
+        pk:type_3,
+        pk:type_4,
+        pk:type_5,
+        pk:type_6,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_1,
+        pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_3,
+        pk:type_4,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_12,
+        pk:type_13,
+        pk:type_2,
+        pk:type_5,
+        pk:type_9 ;
+    pk:learnsAttackMove pk:move_10,
+        pk:move_246,
+        pk:move_341,
+        pk:move_71,
+        pk:move_72 ;
+    pk:sameFamilyAs pk:pokemon_140,
+        pk:pokemon_141 .
+
+pk:pokemon_141 pk:evolvesFrom pk:pokemon_140 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_11,
+        pk:type_12,
+        pk:type_13,
+        pk:type_14,
+        pk:type_15,
+        pk:type_17,
+        pk:type_3,
+        pk:type_4,
+        pk:type_5,
+        pk:type_6,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_1,
+        pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_3,
+        pk:type_4,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_12,
+        pk:type_13,
+        pk:type_2,
+        pk:type_5,
+        pk:type_9 ;
+    pk:learnsAttackMove pk:move_10,
+        pk:move_163,
+        pk:move_210,
+        pk:move_246,
+        pk:move_341,
+        pk:move_71,
+        pk:move_72 ;
+    pk:sameFamilyAs pk:pokemon_140,
+        pk:pokemon_141 .
+
+pk:pokemon_19 pk:evolvesTo pk:pokemon_20 ;
+    pk:hasCoverageAgainst pk:type_14,
+        pk:type_8 ;
+    pk:hasTypeWeakness pk:type_2 ;
+    pk:immuneTo pk:type_8 ;
+    pk:learnsAttackMove pk:move_158,
+        pk:move_228,
+        pk:move_33,
+        pk:move_98 ;
+    pk:sameFamilyAs pk:pokemon_19,
+        pk:pokemon_20 .
+
+pk:pokemon_20 pk:evolvesFrom pk:pokemon_19 ;
+    pk:hasCoverageAgainst pk:type_14,
+        pk:type_8 ;
+    pk:hasTypeWeakness pk:type_2 ;
+    pk:immuneTo pk:type_8 ;
+    pk:learnsAttackMove pk:move_158,
+        pk:move_228,
+        pk:move_33,
+        pk:move_98 ;
+    pk:sameFamilyAs pk:pokemon_19,
+        pk:pokemon_20 .
+
+pk:pokemon_21 pk:evolvesTo pk:pokemon_22 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_14,
+        pk:type_2,
+        pk:type_7,
+        pk:type_8 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_2,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_13,
+        pk:type_15,
+        pk:type_2,
+        pk:type_6 ;
+    pk:immuneTo pk:type_5,
+        pk:type_8 ;
+    pk:learnsAttackMove pk:move_228,
+        pk:move_31,
+        pk:move_332,
+        pk:move_64,
+        pk:move_65 ;
+    pk:sameFamilyAs pk:pokemon_21,
+        pk:pokemon_22 .
+
+pk:pokemon_22 pk:evolvesFrom pk:pokemon_21 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_14,
+        pk:type_2,
+        pk:type_7,
+        pk:type_8 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_2,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_13,
+        pk:type_15,
+        pk:type_2,
+        pk:type_6 ;
+    pk:immuneTo pk:type_5,
+        pk:type_8 ;
+    pk:learnsAttackMove pk:move_228,
+        pk:move_31,
+        pk:move_64,
+        pk:move_65 ;
+    pk:sameFamilyAs pk:pokemon_21,
+        pk:pokemon_22 .
+
+pk:pokemon_23 pk:evolvesTo pk:pokemon_24 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_14,
+        pk:type_18,
+        pk:type_8 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_14,
+        pk:type_5 ;
+    pk:learnsAttackMove pk:move_35,
+        pk:move_40,
+        pk:move_44,
+        pk:move_51 ;
+    pk:sameFamilyAs pk:pokemon_23,
+        pk:pokemon_24 .
+
+pk:pokemon_24 pk:evolvesFrom pk:pokemon_23 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_14,
+        pk:type_18,
+        pk:type_8 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_14,
+        pk:type_5 ;
+    pk:learnsAttackMove pk:move_35,
+        pk:move_40,
+        pk:move_44,
+        pk:move_51 ;
+    pk:sameFamilyAs pk:pokemon_23,
+        pk:pokemon_24 .
+
+pk:pokemon_25 pk:evolvesTo pk:pokemon_26 ;
+    pk:hasCoverageAgainst pk:type_11,
+        pk:type_3 ;
+    pk:hasTypeResistance pk:type_13,
+        pk:type_3,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_5 ;
+    pk:learnsAttackMove pk:move_21,
+        pk:move_84,
+        pk:move_85,
+        pk:move_87,
+        pk:move_98 ;
+    pk:mayBeImmuneTo pk:type_13 ;
+    pk:sameFamilyAs pk:pokemon_25,
+        pk:pokemon_26 .
+
+pk:pokemon_26 pk:evolvesFrom pk:pokemon_25 ;
+    pk:hasCoverageAgainst pk:type_11,
+        pk:type_3 ;
+    pk:hasTypeResistance pk:type_13,
+        pk:type_3,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_5 ;
+    pk:learnsAttackMove pk:move_84,
+        pk:move_85,
+        pk:move_98 ;
+    pk:mayBeImmuneTo pk:type_13 ;
+    pk:sameFamilyAs pk:pokemon_25,
+        pk:pokemon_26 .
+
+pk:pokemon_27 pk:evolvesTo pk:pokemon_28 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_12,
+        pk:type_13,
+        pk:type_18,
+        pk:type_4,
+        pk:type_6,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_4,
+        pk:type_6 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_12,
+        pk:type_15 ;
+    pk:immuneTo pk:type_13 ;
+    pk:learnsAttackMove pk:move_10,
+        pk:move_129,
+        pk:move_154,
+        pk:move_163,
+        pk:move_328,
+        pk:move_40 ;
+    pk:sameFamilyAs pk:pokemon_27,
+        pk:pokemon_28 .
+
+pk:pokemon_28 pk:evolvesFrom pk:pokemon_27 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_12,
+        pk:type_13,
+        pk:type_18,
+        pk:type_4,
+        pk:type_6,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_4,
+        pk:type_6 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_12,
+        pk:type_15 ;
+    pk:immuneTo pk:type_13 ;
+    pk:learnsAttackMove pk:move_10,
+        pk:move_129,
+        pk:move_154,
+        pk:move_163,
+        pk:move_328,
+        pk:move_40 ;
+    pk:sameFamilyAs pk:pokemon_27,
+        pk:pokemon_28 .
+
+pk:pokemon_35 pk:evolvesTo pk:pokemon_36 ;
+    pk:hasCoverageAgainst pk:type_15,
+        pk:type_18,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_17,
+        pk:type_2,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_4,
+        pk:type_9 ;
+    pk:immuneTo pk:type_16 ;
+    pk:learnsAttackMove pk:move_1,
+        pk:move_3,
+        pk:move_309 ;
+    pk:sameFamilyAs pk:pokemon_35,
+        pk:pokemon_36 .
+
+pk:pokemon_36 pk:evolvesFrom pk:pokemon_35 ;
+    pk:hasTypeResistance pk:type_17,
+        pk:type_2,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_4,
+        pk:type_9 ;
+    pk:immuneTo pk:type_16 ;
+    pk:learnsAttackMove pk:move_3 ;
+    pk:sameFamilyAs pk:pokemon_35,
+        pk:pokemon_36 .
+
+pk:pokemon_37 pk:evolvesTo pk:pokemon_38 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_15,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_12,
+        pk:type_15,
+        pk:type_18,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_5,
+        pk:type_6 ;
+    pk:learnsAttackMove pk:move_52,
+        pk:move_53,
+        pk:move_83,
+        pk:move_98 ;
+    pk:mayBeImmuneTo pk:type_10 ;
+    pk:sameFamilyAs pk:pokemon_37,
+        pk:pokemon_38 .
+
+pk:pokemon_38 pk:evolvesFrom pk:pokemon_37 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_15,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_12,
+        pk:type_15,
+        pk:type_18,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_5,
+        pk:type_6 ;
+    pk:learnsAttackMove pk:move_52,
+        pk:move_83,
+        pk:move_98 ;
+    pk:mayBeImmuneTo pk:type_10 ;
+    pk:sameFamilyAs pk:pokemon_37,
+        pk:pokemon_38 .
+
+pk:pokemon_39 pk:evolvesTo pk:pokemon_40 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_15,
+        pk:type_3,
+        pk:type_7 ;
+    pk:hasTypeResistance pk:type_17,
+        pk:type_2,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_2,
+        pk:type_4,
+        pk:type_9 ;
+    pk:immuneTo pk:type_16,
+        pk:type_8 ;
+    pk:learnsAttackMove pk:move_1,
+        pk:move_205,
+        pk:move_3,
+        pk:move_304,
+        pk:move_34,
+        pk:move_38 ;
+    pk:sameFamilyAs pk:pokemon_39,
+        pk:pokemon_40 .
+
+pk:pokemon_40 pk:evolvesFrom pk:pokemon_39 ;
+    pk:hasTypeResistance pk:type_17,
+        pk:type_2,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_2,
+        pk:type_4,
+        pk:type_9 ;
+    pk:immuneTo pk:type_16,
+        pk:type_8 ;
+    pk:learnsAttackMove pk:move_3 ;
+    pk:sameFamilyAs pk:pokemon_39,
+        pk:pokemon_40 .
+
+pk:pokemon_41 pk:evolvesTo pk:pokemon_42 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_14,
+        pk:type_17,
+        pk:type_18,
+        pk:type_2,
+        pk:type_7,
+        pk:type_8 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_13,
+        pk:type_14,
+        pk:type_15,
+        pk:type_5,
+        pk:type_6 ;
+    pk:immuneTo pk:type_5 ;
+    pk:learnsAttackMove pk:move_141,
+        pk:move_17,
+        pk:move_305,
+        pk:move_310,
+        pk:move_314,
+        pk:move_44 ;
+    pk:sameFamilyAs pk:pokemon_41,
+        pk:pokemon_42 .
+
+pk:pokemon_42 pk:evolvesFrom pk:pokemon_41 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_14,
+        pk:type_17,
+        pk:type_18,
+        pk:type_2,
+        pk:type_7,
+        pk:type_8 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_13,
+        pk:type_14,
+        pk:type_15,
+        pk:type_5,
+        pk:type_6 ;
+    pk:immuneTo pk:type_5 ;
+    pk:learnsAttackMove pk:move_141,
+        pk:move_17,
+        pk:move_305,
+        pk:move_310,
+        pk:move_314,
+        pk:move_44 ;
+    pk:sameFamilyAs pk:pokemon_41,
+        pk:pokemon_42 .
+
+pk:pokemon_46 pk:evolvesTo pk:pokemon_47 ;
+    pk:hasCoverageAgainst pk:type_11,
+        pk:type_12,
+        pk:type_14,
+        pk:type_17,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_11,
+        pk:type_12,
+        pk:type_13,
+        pk:type_2,
+        pk:type_5 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_15,
+        pk:type_3,
+        pk:type_4,
+        pk:type_6,
+        pk:type_7 ;
+    pk:learnsAttackMove pk:move_10,
+        pk:move_141,
+        pk:move_163,
+        pk:move_202 ;
+    pk:mayBeImmuneTo pk:type_11 ;
+    pk:sameFamilyAs pk:pokemon_46,
+        pk:pokemon_47 .
+
+pk:pokemon_47 pk:evolvesFrom pk:pokemon_46 ;
+    pk:hasCoverageAgainst pk:type_11,
+        pk:type_12,
+        pk:type_14,
+        pk:type_17,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_11,
+        pk:type_12,
+        pk:type_13,
+        pk:type_2,
+        pk:type_5 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_15,
+        pk:type_3,
+        pk:type_4,
+        pk:type_6,
+        pk:type_7 ;
+    pk:learnsAttackMove pk:move_10,
+        pk:move_141,
+        pk:move_163,
+        pk:move_202 ;
+    pk:mayBeImmuneTo pk:type_11 ;
+    pk:sameFamilyAs pk:pokemon_46,
+        pk:pokemon_47 .
+
+pk:pokemon_48 pk:evolvesTo pk:pokemon_49 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_14,
+        pk:type_17,
+        pk:type_2,
+        pk:type_4 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_5,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_14,
+        pk:type_3,
+        pk:type_5,
+        pk:type_6 ;
+    pk:learnsAttackMove pk:move_141,
+        pk:move_33,
+        pk:move_60,
+        pk:move_93,
+        pk:move_94 ;
+    pk:sameFamilyAs pk:pokemon_48,
+        pk:pokemon_49 .
+
+pk:pokemon_49 pk:evolvesFrom pk:pokemon_48 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_14,
+        pk:type_17,
+        pk:type_2,
+        pk:type_4,
+        pk:type_7 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_5,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_14,
+        pk:type_3,
+        pk:type_5,
+        pk:type_6 ;
+    pk:learnsAttackMove pk:move_141,
+        pk:move_16,
+        pk:move_318,
+        pk:move_33,
+        pk:move_60,
+        pk:move_93,
+        pk:move_94 ;
+    pk:sameFamilyAs pk:pokemon_48,
+        pk:pokemon_49 .
+
+pk:pokemon_50 pk:evolvesTo pk:pokemon_51 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_13,
+        pk:type_4,
+        pk:type_6,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_4,
+        pk:type_6 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_12,
+        pk:type_15 ;
+    pk:immuneTo pk:type_13 ;
+    pk:learnsAttackMove pk:move_10,
+        pk:move_154,
+        pk:move_163,
+        pk:move_189,
+        pk:move_89,
+        pk:move_91 ;
+    pk:sameFamilyAs pk:pokemon_50,
+        pk:pokemon_51 .
+
+pk:pokemon_51 pk:evolvesFrom pk:pokemon_50 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_13,
+        pk:type_4,
+        pk:type_6,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_4,
+        pk:type_6 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_12,
+        pk:type_15 ;
+    pk:immuneTo pk:type_13 ;
+    pk:learnsAttackMove pk:move_10,
+        pk:move_154,
+        pk:move_161,
+        pk:move_163,
+        pk:move_189,
+        pk:move_328,
+        pk:move_89,
+        pk:move_91 ;
+    pk:sameFamilyAs pk:pokemon_50,
+        pk:pokemon_51 .
+
+pk:pokemon_52 pk:evolvesTo pk:pokemon_53 ;
+    pk:hasCoverageAgainst pk:type_14,
+        pk:type_8 ;
+    pk:hasTypeWeakness pk:type_2 ;
+    pk:immuneTo pk:type_8 ;
+    pk:learnsAttackMove pk:move_10,
+        pk:move_154,
+        pk:move_163,
+        pk:move_185,
+        pk:move_252,
+        pk:move_44,
+        pk:move_6 ;
+    pk:sameFamilyAs pk:pokemon_52,
+        pk:pokemon_53 .
+
+pk:pokemon_53 pk:evolvesFrom pk:pokemon_52 ;
+    pk:hasCoverageAgainst pk:type_14,
+        pk:type_8 ;
+    pk:hasTypeWeakness pk:type_2 ;
+    pk:immuneTo pk:type_8 ;
+    pk:learnsAttackMove pk:move_10,
+        pk:move_154,
+        pk:move_163,
+        pk:move_185,
+        pk:move_252,
+        pk:move_44,
+        pk:move_6 ;
+    pk:sameFamilyAs pk:pokemon_52,
+        pk:pokemon_53 .
+
+pk:pokemon_54 pk:evolvesTo pk:pokemon_55 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_2,
+        pk:type_4,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13 ;
+    pk:learnsAttackMove pk:move_10,
+        pk:move_154,
+        pk:move_56,
+        pk:move_93 ;
+    pk:sameFamilyAs pk:pokemon_54,
+        pk:pokemon_55 .
+
+pk:pokemon_55 pk:evolvesFrom pk:pokemon_54 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_2,
+        pk:type_4,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13 ;
+    pk:learnsAttackMove pk:move_10,
+        pk:move_154,
+        pk:move_56,
+        pk:move_93 ;
+    pk:sameFamilyAs pk:pokemon_54,
+        pk:pokemon_55 .
+
+pk:pokemon_56 pk:evolvesTo pk:pokemon_57 ;
+    pk:hasCoverageAgainst pk:type_1,
+        pk:type_15,
+        pk:type_17,
+        pk:type_6,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_17,
+        pk:type_6,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_14,
+        pk:type_18,
+        pk:type_3 ;
+    pk:learnsAttackMove pk:move_10,
+        pk:move_154,
+        pk:move_2,
+        pk:move_238,
+        pk:move_37 ;
+    pk:sameFamilyAs pk:pokemon_56,
+        pk:pokemon_57 .
+
+pk:pokemon_57 pk:evolvesFrom pk:pokemon_56 ;
+    pk:hasCoverageAgainst pk:type_1,
+        pk:type_15,
+        pk:type_17,
+        pk:type_6,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_17,
+        pk:type_6,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_14,
+        pk:type_18,
+        pk:type_3 ;
+    pk:learnsAttackMove pk:move_10,
+        pk:move_154,
+        pk:move_2,
+        pk:move_238,
+        pk:move_37,
+        pk:move_99 ;
+    pk:sameFamilyAs pk:pokemon_56,
+        pk:pokemon_57 .
+
+pk:pokemon_58 pk:evolvesTo pk:pokemon_59 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_14,
+        pk:type_15,
+        pk:type_7,
+        pk:type_8,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_12,
+        pk:type_15,
+        pk:type_18,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_5,
+        pk:type_6 ;
+    pk:learnsAttackMove pk:move_172,
+        pk:move_36,
+        pk:move_44,
+        pk:move_52,
+        pk:move_53 ;
+    pk:mayBeImmuneTo pk:type_10 ;
+    pk:sameFamilyAs pk:pokemon_58,
+        pk:pokemon_59 .
+
+pk:pokemon_59 pk:evolvesFrom pk:pokemon_58 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_14,
+        pk:type_15,
+        pk:type_7,
+        pk:type_8,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_12,
+        pk:type_15,
+        pk:type_18,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_5,
+        pk:type_6 ;
+    pk:learnsAttackMove pk:move_245,
+        pk:move_44,
+        pk:move_52 ;
+    pk:mayBeImmuneTo pk:type_10 ;
+    pk:sameFamilyAs pk:pokemon_58,
+        pk:pokemon_59 .
+
+pk:pokemon_72 pk:evolvesTo pk:pokemon_73 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_12,
+        pk:type_18,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_12,
+        pk:type_15,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13,
+        pk:type_14,
+        pk:type_5 ;
+    pk:learnsAttackMove pk:move_132,
+        pk:move_35,
+        pk:move_40,
+        pk:move_51,
+        pk:move_56,
+        pk:move_61 ;
+    pk:sameFamilyAs pk:pokemon_72,
+        pk:pokemon_73 .
+
+pk:pokemon_73 pk:evolvesFrom pk:pokemon_72 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_12,
+        pk:type_18,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_12,
+        pk:type_15,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13,
+        pk:type_14,
+        pk:type_5 ;
+    pk:learnsAttackMove pk:move_132,
+        pk:move_35,
+        pk:move_40,
+        pk:move_51,
+        pk:move_56,
+        pk:move_61 ;
+    pk:sameFamilyAs pk:pokemon_72,
+        pk:pokemon_73 .
+
+pk:pokemon_77 pk:evolvesTo pk:pokemon_78 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_15,
+        pk:type_2,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_12,
+        pk:type_15,
+        pk:type_18,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_5,
+        pk:type_6 ;
+    pk:learnsAttackMove pk:move_126,
+        pk:move_23,
+        pk:move_340,
+        pk:move_36,
+        pk:move_52,
+        pk:move_83,
+        pk:move_98 ;
+    pk:mayBeImmuneTo pk:type_10 ;
+    pk:sameFamilyAs pk:pokemon_77,
+        pk:pokemon_78 .
+
+pk:pokemon_78 pk:evolvesFrom pk:pokemon_77 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_15,
+        pk:type_2,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_12,
+        pk:type_15,
+        pk:type_18,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_5,
+        pk:type_6 ;
+    pk:learnsAttackMove pk:move_126,
+        pk:move_23,
+        pk:move_31,
+        pk:move_340,
+        pk:move_36,
+        pk:move_52,
+        pk:move_83,
+        pk:move_98 ;
+    pk:mayBeImmuneTo pk:type_10 ;
+    pk:sameFamilyAs pk:pokemon_77,
+        pk:pokemon_78 .
+
+pk:pokemon_79 pk:evolvesTo pk:pokemon_80 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_2,
+        pk:type_4,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_14,
+        pk:type_15,
+        pk:type_2,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13,
+        pk:type_17,
+        pk:type_7,
+        pk:type_8 ;
+    pk:learnsAttackMove pk:move_29,
+        pk:move_33,
+        pk:move_55,
+        pk:move_93,
+        pk:move_94 ;
+    pk:sameFamilyAs pk:pokemon_79,
+        pk:pokemon_80 .
+
+pk:pokemon_80 pk:evolvesFrom pk:pokemon_79 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_2,
+        pk:type_4,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_14,
+        pk:type_15,
+        pk:type_2,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13,
+        pk:type_17,
+        pk:type_7,
+        pk:type_8 ;
+    pk:learnsAttackMove pk:move_29,
+        pk:move_33,
+        pk:move_55,
+        pk:move_93,
+        pk:move_94 ;
+    pk:sameFamilyAs pk:pokemon_79,
+        pk:pokemon_80 .
+
+pk:pokemon_81 pk:evolvesTo pk:pokemon_82 ;
+    pk:hasCoverageAgainst pk:type_11,
+        pk:type_3 ;
+    pk:hasTypeResistance pk:type_1,
+        pk:type_12,
+        pk:type_13,
+        pk:type_14,
+        pk:type_15,
+        pk:type_16,
+        pk:type_18,
+        pk:type_3,
+        pk:type_6,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_2,
+        pk:type_5 ;
+    pk:immuneTo pk:type_4 ;
+    pk:learnsAttackMove pk:move_129,
+        pk:move_192,
+        pk:move_209,
+        pk:move_33,
+        pk:move_84 ;
+    pk:sameFamilyAs pk:pokemon_81,
+        pk:pokemon_82 .
+
+pk:pokemon_82 pk:evolvesFrom pk:pokemon_81 ;
+    pk:hasCoverageAgainst pk:type_11,
+        pk:type_3 ;
+    pk:hasTypeResistance pk:type_1,
+        pk:type_12,
+        pk:type_13,
+        pk:type_14,
+        pk:type_15,
+        pk:type_16,
+        pk:type_18,
+        pk:type_3,
+        pk:type_6,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_2,
+        pk:type_5 ;
+    pk:immuneTo pk:type_4 ;
+    pk:learnsAttackMove pk:move_161,
+        pk:move_192,
+        pk:move_209,
+        pk:move_33,
+        pk:move_84 ;
+    pk:sameFamilyAs pk:pokemon_81,
+        pk:pokemon_82 .
+
+pk:pokemon_84 pk:evolvesTo pk:pokemon_85 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_14,
+        pk:type_2,
+        pk:type_7,
+        pk:type_8 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_2,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_13,
+        pk:type_15,
+        pk:type_2,
+        pk:type_6 ;
+    pk:immuneTo pk:type_5,
+        pk:type_8 ;
+    pk:learnsAttackMove pk:move_161,
+        pk:move_228,
+        pk:move_253,
+        pk:move_31,
+        pk:move_64,
+        pk:move_65,
+        pk:move_99 ;
+    pk:sameFamilyAs pk:pokemon_84,
+        pk:pokemon_85 .
+
+pk:pokemon_85 pk:evolvesFrom pk:pokemon_84 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_14,
+        pk:type_2,
+        pk:type_7,
+        pk:type_8 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_2,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_13,
+        pk:type_15,
+        pk:type_2,
+        pk:type_6 ;
+    pk:immuneTo pk:type_5,
+        pk:type_8 ;
+    pk:learnsAttackMove pk:move_161,
+        pk:move_228,
+        pk:move_253,
+        pk:move_31,
+        pk:move_64,
+        pk:move_65,
+        pk:move_99 ;
+    pk:sameFamilyAs pk:pokemon_84,
+        pk:pokemon_85 .
+
+pk:pokemon_86 pk:evolvesTo pk:pokemon_87 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_16,
+        pk:type_3,
+        pk:type_5 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13 ;
+    pk:learnsAttackMove pk:move_196,
+        pk:move_29,
+        pk:move_36,
+        pk:move_58,
+        pk:move_62 ;
+    pk:sameFamilyAs pk:pokemon_86,
+        pk:pokemon_87 .
+
+pk:pokemon_87 pk:evolvesFrom pk:pokemon_86 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_14,
+        pk:type_16,
+        pk:type_17,
+        pk:type_3,
+        pk:type_5 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_12,
+        pk:type_13,
+        pk:type_2,
+        pk:type_6,
+        pk:type_9 ;
+    pk:learnsAttackMove pk:move_196,
+        pk:move_29,
+        pk:move_324,
+        pk:move_36,
+        pk:move_58,
+        pk:move_62 ;
+    pk:sameFamilyAs pk:pokemon_86,
+        pk:pokemon_87 .
+
+pk:pokemon_88 pk:evolvesTo pk:pokemon_89 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_18 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_14,
+        pk:type_5 ;
+    pk:learnsAttackMove pk:move_1,
+        pk:move_124,
+        pk:move_188 ;
+    pk:sameFamilyAs pk:pokemon_88,
+        pk:pokemon_89 .
+
+pk:pokemon_89 pk:evolvesFrom pk:pokemon_88 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_18 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_14,
+        pk:type_5 ;
+    pk:learnsAttackMove pk:move_1,
+        pk:move_124,
+        pk:move_188 ;
+    pk:sameFamilyAs pk:pokemon_88,
+        pk:pokemon_89 .
+
+pk:pokemon_90 pk:evolvesTo pk:pokemon_91 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_12,
+        pk:type_16,
+        pk:type_3,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13 ;
+    pk:learnsAttackMove pk:move_128,
+        pk:move_33,
+        pk:move_333,
+        pk:move_58,
+        pk:move_62 ;
+    pk:sameFamilyAs pk:pokemon_90,
+        pk:pokemon_91 .
+
+pk:pokemon_91 pk:evolvesFrom pk:pokemon_90 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_16,
+        pk:type_3,
+        pk:type_5 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_12,
+        pk:type_13,
+        pk:type_2,
+        pk:type_6,
+        pk:type_9 ;
+    pk:learnsAttackMove pk:move_131,
+        pk:move_62 ;
+    pk:sameFamilyAs pk:pokemon_90,
+        pk:pokemon_91 .
+
+pk:pokemon_96 pk:evolvesTo pk:pokemon_97 ;
+    pk:hasCoverageAgainst pk:type_2,
+        pk:type_4 ;
+    pk:hasTypeResistance pk:type_14,
+        pk:type_2 ;
+    pk:hasTypeWeakness pk:type_17,
+        pk:type_7,
+        pk:type_8 ;
+    pk:learnsAttackMove pk:move_1,
+        pk:move_248,
+        pk:move_29,
+        pk:move_93,
+        pk:move_94 ;
+    pk:sameFamilyAs pk:pokemon_96,
+        pk:pokemon_97 .
+
+pk:pokemon_97 pk:evolvesFrom pk:pokemon_96 ;
+    pk:hasCoverageAgainst pk:type_2,
+        pk:type_4 ;
+    pk:hasTypeResistance pk:type_14,
+        pk:type_2 ;
+    pk:hasTypeWeakness pk:type_17,
+        pk:type_7,
+        pk:type_8 ;
+    pk:learnsAttackMove pk:move_1,
+        pk:move_248,
+        pk:move_29,
+        pk:move_93,
+        pk:move_94 ;
+    pk:sameFamilyAs pk:pokemon_96,
+        pk:pokemon_97 .
+
+pk:pokemon_98 pk:evolvesTo pk:pokemon_99 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_13,
+        pk:type_4,
+        pk:type_5,
+        pk:type_6,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13 ;
+    pk:learnsAttackMove pk:move_11,
+        pk:move_145,
+        pk:move_152,
+        pk:move_23,
+        pk:move_341 ;
+    pk:sameFamilyAs pk:pokemon_98,
+        pk:pokemon_99 .
+
+pk:pokemon_99 pk:evolvesFrom pk:pokemon_98 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_13,
+        pk:type_15,
+        pk:type_18,
+        pk:type_4,
+        pk:type_5,
+        pk:type_6,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13 ;
+    pk:learnsAttackMove pk:move_11,
+        pk:move_145,
+        pk:move_152,
+        pk:move_23,
+        pk:move_232,
+        pk:move_341 ;
+    pk:sameFamilyAs pk:pokemon_98,
+        pk:pokemon_99 .
+
+pk:move_123 a pk:AttackMove .
+
+pk:move_124 a pk:AttackMove .
+
+pk:move_206 a pk:AttackMove .
+
+pk:move_209 a pk:AttackMove .
+
+pk:move_232 a pk:AttackMove .
+
+pk:move_328 a pk:AttackMove .
+
+pk:move_72 a pk:AttackMove .
+
+pk:move_76 a pk:AttackMove .
+
+pk:move_87 a pk:AttackMove .
+
+pk:move_88 a pk:AttackMove .
+
+pk:pokemon_1 pk:canEventuallyEvolveTo pk:pokemon_3 ;
+    pk:evolvesTo pk:pokemon_2 ;
+    pk:hasCoverageAgainst pk:type_11,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_11,
+        pk:type_12,
+        pk:type_13,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_5,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_14,
+        pk:type_15,
+        pk:type_3,
+        pk:type_4,
+        pk:type_5,
+        pk:type_7 ;
+    pk:learnsAttackMove pk:move_22,
+        pk:move_33,
+        pk:move_75,
+        pk:move_76 ;
+    pk:sameFamilyAs pk:pokemon_1,
+        pk:pokemon_2,
+        pk:pokemon_3 .
+
+pk:pokemon_10 pk:canEventuallyEvolveTo pk:pokemon_12 ;
+    pk:evolvesTo pk:pokemon_11 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_2,
+        pk:type_5 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_3,
+        pk:type_6 ;
+    pk:learnsAttackMove pk:move_33 ;
+    pk:sameFamilyAs pk:pokemon_10,
+        pk:pokemon_11,
+        pk:pokemon_12 .
+
+pk:pokemon_13 pk:canEventuallyEvolveTo pk:pokemon_15 ;
+    pk:evolvesTo pk:pokemon_14 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_18 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_5,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_14,
+        pk:type_3,
+        pk:type_5,
+        pk:type_6 ;
+    pk:learnsAttackMove pk:move_40 ;
+    pk:sameFamilyAs pk:pokemon_13,
+        pk:pokemon_14,
+        pk:pokemon_15 .
+
+pk:pokemon_147 pk:canEventuallyEvolveTo pk:pokemon_149 ;
+    pk:evolvesTo pk:pokemon_148 ;
+    pk:hasCoverageAgainst pk:type_16 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_12,
+        pk:type_13 ;
+    pk:hasTypeWeakness pk:type_15,
+        pk:type_16,
+        pk:type_18 ;
+    pk:learnsAttackMove pk:move_200,
+        pk:move_21,
+        pk:move_239,
+        pk:move_35,
+        pk:move_63 ;
+    pk:sameFamilyAs pk:pokemon_147,
+        pk:pokemon_148,
+        pk:pokemon_149 .
+
+pk:pokemon_16 pk:canEventuallyEvolveTo pk:pokemon_18 ;
+    pk:evolvesTo pk:pokemon_17 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_2,
+        pk:type_7 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_2,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_13,
+        pk:type_15,
+        pk:type_2,
+        pk:type_6 ;
+    pk:immuneTo pk:type_5,
+        pk:type_8 ;
+    pk:learnsAttackMove pk:move_16,
+        pk:move_17,
+        pk:move_33,
+        pk:move_98 ;
+    pk:sameFamilyAs pk:pokemon_16,
+        pk:pokemon_17,
+        pk:pokemon_18 .
+
+pk:pokemon_29 pk:canEventuallyEvolveTo pk:pokemon_31 ;
+    pk:evolvesTo pk:pokemon_30 ;
+    pk:hasCoverageAgainst pk:type_1,
+        pk:type_12,
+        pk:type_14,
+        pk:type_15,
+        pk:type_17,
+        pk:type_18,
+        pk:type_6,
+        pk:type_8,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_14,
+        pk:type_5 ;
+    pk:learnsAttackMove pk:move_10,
+        pk:move_154,
+        pk:move_24,
+        pk:move_242,
+        pk:move_40,
+        pk:move_44 ;
+    pk:sameFamilyAs pk:pokemon_29,
+        pk:pokemon_30,
+        pk:pokemon_31 .
+
+pk:pokemon_32 pk:canEventuallyEvolveTo pk:pokemon_34 ;
+    pk:evolvesTo pk:pokemon_33 ;
+    pk:hasCoverageAgainst pk:type_1,
+        pk:type_12,
+        pk:type_15,
+        pk:type_17,
+        pk:type_18,
+        pk:type_2,
+        pk:type_6,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_14,
+        pk:type_5 ;
+    pk:learnsAttackMove pk:move_24,
+        pk:move_30,
+        pk:move_31,
+        pk:move_40,
+        pk:move_64 ;
+    pk:sameFamilyAs pk:pokemon_32,
+        pk:pokemon_33,
+        pk:pokemon_34 .
+
+pk:pokemon_4 pk:canEventuallyEvolveTo pk:pokemon_6 ;
+    pk:evolvesTo pk:pokemon_5 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_15,
+        pk:type_18,
+        pk:type_6,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_12,
+        pk:type_15,
+        pk:type_18,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_5,
+        pk:type_6 ;
+    pk:learnsAttackMove pk:move_10,
+        pk:move_163,
+        pk:move_232,
+        pk:move_52,
+        pk:move_53,
+        pk:move_83 ;
+    pk:sameFamilyAs pk:pokemon_4,
+        pk:pokemon_5,
+        pk:pokemon_6 .
+
+pk:pokemon_43 pk:canEventuallyEvolveTo pk:pokemon_45 ;
+    pk:evolvesTo pk:pokemon_44 ;
+    pk:hasCoverageAgainst pk:type_11,
+        pk:type_12,
+        pk:type_18,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_11,
+        pk:type_12,
+        pk:type_13,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_5,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_14,
+        pk:type_15,
+        pk:type_3,
+        pk:type_4,
+        pk:type_5,
+        pk:type_7 ;
+    pk:learnsAttackMove pk:move_51,
+        pk:move_71,
+        pk:move_80 ;
+    pk:sameFamilyAs pk:pokemon_43,
+        pk:pokemon_44,
+        pk:pokemon_45 .
+
+pk:pokemon_60 pk:canEventuallyEvolveTo pk:pokemon_62 ;
+    pk:evolvesTo pk:pokemon_61 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13 ;
+    pk:learnsAttackMove pk:move_145,
+        pk:move_3,
+        pk:move_34,
+        pk:move_55,
+        pk:move_56 ;
+    pk:mayBeImmuneTo pk:type_11 ;
+    pk:sameFamilyAs pk:pokemon_60,
+        pk:pokemon_61,
+        pk:pokemon_62 .
+
+pk:pokemon_63 pk:canEventuallyEvolveTo pk:pokemon_65 ;
+    pk:evolvesTo pk:pokemon_64 ;
+    pk:hasTypeResistance pk:type_14,
+        pk:type_2 ;
+    pk:hasTypeWeakness pk:type_17,
+        pk:type_7,
+        pk:type_8 ;
+    pk:sameFamilyAs pk:pokemon_63,
+        pk:pokemon_64,
+        pk:pokemon_65 .
+
+pk:pokemon_66 pk:canEventuallyEvolveTo pk:pokemon_68 ;
+    pk:evolvesTo pk:pokemon_67 ;
+    pk:hasCoverageAgainst pk:type_1,
+        pk:type_15,
+        pk:type_17,
+        pk:type_6,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_17,
+        pk:type_6,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_14,
+        pk:type_18,
+        pk:type_3 ;
+    pk:learnsAttackMove pk:move_2,
+        pk:move_223,
+        pk:move_233,
+        pk:move_238,
+        pk:move_279,
+        pk:move_66 ;
+    pk:sameFamilyAs pk:pokemon_66,
+        pk:pokemon_67,
+        pk:pokemon_68 .
+
+pk:pokemon_69 pk:canEventuallyEvolveTo pk:pokemon_71 ;
+    pk:evolvesTo pk:pokemon_70 ;
+    pk:hasCoverageAgainst pk:type_11,
+        pk:type_12,
+        pk:type_18,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_11,
+        pk:type_12,
+        pk:type_13,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_5,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_14,
+        pk:type_15,
+        pk:type_3,
+        pk:type_4,
+        pk:type_5,
+        pk:type_7 ;
+    pk:learnsAttackMove pk:move_21,
+        pk:move_22,
+        pk:move_35,
+        pk:move_51,
+        pk:move_75 ;
+    pk:sameFamilyAs pk:pokemon_69,
+        pk:pokemon_70,
+        pk:pokemon_71 .
+
+pk:pokemon_7 pk:canEventuallyEvolveTo pk:pokemon_9 ;
+    pk:evolvesTo pk:pokemon_8 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_14,
+        pk:type_5,
+        pk:type_6,
+        pk:type_8 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13 ;
+    pk:learnsAttackMove pk:move_130,
+        pk:move_145,
+        pk:move_229,
+        pk:move_33,
+        pk:move_44,
+        pk:move_55,
+        pk:move_56 ;
+    pk:sameFamilyAs pk:pokemon_7,
+        pk:pokemon_8,
+        pk:pokemon_9 .
+
+pk:pokemon_74 pk:canEventuallyEvolveTo pk:pokemon_76 ;
+    pk:evolvesTo pk:pokemon_75 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_13,
+        pk:type_15,
+        pk:type_3,
+        pk:type_4,
+        pk:type_6,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_1,
+        pk:type_10,
+        pk:type_3,
+        pk:type_4,
+        pk:type_6 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_12,
+        pk:type_15,
+        pk:type_2,
+        pk:type_5,
+        pk:type_9 ;
+    pk:immuneTo pk:type_13 ;
+    pk:learnsAttackMove pk:move_120,
+        pk:move_153,
+        pk:move_205,
+        pk:move_33,
+        pk:move_350,
+        pk:move_38,
+        pk:move_88,
+        pk:move_89 ;
+    pk:sameFamilyAs pk:pokemon_74,
+        pk:pokemon_75,
+        pk:pokemon_76 .
+
+pk:pokemon_92 pk:canEventuallyEvolveTo pk:pokemon_94 ;
+    pk:evolvesTo pk:pokemon_93 ;
+    pk:hasCoverageAgainst pk:type_14,
+        pk:type_2,
+        pk:type_4,
+        pk:type_8 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_14,
+        pk:type_17,
+        pk:type_5,
+        pk:type_8 ;
+    pk:immuneTo pk:type_1,
+        pk:type_2 ;
+    pk:learnsAttackMove pk:move_122,
+        pk:move_138,
+        pk:move_247 ;
+    pk:mayBeImmuneTo pk:type_5 ;
+    pk:sameFamilyAs pk:pokemon_92,
+        pk:pokemon_93,
+        pk:pokemon_94 .
+
+pk:move_122 a pk:AttackMove .
+
+pk:move_132 a pk:AttackMove .
+
+pk:move_161 a pk:AttackMove .
+
+pk:move_2 a pk:AttackMove .
+
+pk:move_224 a pk:AttackMove .
+
+pk:move_229 a pk:AttackMove .
+
+pk:move_238 a pk:AttackMove .
+
+pk:move_248 a pk:AttackMove .
+
+pk:move_350 a pk:AttackMove .
+
+pk:move_58 a pk:AttackMove .
+
+pk:move_62 a pk:AttackMove .
+
+pk:move_65 a pk:AttackMove .
+
+pk:move_66 a pk:AttackMove .
+
+pk:pokemon_11 pk:evolvesFrom pk:pokemon_10 ;
+    pk:evolvesTo pk:pokemon_12 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_2,
+        pk:type_5 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_3,
+        pk:type_6 ;
+    pk:sameFamilyAs pk:pokemon_10,
+        pk:pokemon_11,
+        pk:pokemon_12 .
+
+pk:pokemon_12 pk:evolvesFrom pk:pokemon_11 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_14,
+        pk:type_17,
+        pk:type_2,
+        pk:type_4,
+        pk:type_7 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_2,
+        pk:type_5,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_13,
+        pk:type_15,
+        pk:type_3,
+        pk:type_6 ;
+    pk:immuneTo pk:type_5 ;
+    pk:learnsAttackMove pk:move_16,
+        pk:move_318,
+        pk:move_60,
+        pk:move_93 ;
+    pk:sameFamilyAs pk:pokemon_10,
+        pk:pokemon_11,
+        pk:pokemon_12 .
+
+pk:pokemon_134 pk:evolvesFrom pk:pokemon_133 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_12,
+        pk:type_14,
+        pk:type_16,
+        pk:type_3,
+        pk:type_5,
+        pk:type_6,
+        pk:type_8 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13 ;
+    pk:learnsAttackMove pk:move_33,
+        pk:move_44,
+        pk:move_55,
+        pk:move_56,
+        pk:move_62,
+        pk:move_98 ;
+    pk:mayBeImmuneTo pk:type_11 ;
+    pk:sameFamilyAs pk:pokemon_133,
+        pk:pokemon_134,
+        pk:pokemon_135,
+        pk:pokemon_136 .
+
+pk:pokemon_135 pk:evolvesFrom pk:pokemon_133 ;
+    pk:hasCoverageAgainst pk:type_1,
+        pk:type_11,
+        pk:type_12,
+        pk:type_14,
+        pk:type_15,
+        pk:type_17,
+        pk:type_3,
+        pk:type_6,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_13,
+        pk:type_3,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_5 ;
+    pk:learnsAttackMove pk:move_24,
+        pk:move_33,
+        pk:move_42,
+        pk:move_84,
+        pk:move_87,
+        pk:move_98 ;
+    pk:mayBeImmuneTo pk:type_13 ;
+    pk:sameFamilyAs pk:pokemon_133,
+        pk:pokemon_134,
+        pk:pokemon_135,
+        pk:pokemon_136 .
+
+pk:pokemon_136 pk:evolvesFrom pk:pokemon_133 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_14,
+        pk:type_15,
+        pk:type_18,
+        pk:type_7,
+        pk:type_8,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_12,
+        pk:type_15,
+        pk:type_18,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_5,
+        pk:type_6 ;
+    pk:learnsAttackMove pk:move_123,
+        pk:move_33,
+        pk:move_44,
+        pk:move_52,
+        pk:move_53,
+        pk:move_83,
+        pk:move_98 ;
+    pk:mayBeImmuneTo pk:type_10 ;
+    pk:sameFamilyAs pk:pokemon_133,
+        pk:pokemon_134,
+        pk:pokemon_135,
+        pk:pokemon_136 .
+
+pk:pokemon_14 pk:evolvesFrom pk:pokemon_13 ;
+    pk:evolvesTo pk:pokemon_15 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_5,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_14,
+        pk:type_3,
+        pk:type_5,
+        pk:type_6 ;
+    pk:sameFamilyAs pk:pokemon_13,
+        pk:pokemon_14,
+        pk:pokemon_15 .
+
+pk:pokemon_148 pk:evolvesFrom pk:pokemon_147 ;
+    pk:evolvesTo pk:pokemon_149 ;
+    pk:hasCoverageAgainst pk:type_16 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_12,
+        pk:type_13 ;
+    pk:hasTypeWeakness pk:type_15,
+        pk:type_16,
+        pk:type_18 ;
+    pk:learnsAttackMove pk:move_200,
+        pk:move_21,
+        pk:move_239,
+        pk:move_35,
+        pk:move_63 ;
+    pk:sameFamilyAs pk:pokemon_147,
+        pk:pokemon_148,
+        pk:pokemon_149 .
+
+pk:pokemon_149 pk:evolvesFrom pk:pokemon_148 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_16,
+        pk:type_2,
+        pk:type_7 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_12,
+        pk:type_13,
+        pk:type_2,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_13,
+        pk:type_15,
+        pk:type_16,
+        pk:type_18,
+        pk:type_6 ;
+    pk:immuneTo pk:type_5 ;
+    pk:learnsAttackMove pk:move_17,
+        pk:move_200,
+        pk:move_21,
+        pk:move_239,
+        pk:move_35,
+        pk:move_63 ;
+    pk:sameFamilyAs pk:pokemon_147,
+        pk:pokemon_148,
+        pk:pokemon_149 .
+
+pk:pokemon_15 pk:evolvesFrom pk:pokemon_14 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_14,
+        pk:type_17,
+        pk:type_8 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_5,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_14,
+        pk:type_3,
+        pk:type_5,
+        pk:type_6 ;
+    pk:learnsAttackMove pk:move_228,
+        pk:move_31,
+        pk:move_41,
+        pk:move_42,
+        pk:move_99 ;
+    pk:sameFamilyAs pk:pokemon_13,
+        pk:pokemon_14,
+        pk:pokemon_15 .
+
+pk:pokemon_17 pk:evolvesFrom pk:pokemon_16 ;
+    pk:evolvesTo pk:pokemon_18 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_2,
+        pk:type_7 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_2,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_13,
+        pk:type_15,
+        pk:type_2,
+        pk:type_6 ;
+    pk:immuneTo pk:type_5,
+        pk:type_8 ;
+    pk:learnsAttackMove pk:move_16,
+        pk:move_17,
+        pk:move_33,
+        pk:move_98 ;
+    pk:sameFamilyAs pk:pokemon_16,
+        pk:pokemon_17,
+        pk:pokemon_18 .
+
+pk:pokemon_18 pk:evolvesFrom pk:pokemon_17 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_2,
+        pk:type_7 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_2,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_13,
+        pk:type_15,
+        pk:type_2,
+        pk:type_6 ;
+    pk:immuneTo pk:type_5,
+        pk:type_8 ;
+    pk:learnsAttackMove pk:move_16,
+        pk:move_17,
+        pk:move_33,
+        pk:move_98 ;
+    pk:sameFamilyAs pk:pokemon_16,
+        pk:pokemon_17,
+        pk:pokemon_18 .
+
+pk:pokemon_2 pk:evolvesFrom pk:pokemon_1 ;
+    pk:evolvesTo pk:pokemon_3 ;
+    pk:hasCoverageAgainst pk:type_11,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_11,
+        pk:type_12,
+        pk:type_13,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_5,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_14,
+        pk:type_15,
+        pk:type_3,
+        pk:type_4,
+        pk:type_5,
+        pk:type_7 ;
+    pk:learnsAttackMove pk:move_22,
+        pk:move_33,
+        pk:move_75,
+        pk:move_76 ;
+    pk:sameFamilyAs pk:pokemon_1,
+        pk:pokemon_2,
+        pk:pokemon_3 .
+
+pk:pokemon_3 pk:evolvesFrom pk:pokemon_2 ;
+    pk:hasCoverageAgainst pk:type_11,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_11,
+        pk:type_12,
+        pk:type_13,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_5,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_14,
+        pk:type_15,
+        pk:type_3,
+        pk:type_4,
+        pk:type_5,
+        pk:type_7 ;
+    pk:learnsAttackMove pk:move_22,
+        pk:move_33,
+        pk:move_75,
+        pk:move_76 ;
+    pk:sameFamilyAs pk:pokemon_1,
+        pk:pokemon_2,
+        pk:pokemon_3 .
+
+pk:pokemon_30 pk:evolvesFrom pk:pokemon_29 ;
+    pk:evolvesTo pk:pokemon_31 ;
+    pk:hasCoverageAgainst pk:type_1,
+        pk:type_12,
+        pk:type_14,
+        pk:type_15,
+        pk:type_17,
+        pk:type_18,
+        pk:type_6,
+        pk:type_8,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_14,
+        pk:type_5 ;
+    pk:learnsAttackMove pk:move_10,
+        pk:move_154,
+        pk:move_24,
+        pk:move_242,
+        pk:move_40,
+        pk:move_44 ;
+    pk:sameFamilyAs pk:pokemon_29,
+        pk:pokemon_30,
+        pk:pokemon_31 .
+
+pk:pokemon_31 pk:evolvesFrom pk:pokemon_30 ;
+    pk:hasCoverageAgainst pk:type_1,
+        pk:type_12,
+        pk:type_15,
+        pk:type_17,
+        pk:type_18,
+        pk:type_6,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_6,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_12,
+        pk:type_14,
+        pk:type_15,
+        pk:type_5 ;
+    pk:immuneTo pk:type_13 ;
+    pk:learnsAttackMove pk:move_10,
+        pk:move_24,
+        pk:move_276,
+        pk:move_34,
+        pk:move_40 ;
+    pk:sameFamilyAs pk:pokemon_29,
+        pk:pokemon_30,
+        pk:pokemon_31 .
+
+pk:pokemon_33 pk:evolvesFrom pk:pokemon_32 ;
+    pk:evolvesTo pk:pokemon_34 ;
+    pk:hasCoverageAgainst pk:type_1,
+        pk:type_12,
+        pk:type_15,
+        pk:type_17,
+        pk:type_18,
+        pk:type_2,
+        pk:type_6,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_14,
+        pk:type_5 ;
+    pk:learnsAttackMove pk:move_24,
+        pk:move_30,
+        pk:move_31,
+        pk:move_40,
+        pk:move_64 ;
+    pk:sameFamilyAs pk:pokemon_32,
+        pk:pokemon_33,
+        pk:pokemon_34 .
+
+pk:pokemon_34 pk:evolvesFrom pk:pokemon_33 ;
+    pk:hasCoverageAgainst pk:type_1,
+        pk:type_12,
+        pk:type_14,
+        pk:type_15,
+        pk:type_17,
+        pk:type_18,
+        pk:type_2,
+        pk:type_6,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_6,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_12,
+        pk:type_14,
+        pk:type_15,
+        pk:type_5 ;
+    pk:immuneTo pk:type_13 ;
+    pk:learnsAttackMove pk:move_224,
+        pk:move_24,
+        pk:move_37,
+        pk:move_40,
+        pk:move_64 ;
+    pk:sameFamilyAs pk:pokemon_32,
+        pk:pokemon_33,
+        pk:pokemon_34 .
+
+pk:pokemon_44 pk:evolvesFrom pk:pokemon_43 ;
+    pk:evolvesTo pk:pokemon_45 ;
+    pk:hasCoverageAgainst pk:type_11,
+        pk:type_12,
+        pk:type_18,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_11,
+        pk:type_12,
+        pk:type_13,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_5,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_14,
+        pk:type_15,
+        pk:type_3,
+        pk:type_4,
+        pk:type_5,
+        pk:type_7 ;
+    pk:learnsAttackMove pk:move_51,
+        pk:move_71,
+        pk:move_80 ;
+    pk:sameFamilyAs pk:pokemon_43,
+        pk:pokemon_44,
+        pk:pokemon_45 .
+
+pk:pokemon_45 pk:evolvesFrom pk:pokemon_44 ;
+    pk:hasCoverageAgainst pk:type_11,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_11,
+        pk:type_12,
+        pk:type_13,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_5,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_14,
+        pk:type_15,
+        pk:type_3,
+        pk:type_4,
+        pk:type_5,
+        pk:type_7 ;
+    pk:learnsAttackMove pk:move_71,
+        pk:move_72,
+        pk:move_80 ;
+    pk:sameFamilyAs pk:pokemon_43,
+        pk:pokemon_44,
+        pk:pokemon_45 .
+
+pk:pokemon_5 pk:evolvesFrom pk:pokemon_4 ;
+    pk:evolvesTo pk:pokemon_6 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_15,
+        pk:type_18,
+        pk:type_6,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_12,
+        pk:type_15,
+        pk:type_18,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_5,
+        pk:type_6 ;
+    pk:learnsAttackMove pk:move_10,
+        pk:move_163,
+        pk:move_232,
+        pk:move_52,
+        pk:move_53,
+        pk:move_83 ;
+    pk:sameFamilyAs pk:pokemon_4,
+        pk:pokemon_5,
+        pk:pokemon_6 .
+
+pk:pokemon_6 pk:evolvesFrom pk:pokemon_5 ;
+    pk:hasCoverageAgainst pk:type_12,
+        pk:type_15,
+        pk:type_18,
+        pk:type_2,
+        pk:type_6,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_12,
+        pk:type_15,
+        pk:type_18,
+        pk:type_2,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_13,
+        pk:type_15,
+        pk:type_5,
+        pk:type_6 ;
+    pk:immuneTo pk:type_5 ;
+    pk:learnsAttackMove pk:move_10,
+        pk:move_163,
+        pk:move_17,
+        pk:move_232,
+        pk:move_257,
+        pk:move_52,
+        pk:move_53,
+        pk:move_83 ;
+    pk:sameFamilyAs pk:pokemon_4,
+        pk:pokemon_5,
+        pk:pokemon_6 .
+
+pk:pokemon_61 pk:evolvesFrom pk:pokemon_60 ;
+    pk:evolvesTo pk:pokemon_62 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13 ;
+    pk:learnsAttackMove pk:move_145,
+        pk:move_3,
+        pk:move_34,
+        pk:move_55,
+        pk:move_56 ;
+    pk:mayBeImmuneTo pk:type_11 ;
+    pk:sameFamilyAs pk:pokemon_60,
+        pk:pokemon_61,
+        pk:pokemon_62 .
+
+pk:pokemon_62 pk:evolvesFrom pk:pokemon_61 ;
+    pk:hasCoverageAgainst pk:type_1,
+        pk:type_10,
+        pk:type_15,
+        pk:type_17,
+        pk:type_5,
+        pk:type_6,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_17,
+        pk:type_6,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13,
+        pk:type_14,
+        pk:type_18,
+        pk:type_3 ;
+    pk:learnsAttackMove pk:move_3,
+        pk:move_55,
+        pk:move_66 ;
+    pk:mayBeImmuneTo pk:type_11 ;
+    pk:sameFamilyAs pk:pokemon_60,
+        pk:pokemon_61,
+        pk:pokemon_62 .
+
+pk:pokemon_64 pk:evolvesFrom pk:pokemon_63 ;
+    pk:evolvesTo pk:pokemon_65 ;
+    pk:hasCoverageAgainst pk:type_2,
+        pk:type_4 ;
+    pk:hasTypeResistance pk:type_14,
+        pk:type_2 ;
+    pk:hasTypeWeakness pk:type_17,
+        pk:type_7,
+        pk:type_8 ;
+    pk:learnsAttackMove pk:move_248,
+        pk:move_60,
+        pk:move_93,
+        pk:move_94 ;
+    pk:sameFamilyAs pk:pokemon_63,
+        pk:pokemon_64,
+        pk:pokemon_65 .
+
+pk:pokemon_65 pk:evolvesFrom pk:pokemon_64 ;
+    pk:hasCoverageAgainst pk:type_2,
+        pk:type_4 ;
+    pk:hasTypeResistance pk:type_14,
+        pk:type_2 ;
+    pk:hasTypeWeakness pk:type_17,
+        pk:type_7,
+        pk:type_8 ;
+    pk:learnsAttackMove pk:move_248,
+        pk:move_60,
+        pk:move_93,
+        pk:move_94 ;
+    pk:sameFamilyAs pk:pokemon_63,
+        pk:pokemon_64,
+        pk:pokemon_65 .
+
+pk:pokemon_67 pk:evolvesFrom pk:pokemon_66 ;
+    pk:evolvesTo pk:pokemon_68 ;
+    pk:hasCoverageAgainst pk:type_1,
+        pk:type_15,
+        pk:type_17,
+        pk:type_6,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_17,
+        pk:type_6,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_14,
+        pk:type_18,
+        pk:type_3 ;
+    pk:learnsAttackMove pk:move_2,
+        pk:move_223,
+        pk:move_233,
+        pk:move_238,
+        pk:move_279,
+        pk:move_66 ;
+    pk:sameFamilyAs pk:pokemon_66,
+        pk:pokemon_67,
+        pk:pokemon_68 .
+
+pk:pokemon_68 pk:evolvesFrom pk:pokemon_67 ;
+    pk:hasCoverageAgainst pk:type_1,
+        pk:type_15,
+        pk:type_17,
+        pk:type_6,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_17,
+        pk:type_6,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_14,
+        pk:type_18,
+        pk:type_3 ;
+    pk:learnsAttackMove pk:move_2,
+        pk:move_223,
+        pk:move_233,
+        pk:move_238,
+        pk:move_279,
+        pk:move_66 ;
+    pk:sameFamilyAs pk:pokemon_66,
+        pk:pokemon_67,
+        pk:pokemon_68 .
+
+pk:pokemon_70 pk:evolvesFrom pk:pokemon_69 ;
+    pk:evolvesTo pk:pokemon_71 ;
+    pk:hasCoverageAgainst pk:type_11,
+        pk:type_12,
+        pk:type_18,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_11,
+        pk:type_12,
+        pk:type_13,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_5,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_14,
+        pk:type_15,
+        pk:type_3,
+        pk:type_4,
+        pk:type_5,
+        pk:type_7 ;
+    pk:learnsAttackMove pk:move_21,
+        pk:move_22,
+        pk:move_35,
+        pk:move_51,
+        pk:move_75 ;
+    pk:sameFamilyAs pk:pokemon_69,
+        pk:pokemon_70,
+        pk:pokemon_71 .
+
+pk:pokemon_71 pk:evolvesFrom pk:pokemon_70 ;
+    pk:hasCoverageAgainst pk:type_11,
+        pk:type_5,
+        pk:type_6 ;
+    pk:hasTypeResistance pk:type_11,
+        pk:type_12,
+        pk:type_13,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_5,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_10,
+        pk:type_14,
+        pk:type_15,
+        pk:type_3,
+        pk:type_4,
+        pk:type_5,
+        pk:type_7 ;
+    pk:learnsAttackMove pk:move_22,
+        pk:move_75 ;
+    pk:sameFamilyAs pk:pokemon_69,
+        pk:pokemon_70,
+        pk:pokemon_71 .
+
+pk:pokemon_75 pk:evolvesFrom pk:pokemon_74 ;
+    pk:evolvesTo pk:pokemon_76 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_13,
+        pk:type_15,
+        pk:type_3,
+        pk:type_4,
+        pk:type_6,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_1,
+        pk:type_10,
+        pk:type_3,
+        pk:type_4,
+        pk:type_6 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_12,
+        pk:type_15,
+        pk:type_2,
+        pk:type_5,
+        pk:type_9 ;
+    pk:immuneTo pk:type_13 ;
+    pk:learnsAttackMove pk:move_120,
+        pk:move_153,
+        pk:move_205,
+        pk:move_33,
+        pk:move_350,
+        pk:move_38,
+        pk:move_88,
+        pk:move_89 ;
+    pk:sameFamilyAs pk:pokemon_74,
+        pk:pokemon_75,
+        pk:pokemon_76 .
+
+pk:pokemon_76 pk:evolvesFrom pk:pokemon_75 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_13,
+        pk:type_15,
+        pk:type_3,
+        pk:type_4,
+        pk:type_6,
+        pk:type_7,
+        pk:type_9 ;
+    pk:hasTypeResistance pk:type_1,
+        pk:type_10,
+        pk:type_3,
+        pk:type_4,
+        pk:type_6 ;
+    pk:hasTypeWeakness pk:type_11,
+        pk:type_12,
+        pk:type_15,
+        pk:type_2,
+        pk:type_5,
+        pk:type_9 ;
+    pk:immuneTo pk:type_13 ;
+    pk:learnsAttackMove pk:move_120,
+        pk:move_153,
+        pk:move_205,
+        pk:move_33,
+        pk:move_350,
+        pk:move_38,
+        pk:move_88,
+        pk:move_89 ;
+    pk:sameFamilyAs pk:pokemon_74,
+        pk:pokemon_75,
+        pk:pokemon_76 .
+
+pk:pokemon_8 pk:evolvesFrom pk:pokemon_7 ;
+    pk:evolvesTo pk:pokemon_9 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_14,
+        pk:type_5,
+        pk:type_6,
+        pk:type_8 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13 ;
+    pk:learnsAttackMove pk:move_130,
+        pk:move_145,
+        pk:move_229,
+        pk:move_33,
+        pk:move_44,
+        pk:move_55,
+        pk:move_56 ;
+    pk:sameFamilyAs pk:pokemon_7,
+        pk:pokemon_8,
+        pk:pokemon_9 .
+
+pk:pokemon_9 pk:evolvesFrom pk:pokemon_8 ;
+    pk:hasCoverageAgainst pk:type_10,
+        pk:type_14,
+        pk:type_5,
+        pk:type_6,
+        pk:type_8 ;
+    pk:hasTypeResistance pk:type_10,
+        pk:type_11,
+        pk:type_15,
+        pk:type_9 ;
+    pk:hasTypeWeakness pk:type_12,
+        pk:type_13 ;
+    pk:learnsAttackMove pk:move_130,
+        pk:move_145,
+        pk:move_229,
+        pk:move_33,
+        pk:move_44,
+        pk:move_55,
+        pk:move_56 ;
+    pk:sameFamilyAs pk:pokemon_7,
+        pk:pokemon_8,
+        pk:pokemon_9 .
+
+pk:pokemon_93 pk:evolvesFrom pk:pokemon_92 ;
+    pk:evolvesTo pk:pokemon_94 ;
+    pk:hasCoverageAgainst pk:type_14,
+        pk:type_2,
+        pk:type_4,
+        pk:type_8 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_14,
+        pk:type_17,
+        pk:type_5,
+        pk:type_8 ;
+    pk:immuneTo pk:type_1,
+        pk:type_2 ;
+    pk:learnsAttackMove pk:move_122,
+        pk:move_138,
+        pk:move_247,
+        pk:move_325 ;
+    pk:mayBeImmuneTo pk:type_5 ;
+    pk:sameFamilyAs pk:pokemon_92,
+        pk:pokemon_93,
+        pk:pokemon_94 .
+
+pk:pokemon_94 pk:evolvesFrom pk:pokemon_93 ;
+    pk:hasCoverageAgainst pk:type_14,
+        pk:type_2,
+        pk:type_4,
+        pk:type_8 ;
+    pk:hasTypeResistance pk:type_12,
+        pk:type_18,
+        pk:type_2,
+        pk:type_4,
+        pk:type_7 ;
+    pk:hasTypeWeakness pk:type_14,
+        pk:type_17,
+        pk:type_5,
+        pk:type_8 ;
+    pk:immuneTo pk:type_1,
+        pk:type_2 ;
+    pk:learnsAttackMove pk:move_122,
+        pk:move_138,
+        pk:move_247,
+        pk:move_325 ;
+    pk:sameFamilyAs pk:pokemon_92,
+        pk:pokemon_93,
+        pk:pokemon_94 .
+
+pk:move_141 a pk:AttackMove .
+
+pk:move_16 a pk:AttackMove .
+
+pk:move_239 a pk:AttackMove .
+
+pk:move_246 a pk:AttackMove .
+
+pk:move_279 a pk:AttackMove .
+
+pk:move_341 a pk:AttackMove .
+
+pk:move_63 a pk:AttackMove .
+
+pk:move_71 a pk:AttackMove .
+
+pk:move_75 a pk:AttackMove .
+
+pk:move_84 a pk:AttackMove .
+
+pk:move_120 a pk:AttackMove .
+
+pk:move_153 a pk:AttackMove .
+
+pk:move_205 a pk:AttackMove .
+
+pk:move_22 a pk:AttackMove .
+
+pk:move_30 a pk:AttackMove .
+
+pk:move_34 a pk:AttackMove .
+
+pk:move_37 a pk:AttackMove .
+
+pk:move_60 a pk:AttackMove .
+
+pk:move_89 a pk:AttackMove .
+
+pk:pokemon_133 pk:evolvesTo pk:pokemon_134,
+        pk:pokemon_135,
+        pk:pokemon_136 ;
+    pk:hasCoverageAgainst pk:type_14,
+        pk:type_8 ;
+    pk:hasTypeWeakness pk:type_2 ;
+    pk:immuneTo pk:type_8 ;
+    pk:learnsAttackMove pk:move_33,
+        pk:move_36,
+        pk:move_44,
+        pk:move_98 ;
+    pk:sameFamilyAs pk:pokemon_133,
+        pk:pokemon_134,
+        pk:pokemon_135,
+        pk:pokemon_136 .
+
+pk:move_23 a pk:AttackMove .
+
+pk:move_24 a pk:AttackMove .
+
+pk:move_38 a pk:AttackMove .
+
+pk:move_51 a pk:AttackMove .
+
+pk:move_53 a pk:AttackMove .
+
+pk:move_1 a pk:AttackMove .
+
+pk:move_129 a pk:AttackMove .
+
+pk:move_145 a pk:AttackMove .
+
+pk:move_21 a pk:AttackMove .
+
+pk:move_29 a pk:AttackMove .
+
+pk:move_83 a pk:AttackMove .
+
+pk:move_99 a pk:AttackMove .
+
+pk:move_17 a pk:AttackMove .
+
+pk:move_228 a pk:AttackMove .
+
+pk:move_3 a pk:AttackMove .
+
+pk:move_35 a pk:AttackMove .
+
+pk:move_36 a pk:AttackMove .
+
+pk:move_64 a pk:AttackMove .
+
+pk:move_94 a pk:AttackMove .
+
+pk:move_154 a pk:AttackMove .
+
+pk:move_52 a pk:AttackMove .
+
+pk:move_31 a pk:AttackMove .
+
+pk:move_40 a pk:AttackMove .
+
+pk:move_163 a pk:AttackMove .
+
+pk:move_93 a pk:AttackMove .
+
+pk:move_55 a pk:AttackMove .
+
+pk:move_56 a pk:AttackMove .
+
+pk:move_98 a pk:AttackMove .
+
+pk:move_10 a pk:AttackMove .
+
+pk:move_44 a pk:AttackMove .
+
+pk:move_33 a pk:AttackMove .
+

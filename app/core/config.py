@@ -30,5 +30,7 @@ class Settings(BaseSettings):
     recommend_include_legendary: bool = False
     recommend_ability_scope: Literal["regular", "all"] = "regular"
 
+    schema_graph: str = "urn:schema"
+    schema_file: str = "data/schema.ttl"
 
 settings = Settings()

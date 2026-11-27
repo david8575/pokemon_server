@@ -92,12 +92,15 @@ def calculate(data: GameData, cand: PokemonInfo, slot: OpponentInput) -> Calc:
         )
         warnings.append(AbilityWarning(ability_name_ko=ability_ko, certainty=certainty, message=message))
 
+    # 상대 특성에 막히지 않은, 이 슬롯에서 실제로 쓸 수 있는 공격 기술 타입
+    usable_types = {m.type for m in attack_moves if m.type not in blocked}
+
     return Calc(slot.slot_id, attack, defense, stab, best_move, score, warnings,
-                build_reasons(data, cand, opp, best_move, stab))
+                build_reasons(data, cand, opp, best_move, stab, usable_types))
 
 
 def build_reasons(data: GameData, cand: PokemonInfo, opp: PokemonInfo,
-                  best_move: MoveInfo | None, stab: float) -> list[Reason]:
+                  best_move: MoveInfo | None, stab: float, usable_types: set[str]) -> list[Reason]:
     """근거 목록. 원본 사실은 original, 추론 그래프에 있는 사실만 inferred."""
     type_names = "/".join(data.types[t].name_ko for t in cand.types)
     reasons = [Reason(source_kind="original", label=f"{topic(cand.name_ko)} {type_names} 타입")]
@@ -111,7 +114,7 @@ def build_reasons(data: GameData, cand: PokemonInfo, opp: PokemonInfo,
         reasons.append(Reason(source_kind="original",
                               label=f"{topic(cand.name_ko)} 이 상대에게 쓸 수 있는 공격 기술이 없음"))
 
-    # 추론 사실: urn:inferred에 있을 때만 표시 (지금은 비어 있어 생략됨)
+    # 추론 사실: urn:inferred에 있는 것만 표시
     labels = {
         "immuneTo": "{c} {t} 공격에 면역",
         "hasTypeResistance": "{c} {t} 공격에 강함",
@@ -119,9 +122,13 @@ def build_reasons(data: GameData, cand: PokemonInfo, opp: PokemonInfo,
     }
     for rel, template in labels.items():
         for t in opp.types:
-            if (cand.id, rel, t) in data.inferred_type_facts:
-                reasons.append(Reason(source_kind="inferred",
-                                      label=template.format(c=topic(cand.name_ko), t=data.types[t].name_ko)))
+            if (cand.id, rel, t) not in data.inferred_type_facts:
+                continue
+            # coverage는 상대 특성에 막힌 기술 때문에 생긴 사실이면 표시하지 않음
+            if rel == "hasCoverageAgainst" and not any(data.factor(u, t) == 2 for u in usable_types):
+                continue
+            reasons.append(Reason(source_kind="inferred",
+                                  label=template.format(c=topic(cand.name_ko), t=data.types[t].name_ko)))
     return reasons
 
 
