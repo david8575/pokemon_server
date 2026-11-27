@@ -13,6 +13,7 @@ def load_query(name: str) -> str:
     body = Template(body).substitute(
         ASSERTED = f"<{settings.asserted_graph}>",
         INFERRED = f"<{settings.inferred_graph}>",
+        SCHEMA = f"<{settings.schema_graph}>",
     )
 
     return vocab.PREFIXES + body

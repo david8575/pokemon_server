@@ -15,6 +15,7 @@ class OpponentInput(CamelModel):
 
 class RecommendRequest(CamelModel):
     opponents: list[OpponentInput] = Field(min_length=1, max_length=6)
+    level_cap: int | None = Field(default=None, ge=1, le=100)
 
 
 # ---------- 응답 ----------

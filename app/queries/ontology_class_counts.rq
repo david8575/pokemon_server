@@ -1,0 +1,7 @@
+# 클래스별 인스턴스 수: 추론 전(원본 그래프), 추론으로 분류된 것, 추론 후(합집합)
+SELECT ?cls (COUNT(DISTINCT ?a) AS ?asserted) (COUNT(DISTINCT ?i) AS ?inferred) (COUNT(DISTINCT ?s) AS ?total) WHERE {
+  { GRAPH $ASSERTED { ?s a ?cls } BIND(?s AS ?a) }
+  UNION
+  { GRAPH $INFERRED { ?s a ?cls } BIND(?s AS ?i) }
+}
+GROUP BY ?cls

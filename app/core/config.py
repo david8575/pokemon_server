@@ -33,4 +33,6 @@ class Settings(BaseSettings):
     schema_graph: str = "urn:schema"
     schema_file: str = "data/schema.ttl"
 
+    sparql_max_rows: int = 1000
+
 settings = Settings()

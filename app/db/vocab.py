@@ -2,8 +2,17 @@ PK = "https://example.org/pokemon/"
 
 PREFIXES = (
     f"PREFIX pk: <{PK}>\n"
-    "PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\n\n"
+    "PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\n"
+    "PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\n"
+    "PREFIX owl: <http://www.w3.org/2002/07/owl#>\n\n"
 )
+
+# 온톨로지 클래스 한국어 이름 (스키마에 rdfs:label이 없어서 서버가 붙임, 없으면 로컬 이름 그대로)
+CLASS_NAMES_KO = {
+    "Pokemon": "포켓몬", "Type": "타입", "Move": "기술", "AttackMove": "공격 기술",
+    "Ability": "특성", "MoveLearning": "기술 습득", "EvolutionFamily": "진화 계열",
+    "EvolutionStep": "진화 단계", "GymLeader": "체육관 관장", "PartySlot": "엔트리 슬롯",
+}
 
 TYPE_CODES = {
     1: "normal", 2: "fighting", 3: "flying", 4: "poison", 5: "ground", 6: "rock",

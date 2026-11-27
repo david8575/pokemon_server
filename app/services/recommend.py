@@ -56,12 +56,28 @@ def immunity_abilities(data: GameData, target: PokemonInfo) -> dict[str, tuple[s
     return result
 
 
-def calculate(data: GameData, cand: PokemonInfo, slot: OpponentInput) -> Calc:
+def required_levels(data: GameData) -> dict[int, int]:
+    """포켓몬마다 얻는 데 필요한 최소 레벨: 진화 경로의 레벨 조건 중 가장 큰 값 (아이템·통신교환은 조건 없음)"""
+    prev = {e.to_id: e for e in data.evolutions}  # 진화 후 → 진화 전 (1세대는 진화 전이 항상 하나)
+
+    def walk(pid: int) -> int:
+        level = 1
+        while pid in prev:
+            e = prev[pid]
+            level = max(level, e.min_level or 1)
+            pid = e.from_id
+        return level
+
+    return {pid: walk(pid) for pid in data.pokemon}
+
+
+def calculate(data: GameData, cand: PokemonInfo, slot: OpponentInput, level_cap: int | None = None) -> Calc:
     opp = data.pokemon[slot.pokemon_id]
     blocked = immunity_abilities(data, opp)
+    learnset = data.learnsets.get(cand.id, {})  # {기술 id: 습득 레벨}
     attack_moves = [
-        data.moves[mid] for mid in sorted(data.learnsets.get(cand.id, {}))
-        if data.moves[mid].is_attack
+        data.moves[mid] for mid in sorted(learnset)
+        if data.moves[mid].is_attack and (level_cap is None or learnset[mid] <= level_cap)
     ]
 
     # 공격 배율 A: 막힌 타입 제외, 동점이면 기술 id가 작은 것
@@ -179,12 +195,15 @@ def validate(data: GameData, req: RecommendRequest) -> None:
 def recommend(data: GameData, req: RecommendRequest) -> RecommendationData:
     validate(data, req)
 
+    cap = req.level_cap
+    levels = required_levels(data) if cap else {}
     candidates = [
         p for p in data.pokemon.values()
-        if settings.recommend_include_legendary or not (p.is_legendary or p.is_mythical)
+        if (settings.recommend_include_legendary or not (p.is_legendary or p.is_mythical))
+        and (cap is None or levels[p.id] <= cap)
     ]
     # 모든 (후보, 슬롯) 조합을 한 번씩만 계산
-    calcs = {(c.id, o.slot_id): calculate(data, c, o) for c in candidates for o in req.opponents}
+    calcs = {(c.id, o.slot_id): calculate(data, c, o, cap) for c in candidates for o in req.opponents}
 
     def candidate(pid: int, slots: list[OpponentInput], score: float) -> RankedCandidate:
         return RankedCandidate(

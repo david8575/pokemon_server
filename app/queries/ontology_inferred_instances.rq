@@ -1,0 +1,6 @@
+# 추론기가 클래스에 새로 분류한 인스턴스와 한국어 이름 (클래스 자동 재배치 결과)
+SELECT ?cls ?s ?ko WHERE {
+  GRAPH $INFERRED { ?s a ?cls }
+  OPTIONAL { GRAPH $ASSERTED { ?s rdfs:label ?ko . FILTER(lang(?ko) = "ko") } }
+}
+ORDER BY ?cls ?ko

@@ -3,12 +3,11 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from app.api.routes import health, sparql
+from app.api.routes import health, matchup, ontology, pokemon, recommend, sparql, teams
 from app.core.config import settings
 from app.core.errors import register_error_handlers
 from app.db.fuseki import FusekiClient
 from app.repository.store import load_game_data
-from app.api.routes import health, matchup, pokemon, sparql, teams, recommend
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -40,3 +39,4 @@ app.include_router(pokemon.router)
 app.include_router(matchup.router)
 app.include_router(teams.router)
 app.include_router(recommend.router)
+app.include_router(ontology.router)
