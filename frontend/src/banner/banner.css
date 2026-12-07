@@ -1,0 +1,6 @@
+/* Standalone review page only (banner.html). The banner module itself is banner-module.css. */
+*{box-sizing:border-box}body{margin:0;background:#F7F7F4;color:#25272C;font-family:"Segoe UI","Malgun Gothic",sans-serif}a{color:inherit}
+.preview-header{height:84px;background:white;border-bottom:1px solid #E6E6E2;display:flex;align-items:center;justify-content:space-between;padding:0 max(24px,calc((100vw - 1060px)/2))}.preview-header>a{text-decoration:none;font-weight:850;font-size:25px;letter-spacing:-1px}.preview-header>a>span{color:#C93636}.preview-header small{display:block;font-size:11px;letter-spacing:1px}.preview-status{font-size:13px;color:#855919;background:#FFF5DF;padding:8px 12px;border-radius:6px}
+.banner-preview{max-width:1010px;margin:auto;padding:52px 24px 64px}.intro .eyebrow{font-size:13px;color:#C93636;font-weight:700;letter-spacing:1px}.intro h1{font-size:40px;line-height:1.3;letter-spacing:-1.5px;margin:16px 0}.intro>p:last-child{color:#666B72;line-height:1.8;font-size:16px;margin-bottom:34px}
+.preview-note{padding:28px 0;line-height:1.8;font-size:15px}.preview-note p{color:#666B72;margin:4px 0 0}
+@media(max-width:650px){.preview-header{height:72px;padding:0 16px}.preview-status{font-size:10px;padding:7px}.banner-preview{padding:32px 16px}.intro h1{font-size:30px}.intro>p:last-child{font-size:14px}.preview-note{font-size:14px}}

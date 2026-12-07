@@ -1,0 +1,5 @@
+[
+ {"id":"pokemon","label":"원본 포켓몬 목록","query":"SELECT ?pokemon ?name WHERE { GRAPH <urn:asserted> { ?pokemon a pk:Pokemon ; rdfs:label ?name . FILTER(lang(?name) = \"ko\") } } LIMIT 20"},
+ {"id":"inferred","label":"추론된 사실","query":"SELECT ?subject ?relation ?object WHERE { GRAPH <urn:inferred> { ?subject ?relation ?object } } LIMIT 20"},
+ {"id":"schema","label":"클래스 정의","query":"SELECT ?class ?parent WHERE { GRAPH <urn:schema> { ?class a owl:Class . FILTER(isIRI(?class)) OPTIONAL { ?class rdfs:subClassOf ?parent } } } LIMIT 20"}
+]

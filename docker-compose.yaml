@@ -1,30 +1,55 @@
 services:
   fuseki:
     image: stain/jena-fuseki
-    container_name: pokemon-fuseki
     restart: unless-stopped
     ports:
-      - "127.0.0.1:3031:3030" # 이 PC 안에서만 접속 (와이파이에 공개하지 않음)
+      - "127.0.0.1:${FUSEKI_PORT:-3031}:3030"
     environment:
       ADMIN_PASSWORD: ${FUSEKI_PASSWORD:-admin}
       FUSEKI_DATASET_1: pokemon
     volumes:
       - fuseki-data:/fuseki
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:3030/$$/ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
 
   api:
     build: .
-    container_name: pokemon-api
     restart: unless-stopped
     depends_on:
-      - fuseki
+      fuseki:
+        condition: service_healthy
     ports:
-      - "127.0.0.1:8001:8001"
+      - "127.0.0.1:${API_PORT:-8001}:8001"
     environment:
       FUSEKI_URL: http://fuseki:3030 # 컨테이너끼리는 서비스 이름 + 내부 포트
       FUSEKI_DATASET: pokemon
       FUSEKI_USER: admin
       FUSEKI_PASSWORD: ${FUSEKI_PASSWORD:-admin}
       CORS_ORIGINS: ${CORS_ORIGINS:-["http://localhost:5173","http://127.0.0.1:5173"]}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import json,urllib.request; d=json.load(urllib.request.urlopen('http://localhost:8001/health',timeout=4)); assert d['api']=='ok' and d['fuseki']=='ok'"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 60s
+
+  web:
+    build: ./frontend
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "${WEB_BIND:-0.0.0.0}:${WEB_PORT:-80}:80"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
 
 volumes:
   fuseki-data:
