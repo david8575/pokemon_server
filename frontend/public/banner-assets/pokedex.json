@@ -1,0 +1,63 @@
+{
+  "capturedAt": "2026-11-30T03:33:06.438115+00:00",
+  "source": "local pokemon_server API",
+  "from": "public/demo/snapshot.json",
+  "note": "공식 일러스트 URL(imageUrl)은 배너에서 쓰지 않아 제외.",
+  "pokemon": {
+    "id": 24,
+    "nameKo": "아보크",
+    "nameEn": "Arbok",
+    "types": [
+      "poison"
+    ]
+  },
+  "stats": {
+    "hp": 60,
+    "attack": 95,
+    "defense": 69,
+    "specialAttack": 65,
+    "specialDefense": 79,
+    "speed": 80
+  },
+  "abilities": [
+    {
+      "nameKo": "위협",
+      "isHidden": false
+    },
+    {
+      "nameKo": "탈피",
+      "isHidden": false
+    },
+    {
+      "nameKo": "긴장감",
+      "isHidden": true
+    }
+  ],
+  "evolution": {
+    "nodes": [
+      {
+        "id": 23,
+        "nameKo": "아보",
+        "nameEn": "Ekans",
+        "types": [
+          "poison"
+        ]
+      },
+      {
+        "id": 24,
+        "nameKo": "아보크",
+        "nameEn": "Arbok",
+        "types": [
+          "poison"
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "fromPokemonId": 23,
+        "toPokemonId": 24,
+        "conditionLabel": "레벨 22"
+      }
+    ]
+  }
+}

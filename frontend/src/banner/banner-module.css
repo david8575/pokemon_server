@@ -1,0 +1,211 @@
+/* Game-style banner module. Every class is gb- prefixed so it never meets the
+   main site's own classes (.opponent, .primary...). Colors come from tokens.css. */
+.gb-tabs-wrap{--gb-ink:var(--color-text,#25272C);--gb-muted:var(--color-muted,#666B72);--gb-line:var(--color-line,#E6E6E2);--gb-accent:var(--color-accent,#C93636);--gb-soft:var(--color-accentSoft,#FCEDED);--gb-good:var(--color-positive,#287357);--gb-goodSoft:var(--color-positiveSoft,#EAF5EF);font-family:var(--font-family,"Segoe UI","Malgun Gothic",sans-serif);color:var(--gb-ink)}
+.gb-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.gb-tabs button{display:flex;flex-direction:column;gap:4px;text-align:left;padding:12px 16px;border:1px solid var(--gb-line);border-radius:12px;background:var(--color-surface,#fff);color:var(--gb-ink);font:inherit;cursor:pointer;line-height:1.35}
+.gb-tabs button small{font-size:12px;color:var(--gb-muted);word-break:keep-all}
+.gb-tabs button strong{font-size:16px;word-break:keep-all}
+.gb-tabs button[aria-selected=true]{border-color:var(--gb-accent);background:var(--gb-soft);box-shadow:inset 0 0 0 1px var(--gb-accent)}
+.gb-tabs button[aria-selected=true] small{color:var(--gb-accent)}
+.gb-tabs button:focus-visible,.gb-module button:focus-visible,.gb-module a:focus-visible{outline:3px solid var(--gb-accent);outline-offset:3px}
+.gb-module{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 12px 36px #25272c09;border:1px solid var(--gb-line)}
+.gb-caption{padding:14px 24px;display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--gb-line);font-size:13px;font-weight:700}
+.gb-caption>span:last-child{color:var(--gb-muted);font-weight:400}
+.gb-playback{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 24px;background:#FAFAF8;border-top:1px solid var(--gb-line)}
+.gb-playback p{font-size:12px;color:var(--gb-muted);margin:0}
+.gb-playback>div{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.gb-playback button,.gb-try{display:inline-flex;align-items:center;min-height:36px;background:#fff;color:var(--gb-ink);border:1px solid #D8D8D3;padding:0 12px;border-radius:6px;font:inherit;font-size:13px;font-weight:600;cursor:pointer;text-decoration:none;transition:none}
+.gb-try{background:var(--gb-accent);border-color:var(--gb-accent);color:#fff}
+.gb-credits{padding:14px 24px;display:flex;flex-direction:column;gap:4px;font-size:11px;color:var(--gb-muted);line-height:1.6}
+.gb-credits strong{color:var(--gb-ink);font-size:12px}
+.gb-credits a{color:inherit;text-underline-offset:3px}
+
+.gb-stage{background:#FCFBF8!important;
+ .ss-stage{overflow:hidden}
+ .gb-scene{position:absolute;inset:0;font-family:"Segoe UI","Malgun Gothic",sans-serif;color:#25272C;line-height:1.35}
+ p{margin:0}
+ /* Composition (Stageshow corner bleed + satellite): the tool window is the hero, one 24px
+    gutter above and bled off the right and bottom; the game screen is a satellite card
+    straddling the window's left edge, over the window's empty left margin (chrome, not content). */
+ .gb-arena{position:absolute;left:24px;top:24px;width:400px;height:392px;z-index:2;border-radius:12px;overflow:hidden;box-shadow:var(--ss-shadow-satellite,0 14px 32px -8px rgba(50,50,93,.24),0 4px 10px -4px rgba(0,0,0,.1));background:linear-gradient(#EBF1E5 0 216px,#DCE5C7 216px 232px,#EEF0DB 232px)}
+ .gb-cloud{position:absolute;background:#ffffff80;width:95px;height:14px;top:74px;left:36px}
+ .gb-cloud::after{content:"";position:absolute;left:20px;top:-10px;width:100%;height:14px;background:#ffffff80}
+ .gb-cloud-two{top:66px;left:284px;width:65px}
+ .gb-platform{position:absolute;left:140px;top:222px;width:230px;height:38px;border-radius:50%;background:#BAC69A;border-bottom:5px solid #ABB887}
+ .gb-opponent{position:absolute;left:196px;top:36px;width:128px;height:224px;transform:translateX(70px);opacity:0;transition:transform 850ms cubic-bezier(.2,.75,.25,1),opacity 500ms}
+ .gb-opponent[data-show=true]{transform:translateX(0);opacity:1}
+ .gb-sprite{width:128px;height:224px;background:url('/banner-assets/arbok-idle.png') 0 0/256px 1792px;image-rendering:pixelated;animation:gb-arbok-idle 766ms step-end infinite}
+ .gb-tag{position:absolute;left:16px;top:92px;width:140px;height:60px;opacity:0;transform:translateX(-25px);transition:opacity 600ms 200ms,transform 600ms 200ms}
+ .gb-tag>.gb-layer{display:flex;flex-direction:column;gap:8px}
+ .gb-tag[data-show=true]{opacity:1;transform:none}
+ .gb-tag strong{font-size:22px}.gb-tag span{font-size:12px;color:#75438B;font-weight:700}
+ .gb-dialog{position:absolute;left:16px;right:16px;bottom:16px;height:104px;background:#FFFEF8;border:2px solid #87936D;border-right-width:5px;border-bottom-width:5px}
+ .gb-layer{position:absolute;inset:0;transition:opacity 450ms}
+ .gb-dialog>.gb-layer{padding:14px 16px}
+ .gb-layer[data-show=false]{opacity:0}
+ .gb-slot{position:relative;display:inline-block;min-width:96px;height:24px;vertical-align:middle}
+ .gb-slot>*{position:absolute;left:0;top:50%;transform:translateY(-50%);white-space:nowrap;transition:opacity 450ms}
+ .gb-slot>[data-show=false]{opacity:0}
+ .gb-slot em{font-style:normal;color:#989B98}
+ .gb-dialog-prefix{color:#69764F;font-size:11px;margin-right:12px}
+ .gb-dialog strong{font-size:16px}
+ .gb-dialog p{margin:8px 0 0;font-size:12px;line-height:1.7;color:#535B47}
+ /* tool window */
+ .gb-window{position:absolute;left:216px;top:24px;width:790px;height:460px;box-shadow:0 8px 18px #25272c12}
+ /* window x 0-208 sits under the satellite (its centre is over the window); content starts after it and keeps 24px from the stage's right edge */
+ .gb-tool{position:relative;margin-left:208px;width:536px;height:386px;padding:16px 24px}
+ .gb-eyebrow{font-size:10px;letter-spacing:1.5px;color:#C93636;font-weight:700}
+ .gb-title{font-size:21px;font-weight:800;margin:4px 0 14px;letter-spacing:-.5px}
+ .gb-label{font-size:11px;color:#666B72;margin:0 0 8px}
+ .gb-reveal{opacity:0;transform:translateY(12px);transition:opacity 600ms,transform 600ms;will-change:transform}
+ .gb-tag,.gb-hit,.gb-opponent{will-change:transform}
+ .gb-reveal[data-show=true]{opacity:1;transform:none}
+ .gb-row{display:flex;align-items:center;gap:12px;padding:9px 12px;border-radius:5px;font-size:13px;line-height:1.3}
+ .gb-row.best{background:#FCEDED;color:#9F2828}
+ .gb-rank{font-size:10px;color:#888}
+ .gb-score{margin-left:auto;font-variant-numeric:tabular-nums;font-size:12px}
+ .gb-score small{font-size:10px}
+ .gb-chip{display:inline-flex;align-self:flex-start;align-items:center;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:700;line-height:1.3}
+ /* the step track is a sibling of the scene, laid over the satellite card's top-left */
+ .gb-steps{position:absolute;top:40px;left:40px;z-index:3;display:flex;gap:12px;font-size:11px;color:#6E7468}
+ .gb-steps>span{display:flex;gap:7px;align-items:center}
+ .gb-steps b{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border:1px solid #D8D8D3;border-radius:50%;font-size:10px}
+ .gb-steps .done{color:#C93636}.gb-steps .done b{background:#C93636;border-color:#C93636;color:#fff}
+ &.is-still .gb-sprite{animation:none}
+}
+
+/* 01 battle recommendation */
+.gb-battle{
+ .gb-selection{display:flex;position:relative;align-items:center;gap:20px;border-bottom:1px solid #E6E6E2;padding-bottom:12px;margin-bottom:12px;min-height:34px;font-size:12px;color:#666B72}
+ .gb-selection strong{color:#25272C;font-size:14px;opacity:0;transition:opacity 400ms}
+ .gb-selection small{font-size:11px;color:#75438B;padding-left:8px}
+ .gb-selection [data-show=true]{opacity:1}
+ .gb-waiting{position:absolute;left:91px;opacity:0;transition:opacity 400ms}
+ .gb-action{position:absolute;top:160px;left:24px;right:24px;display:flex;justify-content:space-between;padding:13px 16px;background:#ECECE8;color:#666B72;font-size:13px;border-radius:6px;opacity:0;transition:opacity 450ms,background 450ms}
+ .gb-action[data-show=true]{opacity:1}.gb-action[data-active=true]{background:#C93636;color:#fff}
+ .gb-action .gb-slot{min-width:200px;height:18px}
+ .gb-action .gb-slot em{color:inherit}
+ .gb-reason{position:absolute;left:24px;right:24px;top:250px;border-top:1px solid #E6E6E2;padding-top:10px}
+ .gb-reason strong{display:block;font-size:13px;margin-bottom:4px}
+ .gb-reason p span{font-size:13px;color:#287357;font-weight:700}
+ .gb-reason small{font-size:10px;font-weight:400}
+ .gb-reason p{font-size:12px;color:#666B72;margin:0}
+}
+
+/* 02 type matchup */
+.gb-matchup{
+ .gb-leaves{position:absolute;left:30px;top:220px;width:1px;height:1px}
+ .gb-leaves i{position:absolute;width:12px;height:12px;background:#5E9E3E;transform:rotate(45deg);opacity:0;border-right:2px solid #3F7426;border-bottom:2px solid #3F7426}
+ .gb-leaves[data-run=true] i{animation:gb-leaf 900ms cubic-bezier(.3,.6,.4,1) forwards}
+ .gb-leaves i:nth-child(2){animation-delay:90ms!important;top:-18px}
+ .gb-leaves i:nth-child(3){animation-delay:180ms!important;top:14px}
+ .gb-leaves i:nth-child(4){animation-delay:270ms!important;top:-6px}
+ .gb-leaves i:nth-child(5){animation-delay:360ms!important;top:6px}
+ .gb-scene[data-step="2"] .gb-sprite{animation:gb-arbok-idle 766ms step-end infinite,gb-shake 300ms 800ms 2}
+ .gb-hit{position:absolute;left:300px;top:56px;padding:4px 10px;border-radius:6px;background:#fff;border:2px solid #87936D;font-weight:800;font-size:15px;color:#6B6B6B;opacity:0;transform:translateY(8px);transition:opacity 400ms 900ms,transform 400ms 900ms}
+ .gb-hit[data-show=true]{opacity:1;transform:none}
+ .gb-pair{display:flex;align-items:center;gap:14px;padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid #E6E6E2}
+ .gb-field{display:flex;flex-direction:column;gap:3px;min-width:96px}
+ .gb-field small{font-size:11px;color:#666B72}
+ .gb-arrow{color:#989B98;font-size:16px;padding-top:16px}
+ .gb-multiplier{display:flex;align-items:center;gap:18px;margin-bottom:14px}
+ .gb-multiplier>strong{font-size:44px;font-weight:800;letter-spacing:-1px;color:#6B6B6B;font-variant-numeric:tabular-nums;line-height:1}
+ .gb-multiplier>strong .gb-slot{min-width:96px;height:46px}
+ .gb-multiplier>strong em{color:#C9C9C4}
+ .gb-multiplier b .gb-slot{min-width:150px;height:20px}
+ .gb-multiplier div>span{transition:opacity 450ms}
+ .gb-multiplier div>span[data-show=false]{opacity:0}
+ .gb-multiplier b{display:block;font-size:15px;margin-bottom:4px}
+ .gb-multiplier div>span{font-size:12px;color:#666B72}
+ .gb-compare{border-top:1px solid #E6E6E2;padding-top:12px}
+ .gb-compare .gb-row{gap:10px}
+ .gb-compare .gb-row.best{background:#EAF5EF;color:#287357}
+ .gb-compare .gb-score{font-weight:700;font-size:14px}
+ .gb-compare .gb-score small{font-weight:400;font-size:11px;margin-left:4px}
+ .gb-note{font-size:10px;color:#989B98;margin-top:8px!important}
+}
+
+/* 03 pokedex */
+.gb-pokedex{
+ .gb-search{display:flex;align-items:center;gap:12px;padding:10px 14px;border:1px solid #D8D8D3;border-radius:8px;font-size:13px;margin-bottom:14px;transition:border-color 300ms}
+ .gb-search[data-active=true]{border-color:#C93636}
+ .gb-search>span{font-size:11px;color:#666B72}
+ .gb-search .gb-slot{min-width:120px}
+ .gb-profile{display:grid;grid-template-columns:1fr 150px;gap:20px}
+ .gb-stats{display:grid;gap:5px}
+ .gb-stats>div{display:grid;grid-template-columns:52px 1fr 26px;transition:color 400ms;align-items:center;gap:8px;font-size:11px;color:#666B72}
+ .gb-stats i{height:6px;border-radius:3px;background:#E6E6E2;position:relative;overflow:hidden}
+ .gb-stats i::after{content:"";position:absolute;inset:0;background:#B9B9B4;border-radius:3px;transform:scaleX(var(--k));transform-origin:left;transition:transform 700ms cubic-bezier(.2,.75,.25,1),background 400ms}
+ .gb-stats .gb-slot{min-width:22px;height:16px}
+ .gb-stats b .gb-slot>*{right:0;left:auto}
+ .gb-stats b{font-size:11px;text-align:right;font-variant-numeric:tabular-nums;color:#25272C;font-weight:600}
+ .gb-stats .top{color:#C93636;font-weight:700}
+ .gb-stats .top i::after{background:#C93636}
+ .gb-stats .top b{color:#C93636}
+ .gb-facts{display:flex;flex-direction:column;gap:12px}
+ .gb-facts>div{display:flex;flex-direction:column;gap:3px;align-items:flex-start;font-size:13px}
+ .gb-facts .gb-slot{min-width:110px}
+ .gb-facts small{font-size:11px;color:#666B72}
+ .gb-evo{position:absolute;left:24px;right:24px;top:290px;display:flex;align-items:center;gap:12px;border-top:1px solid #E6E6E2;padding-top:14px;font-size:13px}
+ .gb-evo small{font-size:11px;color:#666B72;margin-right:4px}
+ .gb-evo em{font-style:normal;font-size:11px;color:#666B72;display:flex;align-items:center;gap:8px}
+ .gb-evo em::before,.gb-evo em::after{content:"";width:18px;height:1px;background:#B9B9B4}
+ .gb-evo em::after{width:14px;background:none;border-top:5px solid transparent;border-bottom:5px solid transparent;border-left:7px solid #B9B9B4;height:0}
+ .gb-evo .now{padding:4px 10px;border-radius:6px;background:#FCEDED;color:#9F2828;font-weight:700}
+}
+
+/* compact (narrow container): the same hero + satellite, stacked. The window starts one
+   12px gutter from the top and bleeds right/bottom; the game card covers its title bar
+   (lights hidden: they sit under the card) and the tool content runs below the card. */
+.gb-stage .ss-stage[data-layout=compact]{
+ .gb-arena{left:12px;top:12px;width:334px;height:330px;background:linear-gradient(#EBF1E5 0 172px,#DCE5C7 172px 184px,#EEF0DB 184px)}
+ .gb-cloud{top:70px;left:24px}
+ .gb-cloud-two{top:60px;left:240px}
+ .gb-opponent{top:-14px;left:160px;transform:translateX(50px) scale(.75);transform-origin:bottom center}
+ .gb-opponent[data-show=true]{transform:scale(.75)}
+ .gb-tag{top:64px;left:12px}
+ .gb-platform{top:184px;left:118px;width:190px;height:25px}
+ .gb-dialog{left:12px;right:12px;bottom:12px;height:94px}
+ .gb-dialog>.gb-layer{padding:10px 12px}
+ .gb-dialog p{font-size:11px;margin-top:6px}
+ .gb-dialog strong{font-size:14px}
+ .gb-window{left:20px;top:12px;width:370px;height:710px}
+ .ss-window__lights{display:none}
+ .gb-tool{margin-left:0;margin-top:322px;width:338px;height:336px;padding:12px 12px 12px 14px}
+ .gb-title{font-size:18px;margin-bottom:10px}
+ .gb-eyebrow{font-size:11px}
+ .gb-row{padding:8px 10px}
+ .gb-steps{top:24px;left:24px;gap:5px;font-size:11px}
+ .gb-steps b{width:15px;height:15px;font-size:9px}
+ .gb-steps>span{gap:4px}
+ .gb-selection{margin-bottom:9px;padding-bottom:8px}
+ .gb-action{top:136px;left:14px;right:12px}
+ .gb-reason{top:244px;left:14px;right:12px;padding-top:8px}
+ .gb-reason strong{font-size:12px}
+ .gb-leaves{left:24px;top:170px}
+ .gb-hit{left:244px;top:48px}
+ .gb-pair{padding-bottom:10px;margin-bottom:10px}
+ .gb-multiplier{margin-bottom:10px;gap:14px}
+ .gb-multiplier>strong{font-size:36px}
+ .gb-compare{padding-top:8px}
+ .gb-profile{grid-template-columns:1fr 104px;gap:14px}
+ .gb-stats>div{grid-template-columns:46px 1fr 22px;gap:6px}
+ .gb-search{margin-bottom:10px;padding:8px 12px}
+ .gb-evo{top:236px;left:14px;right:12px;padding-top:10px;gap:9px}
+}
+
+@keyframes gb-arbok-idle{0%,69.565%{background-position-x:0}69.566%,100%{background-position-x:-128px}}
+@keyframes gb-leaf{0%{opacity:0;transform:translate(0,0) rotate(45deg)}15%{opacity:1}85%{opacity:1}100%{opacity:0;transform:translate(220px,-120px) rotate(225deg)}}
+@keyframes gb-shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(prefers-reduced-motion:reduce){.gb-stage .gb-sprite,.gb-stage .gb-leaves i{animation:none!important}.gb-stage *{transition:none!important}}
+@media(max-width:650px){
+ .gb-tabs{grid-template-columns:1fr;gap:6px}
+ .gb-tabs button{padding:10px 14px}
+ .gb-tabs button small{display:none}
+ .gb-tabs button strong{font-size:15px}
+ .gb-tabs button strong::before{content:attr(data-no);font-size:12px;color:var(--gb-muted);margin-right:10px;font-weight:700}
+ .gb-tabs button[aria-selected=true] strong::before{color:var(--gb-accent)}
+ .gb-caption{padding:12px 16px;font-size:12px}
+ .gb-playback{padding:12px 16px;align-items:flex-start;flex-direction:column}
+ .gb-credits{padding:14px 16px}
+}

@@ -1,0 +1,9 @@
+{
+  "opponents": [
+    {
+      "slotId": "sample-1",
+      "position": 1,
+      "pokemonId": 24
+    }
+  ]
+}

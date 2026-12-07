@@ -1,0 +1,58 @@
+{
+  "repository": "https://github.com/PMDCollab/SpriteCollab",
+  "revision": "7cff21b2e2ca70893e59a76d2cb04f9fb06c42b1",
+  "author": "Emmuffin",
+  "authorUrl": "https://twitter.com/Ernmuffin",
+  "license": "PMDCollab_1 (per-file credits)",
+  "changes": "Original PNG unchanged. CSS displays Idle frames at 4x with entrance translation, reused in 3 banner scenes (encounter, weak attack, Pokédex).",
+  "noncommercial": true,
+  "files": [
+    {
+      "file": "arbok-idle.png",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/7cff21b2e2ca70893e59a76d2cb04f9fb06c42b1/sprite/0024/0002/Idle-Anim.png",
+      "sha256": "1006d695f6dc8174c51f9bfee7da4a83562e4029d9c59ceb3d701fdc60dad2b6"
+    },
+    {
+      "file": "AnimData.xml",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/7cff21b2e2ca70893e59a76d2cb04f9fb06c42b1/sprite/0024/0002/AnimData.xml",
+      "sha256": "34e2d572ce4dc0dd0e32164712bbea2bf3c34a30582eb08fd01126d324962505"
+    },
+    {
+      "file": "credits.txt",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/7cff21b2e2ca70893e59a76d2cb04f9fb06c42b1/sprite/0024/0002/credits.txt",
+      "sha256": "4906d57d5d74c50ffa10acb81987da26d8eb8d4dbb08797e8628c6ac0a8a09f6"
+    },
+    {
+      "file": "LICENSE.PMDCollab_1.md",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/7cff21b2e2ca70893e59a76d2cb04f9fb06c42b1/license_history/LICENSE.PMDCollab_1.md",
+      "sha256": "d23a8e091132ca12bd047a9a8f330d9e6b3439fe144c750129cb14d05e7bfc2b"
+    },
+    {
+      "file": "repository-LICENSE.md",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/7cff21b2e2ca70893e59a76d2cb04f9fb06c42b1/LICENSE.md",
+      "sha256": "284233a8bc62ac54d878552845ef66ab94b25112e6fc8f902fcdfa6149748c31"
+    },
+    {
+      "file": "credit_names.txt",
+      "url": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/7cff21b2e2ca70893e59a76d2cb04f9fb06c42b1/credit_names.txt",
+      "sha256": "3fb38a81fb5db6bdde699598f9092e86c37c315889dff4adf74b2a97a56a0dc6"
+    }
+  ],
+  "data": [
+    {
+      "file": "response.json",
+      "from": "local POST /api/recommend (request.json), 2026-11-30",
+      "use": "배너 1 추천 후보·배율"
+    },
+    {
+      "file": "matchup.json",
+      "from": "public/demo/snapshot.json matchups grass|poison, ground|poison",
+      "use": "배너 2 상성 비교"
+    },
+    {
+      "file": "pokedex.json",
+      "from": "public/demo/snapshot.json details/24 (imageUrl 제외)",
+      "use": "배너 3 도감 정보"
+    }
+  ]
+}

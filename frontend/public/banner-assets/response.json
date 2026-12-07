@@ -1,0 +1,281 @@
+{
+  "data": {
+    "overallTop3": [
+      {
+        "pokemon": {
+          "id": 76,
+          "nameKo": "딱구리",
+          "nameEn": "Golem",
+          "types": [
+            "rock",
+            "ground"
+          ],
+          "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/76.png"
+        },
+        "score": 3.584963,
+        "matchups": [
+          {
+            "slotId": "sample-1",
+            "attackMultiplier": 3.0,
+            "defenseMultiplier": 0.25,
+            "stabMultiplier": 1.5,
+            "bestMove": {
+              "id": 89,
+              "nameKo": "지진",
+              "type": "ground"
+            },
+            "score": 3.584963,
+            "warnings": [],
+            "reasons": [
+              {
+                "sourceKind": "original",
+                "label": "딱구리는 바위/땅 타입"
+              },
+              {
+                "sourceKind": "original",
+                "label": "딱구리는 지진(땅) 기술을 배움 (자속 1.5배)"
+              },
+              {
+                "sourceKind": "inferred",
+                "label": "딱구리는 독 공격에 강함"
+              },
+              {
+                "sourceKind": "inferred",
+                "label": "딱구리는 독 타입을 2배로 공격할 수 있음"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pokemon": {
+          "id": 112,
+          "nameKo": "코뿌리",
+          "nameEn": "Rhydon",
+          "types": [
+            "ground",
+            "rock"
+          ],
+          "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/112.png"
+        },
+        "score": 3.584963,
+        "matchups": [
+          {
+            "slotId": "sample-1",
+            "attackMultiplier": 3.0,
+            "defenseMultiplier": 0.25,
+            "stabMultiplier": 1.5,
+            "bestMove": {
+              "id": 89,
+              "nameKo": "지진",
+              "type": "ground"
+            },
+            "score": 3.584963,
+            "warnings": [],
+            "reasons": [
+              {
+                "sourceKind": "original",
+                "label": "코뿌리는 땅/바위 타입"
+              },
+              {
+                "sourceKind": "original",
+                "label": "코뿌리는 지진(땅) 기술을 배움 (자속 1.5배)"
+              },
+              {
+                "sourceKind": "inferred",
+                "label": "코뿌리는 독 공격에 강함"
+              },
+              {
+                "sourceKind": "inferred",
+                "label": "코뿌리는 독 타입을 2배로 공격할 수 있음"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pokemon": {
+          "id": 82,
+          "nameKo": "레어코일",
+          "nameEn": "Magneton",
+          "types": [
+            "electric",
+            "steel"
+          ],
+          "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/82.png"
+        },
+        "score": 3.584963,
+        "matchups": [
+          {
+            "slotId": "sample-1",
+            "attackMultiplier": 1.5,
+            "defenseMultiplier": 0.0,
+            "stabMultiplier": 1.5,
+            "bestMove": {
+              "id": 84,
+              "nameKo": "전기쇼크",
+              "type": "electric"
+            },
+            "score": 3.584963,
+            "warnings": [],
+            "reasons": [
+              {
+                "sourceKind": "original",
+                "label": "레어코일은 전기/강철 타입"
+              },
+              {
+                "sourceKind": "original",
+                "label": "레어코일은 전기쇼크(전기) 기술을 배움 (자속 1.5배)"
+              },
+              {
+                "sourceKind": "inferred",
+                "label": "레어코일은 독 공격에 면역"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "perOpponent": [
+      {
+        "slotId": "sample-1",
+        "top3": [
+          {
+            "pokemon": {
+              "id": 76,
+              "nameKo": "딱구리",
+              "nameEn": "Golem",
+              "types": [
+                "rock",
+                "ground"
+              ],
+              "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/76.png"
+            },
+            "score": 3.584963,
+            "matchups": [
+              {
+                "slotId": "sample-1",
+                "attackMultiplier": 3.0,
+                "defenseMultiplier": 0.25,
+                "stabMultiplier": 1.5,
+                "bestMove": {
+                  "id": 89,
+                  "nameKo": "지진",
+                  "type": "ground"
+                },
+                "score": 3.584963,
+                "warnings": [],
+                "reasons": [
+                  {
+                    "sourceKind": "original",
+                    "label": "딱구리는 바위/땅 타입"
+                  },
+                  {
+                    "sourceKind": "original",
+                    "label": "딱구리는 지진(땅) 기술을 배움 (자속 1.5배)"
+                  },
+                  {
+                    "sourceKind": "inferred",
+                    "label": "딱구리는 독 공격에 강함"
+                  },
+                  {
+                    "sourceKind": "inferred",
+                    "label": "딱구리는 독 타입을 2배로 공격할 수 있음"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "pokemon": {
+              "id": 112,
+              "nameKo": "코뿌리",
+              "nameEn": "Rhydon",
+              "types": [
+                "ground",
+                "rock"
+              ],
+              "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/112.png"
+            },
+            "score": 3.584963,
+            "matchups": [
+              {
+                "slotId": "sample-1",
+                "attackMultiplier": 3.0,
+                "defenseMultiplier": 0.25,
+                "stabMultiplier": 1.5,
+                "bestMove": {
+                  "id": 89,
+                  "nameKo": "지진",
+                  "type": "ground"
+                },
+                "score": 3.584963,
+                "warnings": [],
+                "reasons": [
+                  {
+                    "sourceKind": "original",
+                    "label": "코뿌리는 땅/바위 타입"
+                  },
+                  {
+                    "sourceKind": "original",
+                    "label": "코뿌리는 지진(땅) 기술을 배움 (자속 1.5배)"
+                  },
+                  {
+                    "sourceKind": "inferred",
+                    "label": "코뿌리는 독 공격에 강함"
+                  },
+                  {
+                    "sourceKind": "inferred",
+                    "label": "코뿌리는 독 타입을 2배로 공격할 수 있음"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "pokemon": {
+              "id": 82,
+              "nameKo": "레어코일",
+              "nameEn": "Magneton",
+              "types": [
+                "electric",
+                "steel"
+              ],
+              "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/1b3b7c0a538dd2226ae08d0d2f8955125075bbd4/sprites/pokemon/other/official-artwork/82.png"
+            },
+            "score": 3.584963,
+            "matchups": [
+              {
+                "slotId": "sample-1",
+                "attackMultiplier": 1.5,
+                "defenseMultiplier": 0.0,
+                "stabMultiplier": 1.5,
+                "bestMove": {
+                  "id": 84,
+                  "nameKo": "전기쇼크",
+                  "type": "electric"
+                },
+                "score": 3.584963,
+                "warnings": [],
+                "reasons": [
+                  {
+                    "sourceKind": "original",
+                    "label": "레어코일은 전기/강철 타입"
+                  },
+                  {
+                    "sourceKind": "original",
+                    "label": "레어코일은 전기쇼크(전기) 기술을 배움 (자속 1.5배)"
+                  },
+                  {
+                    "sourceKind": "inferred",
+                    "label": "레어코일은 독 공격에 면역"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
