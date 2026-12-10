@@ -18,7 +18,7 @@ export function BannerModule({scene, data, tryHref = scene.tryHref}) {
    {s => <div className="gb-scene" data-step={s.step}>{scene.render(s, data)}<StepTrack step={s.step} labels={scene.steps}/></div>}
   </Stage>
   <div className="gb-playback">
-   <p>설명용 재현 · 저장된 서버 응답 예시 · 실시간 연결 아님</p>
+   <p>이 배너는 사용 방법을 보여주는 예시예요. 직접 해보기에서 추천과 정보를 확인하세요.</p>
    <div>
     <button type="button" onClick={replay}>다시 재생</button>
     <button type="button" aria-pressed={still} onClick={() => still ? replay() : setStill(true)}>{still ? '재생' : '정지하고 결과 보기'}</button>

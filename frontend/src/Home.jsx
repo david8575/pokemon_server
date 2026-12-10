@@ -19,6 +19,6 @@ export default function Home({onExample}) {
     <article className="home-situation"><div className="home-category">추천의 이유를 알고 싶을 때</div><div><h3>왜 이 포켓몬이 추천됐을까요?</h3><p>추천 점수만으로는 궁금증이 남죠. 상대별 계산 결과와 추천에 사용된 사실을 함께 확인해 보세요.</p></div><button className="secondary" onClick={()=>onExample(true)}>추천 근거 살펴보기</button></article>
    </div>
   </section>
-  <section className="home-research" aria-labelledby="research-title"><div><span className="home-category">한 걸음 더 깊이</span><h2 id="research-title">데이터와 추론이 궁금하다면</h2><p>포켓몬 사이의 관계가 어떻게 정리되어 있는지,<br/>그 관계에서 어떤 사실을 알아낼 수 있는지 살펴보세요.</p></div><div className="home-research-links"><a href="#/ontology"><strong>온톨로지 탐색</strong><span>분류 구조와 추론된 사실 보기</span></a><a href="#/sparql"><strong>SPARQL 콘솔</strong><span>예제 질의로 데이터 조회하기</span></a></div></section>
+  <section className="home-research" aria-labelledby="research-title"><div><span className="home-category">한 걸음 더 깊이</span><h2 id="research-title">데이터와 추론이 궁금하다면</h2><p>포켓몬 사이의 관계가 어떻게 정리되어 있는지,<br/>그 관계에서 어떤 사실을 알아낼 수 있는지 살펴보세요.</p></div><div className="home-research-links"><a href="#/ontology"><strong>포켓몬 관계 탐색(온톨로지)</strong><span>분류 구조와 추론된 사실 보기</span></a><a href="#/sparql"><strong>데이터 검색(SPARQL)</strong><span>예제 검색문으로 데이터 찾아보기</span></a></div></section>
  </div>;
 }

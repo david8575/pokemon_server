@@ -43,13 +43,13 @@ test('party editor: copy, move, delete, duplicate selection, six-slot maximum an
 });
 test('ontology tree and real query table',async()=>{
  render(<Ontology/>);await screen.findByRole('button',{name:/AttackMove/});
- assert.ok(screen.getByText('합집합'));cleanup();
+ assert.ok(screen.getByText('전체(중복 제외)'));cleanup();
  render(<Sparql/>);
- fireEvent.click(screen.getByRole('button',{name:'질의 실행'}));
+ fireEvent.click(screen.getByRole('button',{name:'검색 실행'}));
  await waitFor(()=>assert.ok(document.querySelectorAll('tbody tr').length>0));
- fireEvent.change(screen.getByRole('textbox',{name:'SPARQL 질의'}),{target:{value:'ASK {}'}});
+ fireEvent.change(screen.getByRole('textbox',{name:'검색문(SPARQL)'}),{target:{value:'ASK {}'}});
  assert.equal(document.querySelector('table'),null);
- fireEvent.click(screen.getByRole('button',{name:'질의 실행'}));
+ fireEvent.click(screen.getByRole('button',{name:'검색 실행'}));
  await screen.findByRole('alert');
  cleanup();
 });

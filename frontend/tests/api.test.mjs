@@ -17,7 +17,7 @@ test('abort remains an abort',async()=>{
  await assert.rejects(request('/api/gyms',{fetcher:async()=>{throw new DOMException('aborted','AbortError');}}),{name:'AbortError'});
 });
 test('invalid success envelope rejected',async()=>{
- await assert.rejects(request('/api/gyms',{fetcher:async()=>new Response('{}')}),/응답 형식/);
+ await assert.rejects(request('/api/gyms',{fetcher:async()=>new Response('{}')}),/정보를 표시하는 중/);
 });
 test('live proxy supports complete frontend flow',async()=>{
  const options={base:process.env.TEST_BASE_URL || 'http://127.0.0.1:5173'};
