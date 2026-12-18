@@ -4,9 +4,13 @@ from collections import defaultdict
 from app.db import vocab
 from app.db.fuseki import FusekiClient
 from app.db.queries import load_query
-from app.schemas.ontology import ClassInstance, OntologyClass, OntologyClassesData, Reclassification
+from app.schemas.ontology import (
+    ClassInstance, ClassRelations, InferredRelation, OntologyClass, OntologyClassesData,
+    Reclassification, RelationExample,
+)
 
 EXAMPLE_LIMIT = 10
+RELATION_EXAMPLE_LIMIT = 3
 
 
 def local_name(iri: str) -> str:
@@ -23,6 +27,40 @@ def describe(member: dict[str, str]) -> str:
     if "some" in member:
         return f"({prop} some {local_name(member['some'])})"
     return f"({prop} 제약)"
+
+
+def build_relations(rows: list[dict[str, str]], class_ids: set[str]) -> list[ClassRelations]:
+    """추론된 관계 행을 주어 분류 → 속성 순으로 묶어 개수와 예시를 만든다."""
+    pairs: dict[str, dict[str, set[tuple[str, str]]]] = defaultdict(lambda: defaultdict(set))
+    examples: dict[str, dict[str, list[RelationExample]]] = defaultdict(lambda: defaultdict(list))
+    for r in rows:
+        cid, pid = local_name(r["sc"]), local_name(r["p"])
+        if cid not in class_ids:
+            continue
+        # 이름 라벨이 여러 개여도 같은 관계를 두 번 세지 않도록 (주어, 목적어) 쌍으로 센다
+        pairs[cid][pid].add((r["s"], r["o"]))
+        # 예시: 자기 자신과 이어진 관계(sameFamilyAs 등)는 빼고, 다양하게 보이도록 주어 하나당 1개만
+        shown = examples[cid][pid]
+        subject = r.get("sKo") or local_name(r["s"])
+        if (r["s"] != r["o"] and len(shown) < RELATION_EXAMPLE_LIMIT
+                and all(e.subject != subject for e in shown)):
+            shown.append(RelationExample(subject=subject, object=r.get("oKo") or local_name(r["o"])))
+
+    result = []
+    for cid, by_prop in sorted(pairs.items()):
+        relations = sorted(
+            (InferredRelation(id=pid, name_ko=vocab.RELATION_NAMES_KO.get(pid, pid),
+                              count=len(found), examples=examples[cid][pid])
+             for pid, found in by_prop.items()),
+            key=lambda x: (-x.count, x.id),
+        )
+        result.append(ClassRelations(
+            class_id=cid,
+            count=sum(x.count for x in relations),
+            subject_count=len({s for found in by_prop.values() for s, _ in found}),
+            relations=relations,
+        ))
+    return result
 
 
 async def get_class_tree(fuseki: FusekiClient) -> OntologyClassesData:
@@ -65,4 +103,8 @@ async def get_class_tree(fuseki: FusekiClient) -> OntologyClassesData:
         Reclassification(class_id=c.id, count=c.inferred_count, examples=examples[c.iri])
         for c in classes if c.inferred_count > 0
     ]
-    return OntologyClassesData(classes=classes, reclassified=reclassified)
+    relations = build_relations(
+        await fuseki.select(load_query("ontology_inferred_relations")),
+        {c.id for c in classes},
+    )
+    return OntologyClassesData(classes=classes, reclassified=reclassified, relations=relations)

@@ -23,6 +23,26 @@ class Reclassification(CamelModel):
     examples: list[ClassInstance]   # 앞에서부터 최대 10개
 
 
+class RelationExample(CamelModel):
+    subject: str              # 주어 한국어 이름 (예: 가디)
+    object: str               # 목적어 한국어 이름 (예: 윈디)
+
+
+class InferredRelation(CamelModel):
+    id: str                   # 속성 로컬 이름 (예: sameFamilyAs)
+    name_ko: str
+    count: int                # 추론된 관계 수
+    examples: list[RelationExample]   # 자기 자신과의 관계는 빼고, 주어 하나당 1개씩 최대 3개
+
+
+class ClassRelations(CamelModel):
+    class_id: str             # 관계의 주어가 속한 분류 (예: Pokemon)
+    count: int                # 이 분류에서 추론된 관계 전체 수
+    subject_count: int        # 추론된 관계가 하나라도 있는 항목 수
+    relations: list[InferredRelation]   # 관계 수가 많은 순
+
+
 class OntologyClassesData(CamelModel):
     classes: list[OntologyClass]
     reclassified: list[Reclassification]
+    relations: list[ClassRelations] = []   # 분류가 아닌 관계 추론 (속성 체인 등)

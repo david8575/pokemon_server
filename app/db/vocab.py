@@ -14,6 +14,20 @@ CLASS_NAMES_KO = {
     "EvolutionStep": "진화 단계", "GymLeader": "체육관 관장", "PartySlot": "엔트리 슬롯",
 }
 
+# 추론으로 생기는 관계(속성)의 한국어 이름 (온톨로지 탐색기 표시용, 없으면 로컬 이름 그대로)
+RELATION_NAMES_KO = {
+    "learnsAttackMove": "공격 기술을 배움",
+    "hasCoverageAgainst": "효과가 굉장한 타입",
+    "hasTypeResistance": "저항하는 타입",
+    "hasTypeWeakness": "약점 타입",
+    "sameFamilyAs": "같은 진화 계열",
+    "evolvesTo": "진화 후",
+    "evolvesFrom": "진화 전",
+    "immuneTo": "면역 타입",
+    "mayBeImmuneTo": "특성으로 면역 가능",
+    "canEventuallyEvolveTo": "여러 단계를 거쳐 진화",
+}
+
 TYPE_CODES = {
     1: "normal", 2: "fighting", 3: "flying", 4: "poison", 5: "ground", 6: "rock",
     7: "bug", 8: "ghost", 9: "steel", 10: "fire", 11: "water", 12: "grass",
