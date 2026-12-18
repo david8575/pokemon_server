@@ -43,7 +43,10 @@ test('party editor: copy, move, delete, duplicate selection, six-slot maximum an
 });
 test('ontology tree and real query table',async()=>{
  render(<Ontology/>);await screen.findByRole('button',{name:/AttackMove/});
- assert.ok(screen.getByText('전체(중복 제외)'));cleanup();
+ assert.ok(screen.getByText('전체(중복 제외)'));
+ fireEvent.click(screen.getByRole('button',{name:/Pokemon/}));
+ assert.ok(await screen.findByText('추론으로 알게 된 관계'));
+ assert.ok(screen.getByText(/같은 진화 계열/));cleanup();
  render(<Sparql/>);
  fireEvent.click(screen.getByRole('button',{name:'검색 실행'}));
  await waitFor(()=>assert.ok(document.querySelectorAll('tbody tr').length>0));

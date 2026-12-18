@@ -1,0 +1,8 @@
+# 추론으로 새로 생긴 관계(분류 rdf:type 제외)와 주어의 분류, 양쪽 한국어 이름
+SELECT ?sc ?p ?s ?o ?sKo ?oKo WHERE {
+  GRAPH $INFERRED { ?s ?p ?o . FILTER(?p != rdf:type) }
+  GRAPH $ASSERTED { ?s a ?sc }
+  OPTIONAL { GRAPH $ASSERTED { ?s rdfs:label ?sKo . FILTER(lang(?sKo) = "ko") } }
+  OPTIONAL { GRAPH $ASSERTED { ?o rdfs:label ?oKo . FILTER(lang(?oKo) = "ko") } }
+}
+ORDER BY ?sc ?p ?sKo ?oKo
