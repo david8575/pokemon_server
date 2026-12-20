@@ -8,6 +8,7 @@ from app.core.config import settings
 from app.core.errors import register_error_handlers
 from app.db.fuseki import FusekiClient
 from app.repository.store import load_game_data
+from app.services.ontology import get_class_tree
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -19,6 +20,8 @@ async def lifespan(app: FastAPI):
         timeout=settings.fuseki_timeout,
     )
     app.state.data = await load_game_data(app.state.fuseki)
+    # 온톨로지는 실행 중에 바뀌지 않으므로 요청마다 조회하지 않고 시작할 때 한 번만 만든다
+    app.state.ontology = await get_class_tree(app.state.fuseki)
     yield
     await app.state.fuseki.close()
 
